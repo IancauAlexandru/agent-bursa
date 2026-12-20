@@ -2,8 +2,5 @@
  "date": "2026-12-20",
  "us_date": "2026-12-19",
  "sent": false,
- "errors": [
-  "SEC EDGAR nu a răspuns (raportări și insideri lipsesc; vezi SEC_USER_AGENT în README)",
-  "analiza AI nu a fost disponibilă (vezi cheia Gemini)"
- ]
+ "errors": []
 }
