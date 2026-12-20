@@ -12,7 +12,7 @@ from email.utils import parsedate_to_datetime
 
 import pandas as pd
 
-from .common import STATE, http_get, load_json, log, save_json, yf_symbol
+from .common import STATE, TZ_NY, http_get, load_json, log, save_json, yf_symbol
 
 SP500_CSV = "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv"
 SP500_WIKI = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
@@ -151,6 +151,7 @@ def sec_ticker_map():
         m = {v["ticker"].upper(): int(v["cik_str"]) for v in r.json().values()}
         save_json(path, {"_date": date.today().isoformat(), "map": m})
         return m
+    log("SEC ticker map ->", None if r is None else f"HTTP {r.status_code} {r.text[:120]!r}")
     return (cached or {}).get("map", {})
 
 
@@ -172,6 +173,7 @@ def sec_daily_filings(days, ciks):
         url = f"https://www.sec.gov/Archives/edgar/daily-index/{d.year}/QTR{q}/master.{d:%Y%m%d}.idx"
         r = http_get(url, sec=True)
         if r is None or r.status_code != 200:
+            log("SEC index", d, "->", None if r is None else f"HTTP {r.status_code} {r.text[:120]!r}")
             continue
         for line in r.text.splitlines():
             parts = line.split("|")
@@ -345,31 +347,21 @@ def _rss(text):
 
 
 # ---------------------------------------------------------------- earnings calendar
-def earnings_calendar(tickers, days=7):
-    tickers = set(tickers)
+def earnings_calendar(tickers, fund, days=7):
+    """Upcoming earnings dates from the Yahoo fundamentals cache (earningsTimestamp)."""
     out = []
-    today = date.today()
-    for i in range(days + 1):
-        d = today + timedelta(days=i)
-        if d.weekday() >= 5:
-            continue
-        r = http_get(f"https://api.nasdaq.com/api/calendar/earnings?date={d.isoformat()}",
-                     headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                                            "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
-                              "Accept": "application/json, text/plain, */*",
-                              "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"})
-        if r is None or not r.ok:
-            continue
+    now = datetime.utcnow().timestamp()
+    for t in set(tickers):
+        ts = (fund.get(t) or {}).get("earningsTimestamp")
         try:
-            rows = (r.json().get("data") or {}).get("rows") or []
-        except ValueError:
-            rows = []
-        for row in rows:
-            sym = (row.get("symbol") or "").upper()
-            if sym in tickers:
-                out.append({"date": d.isoformat(), "ticker": sym, "time": row.get("time", ""),
-                            "eps_forecast": row.get("epsForecast", ""), "last_year_eps": row.get("lastYearEPS", "")})
-    return out
+            ts = float(ts)
+        except (TypeError, ValueError):
+            continue
+        if now - 6 * 3600 <= ts <= now + days * 86400:
+            d = datetime.fromtimestamp(ts, TZ_NY)
+            when = "înainte de deschidere" if d.hour < 12 else "după închidere" if d.hour >= 16 else ""
+            out.append({"date": d.date().isoformat(), "ticker": t, "time": when})
+    return sorted(out, key=lambda c: c["date"])
 
 
 # ---------------------------------------------------------------- FX

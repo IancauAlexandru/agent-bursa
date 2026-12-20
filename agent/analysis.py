@@ -166,19 +166,20 @@ def portfolio_health(pf, df, fx, cfg):
     for r in rows:
         r["weight"] = r["value"] / total_all * 100 if total_all else np.nan
         sectors[r["sector"]] = sectors.get(r["sector"], 0) + (r["weight"] if r["weight"] == r["weight"] else 0)
+        why = []
         if r["weight"] > cfg.get("max_position_pct", 15):
-            flags.append(f"{r['ticker']} are {r['weight']:.1f}% din portofoliu (peste limita ta de "
-                         f"{cfg.get('max_position_pct', 15)}%). Ia în calcul să reduci poziția.")
+            why.append(f"{r['weight']:.1f}% din portofoliu, peste limita de {cfg.get('max_position_pct', 15)}%")
         if r["pl_pct"] <= cfg.get("stop_loss_pct", -15):
-            flags.append(f"{r['ticker']} e la {r['pl_pct']:.1f}% față de prețul mediu: pragul tău de stop-loss "
-                         f"({cfg.get('stop_loss_pct', -15)}%) e atins. Reverifică teza de investiție.")
+            why.append(f"{r["pl_pct"]:.1f}% față de prețul mediu, pragul de stop-loss e atins")
         if r["pl_pct"] >= cfg.get("take_profit_pct", 40):
-            flags.append(f"{r['ticker']} are un câștig de {r['pl_pct']:.1f}%: poți securiza o parte din profit.")
+            why.append(f"câștig de {r['pl_pct']:.0f}%, poți securiza o parte din profit")
         if r["above_sma200"] is False:
-            flags.append(f"{r['ticker']} e sub media mobilă pe 200 de zile (trend descendent pe termen lung).")
+            why.append("sub media pe 200 de zile (trend slab)")
+        if why:
+            flags.append(f"{r['ticker']}: " + "; ".join(why))
     for s, w in sectors.items():
         if w > cfg.get("max_sector_pct", 35):
-            flags.append(f"Sectorul {s} are {w:.1f}% din portofoliu (peste {cfg.get('max_sector_pct', 35)}%).")
+            flags.append(f"Sectorul {s}: {w:.1f}% din portofoliu, peste limita de {cfg.get('max_sector_pct', 35)}%")
     pl_total = sum(r["pl_usd"] for r in rows if r["pl_usd"] == r["pl_usd"])
     div_income = sum((r["dividendRate"] or 0) * r["shares"] for r in rows if r["dividendRate"] == r["dividendRate"])
     tax = cfg.get("tax", {})

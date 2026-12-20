@@ -11,7 +11,7 @@
   "big_insider_sale_usd": 1000000,
   "ideas_per_report": 6,
   "extra_watchlist": [],
-  "fundamentals_refresh_per_day": 120,
+  "fundamentals_refresh_per_day": 520,
   "tax": {
     "capital_gains_pct": 16,
     "dividend_ro_pct": 16,

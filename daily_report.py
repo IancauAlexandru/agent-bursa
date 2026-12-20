@@ -126,7 +126,7 @@ def main():
 
     # 5. News, earnings calendar, FX
     news = {t: D.news(t) for t in sl}
-    cal = D.earnings_calendar(set(held) | set(sl) | set(extra), days=7)
+    cal = D.earnings_calendar(set(held) | set(sl) | set(extra) | set(df.index[df['marketCap'].fillna(0) > 2e11]), fund, days=7)
     fx = D.usd_ron()
     ph = A.portfolio_health(pf, df, fx, cfg)
 
@@ -320,11 +320,9 @@ def render(now, cfg, df, spy, ph, ai, fx, movers, eightk, filings, buys, big_sel
 
     if cal:
         L += ["", "📅 <b>Rezultate în următoarele 7 zile</b>"]
-        when = {"time-pre-market": "înainte de deschidere", "time-after-hours": "după închidere"}
-        for c in sorted(cal, key=lambda c: c["date"]):
+        for c in cal:
             mine = " ⭐" if c["ticker"] in held else ""
-            L.append(f"{c['date'][5:]} <b>{c['ticker']}</b>{mine} {when.get(c['time'], '')} "
-                     f"{('· EPS estimat ' + esc(c['eps_forecast'])) if c.get('eps_forecast') else ''}")
+            L.append(f"{c['date'][8:]}.{c['date'][5:7]} <b>{c['ticker']}</b>{mine} {c['time']}")
 
     if ai.get("atentie"):
         L += ["", "👀 <b>De urmărit azi</b>"] + [f"• {esc(a)}" for a in ai["atentie"]]

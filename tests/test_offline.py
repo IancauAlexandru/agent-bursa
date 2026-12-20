@@ -45,7 +45,7 @@ D.eightk_items = lambda cik, acc: ["Results of Operations and Financial Conditio
 D.press_release_text = lambda cik, acc: "Revenue grew 12%..."
 D.insider_trades = lambda f, limit=250: [{"ticker": "MSFT", "owner": "Jane Doe", "title": "CFO", "type": "cumpărare", "shares": 100, "price": 400, "value": 40000, "planned": False, "filed": "2026-12-18", "url": "u"}]
 D.news = lambda t, hours=48, n=6: [{"title": f"{t} beats <estimates> & raises guidance", "link": "https://x.com/a?b=1&c=2", "source": "", "ts": 0}]
-D.earnings_calendar = lambda t, days=7: [{"date": "2026-12-22", "ticker": "MSFT", "time": "time-after-hours", "eps_forecast": "$3.10", "last_year_eps": ""}]
+D.earnings_calendar = lambda t, fund, days=7: [{"date": "2026-12-22", "ticker": "MSFT", "time": "după închidere"}]
 D.usd_ron = lambda: {"rate": 4.35, "date": "2026-12-18", "source": "BNR"}
 
 def fake_llm(system, prompt, max_tokens=8192):
