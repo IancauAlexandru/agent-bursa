@@ -170,7 +170,7 @@ def portfolio_health(pf, df, fx, cfg):
         if r["weight"] > cfg.get("max_position_pct", 15):
             why.append(f"{r['weight']:.1f}% din portofoliu, peste limita de {cfg.get('max_position_pct', 15)}%")
         if r["pl_pct"] <= cfg.get("stop_loss_pct", -15):
-            why.append(f"{r["pl_pct"]:.1f}% față de prețul mediu, pragul de stop-loss e atins")
+            why.append(f"{r['pl_pct']:.1f}% față de prețul mediu, pragul de stop-loss e atins")
         if r["pl_pct"] >= cfg.get("take_profit_pct", 40):
             why.append(f"câștig de {r['pl_pct']:.0f}%, poți securiza o parte din profit")
         if r["above_sma200"] is False:
