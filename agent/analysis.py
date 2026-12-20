@@ -97,6 +97,8 @@ def score_universe(tech, fund, meta):
     num = [c for c in df.columns if c not in ("name", "sector", "date", "above_sma50", "above_sma200")]
     df[num] = df[num].apply(pd.to_numeric, errors="coerce")
 
+    # Dividend yield in %, from the annual dividend and today's price (Yahoo's own field changed units).
+    df["dividendYield"] = (df["dividendRate"].fillna(0) / df["price"] * 100).where(df["price"] > 0).round(2)
     pe = df["forwardPE"].where(df["forwardPE"] > 0).fillna(df["trailingPE"].where(df["trailingPE"] > 0))
     df["pe_used"] = pe
     df["fcf_yield"] = (df["freeCashflow"] / df["marketCap"] * 100).where(df["marketCap"] > 0)

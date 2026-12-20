@@ -127,10 +127,7 @@ def fetch_fundamentals(tickers, refresh_n=120, must=()):
             info = {}
         if info.get("marketCap") or info.get("trailingPE") or info.get("longName"):
             rec = {k: info.get(k) for k in FUND_FIELDS}
-            # yfinance has returned dividendYield both as 0.012 and as 1.2; store as percent.
-            dy = rec.get("dividendYield")
-            if dy is not None and dy < 0.3:
-                rec["dividendYield"] = dy * 100
+            # Yahoo's dividendYield unit has changed over time; scoring recomputes it from dividendRate/price.
             rec["_ts"] = datetime.utcnow().isoformat(timespec="seconds")
             cache[t] = rec
             ok += 1

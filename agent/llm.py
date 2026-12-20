@@ -56,7 +56,7 @@ def ask_json(system, prompt, max_tokens=8192):
     for model in pick_model()[:4]:
         try:
             r = _session.post(f"{API}/models/{model}:generateContent", params={"key": _key()},
-                              json=body, timeout=180)
+                              json=body, timeout=120)
             if r.status_code != 200:
                 log(f"Gemini {model} HTTP {r.status_code}: {r.text[:200]}")
                 continue

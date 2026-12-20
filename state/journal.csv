@@ -1,9 +1,0 @@
-rec_date,ticker,action,style,price_at_rec,target,stop,spy_at_rec,rationale,price_now,return_pct,spy_return_pct,status,closed_date
-2026-12-20,MU,CUMPĂRĂ,dividende,806.37,950.0,740.0,727.39,"Micron oferă un dividend excepțional de 7% și un P/E foarte scăzut de 3.9, având contracte ferme pe capacitatea HBM pentru date AI.",806.37,0,0,deschisă,
-2026-12-20,CBOE,CUMPĂRĂ,swing,370.69,410.0,350.0,727.39,"Scor swing excelent (91) și momentum puternic, beneficiind de volatilitate și volume mari de tranzacționare în piață.",370.69,0,0,deschisă,
-2026-12-20,REGN,CUMPĂRĂ,swing,1029.9,1150.0,970.0,727.39,"Titlu din Sănătate cu scor swing 88, calitate ridicată și creștere puternică a veniturilor (36%), aflat peste SMA200.",1029.9,0,0,deschisă,
-2026-12-20,VST,CUMPĂRĂ,termen lung,139.86,170.0,125.0,727.39,"Beneficiar direct al cererii de energie pentru centre de date AI, având acorduri nucleare strategice cu Amazon și Meta.",139.86,0,0,deschisă,
-2026-12-20,AMZN,REDUCE,portofoliu,264.38,290.0,240.0,727.39,Câștig de 47%. Se recomandă marcarea parțială a profitului pentru reducerea expunerii pe consum ciclic.,264.38,0,0,deschisă,
-2026-12-20,ASML,REDUCE,portofoliu,1434.43,1600.0,1350.0,727.39,"Depășește limita de 15% (are 18.4%), este sub SMA200 și a atins pragul de stop-loss.",1434.43,0,0,deschisă,
-2026-12-20,MSFT,REDUCE,portofoliu,452.15,500.0,420.0,727.39,Depășește limita de 15% din portofoliu. Se recomandă reechilibrarea sectorului tehnologic.,452.15,0,0,deschisă,
-2026-12-20,NVDA,REDUCE,portofoliu,141.22,165.0,130.0,727.39,"Depășește limita de 15% (18.2%), are pierdere de -24.4% și evoluează sub SMA200.",141.22,0,0,deschisă,
