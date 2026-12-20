@@ -29,7 +29,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.010299999,
-  "_ts": "2026-12-20T17:08:56"
+  "_ts": "2026-12-20T17:21:46"
  },
  "DVN": {
   "trailingPE": 9.366133,
@@ -61,7 +61,7 @@
   "earningsTimestamp": 1793912400,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.0228,
-  "_ts": "2026-12-20T17:08:57"
+  "_ts": "2026-12-20T17:21:46"
  },
  "ASML": {
   "trailingPE": 35.400543,
@@ -93,7 +93,7 @@
   "earningsTimestamp": 1801056600,
   "exDividendDate": 1793059200,
   "shortPercentOfFloat": 0.0055,
-  "_ts": "2026-12-20T17:08:57"
+  "_ts": "2026-12-20T17:21:46"
  },
  "MAIN": {
   "trailingPE": 11.700611,
@@ -125,7 +125,7 @@
   "earningsTimestamp": 1793912400,
   "exDividendDate": 1799366400,
   "shortPercentOfFloat": 0.0942,
-  "_ts": "2026-12-20T17:08:58"
+  "_ts": "2026-12-20T17:21:47"
  },
  "MO": {
   "trailingPE": 15.621677,
@@ -157,7 +157,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1798416000,
   "shortPercentOfFloat": 0.0226,
-  "_ts": "2026-12-20T17:08:58"
+  "_ts": "2026-12-20T17:21:47"
  },
  "MSFT": {
   "trailingPE": 23.598642,
@@ -189,7 +189,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": 1802908800,
   "shortPercentOfFloat": 0.0108,
-  "_ts": "2026-12-20T17:08:59"
+  "_ts": "2026-12-20T17:21:48"
  },
  "NVDA": {
   "trailingPE": 14.802936,
@@ -221,7 +221,7 @@
   "earningsTimestamp": 1794949200,
   "exDividendDate": 1796169600,
   "shortPercentOfFloat": 0.014400001,
-  "_ts": "2026-12-20T17:08:59"
+  "_ts": "2026-12-20T17:21:48"
  },
  "PEP": {
   "trailingPE": 17.163794,
@@ -253,7 +253,7 @@
   "earningsTimestamp": 1802266200,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.0241,
-  "_ts": "2026-12-20T17:08:59"
+  "_ts": "2026-12-20T17:21:49"
  },
  "IBKR": {
   "trailingPE": 32.289684,
@@ -285,7 +285,7 @@
   "earningsTimestamp": 1792094400,
   "exDividendDate": 1796083200,
   "shortPercentOfFloat": 0.043,
-  "_ts": "2026-12-20T17:09:00"
+  "_ts": "2026-12-20T17:21:49"
  },
  "MMM": {
   "trailingPE": 27.109648,
@@ -317,7 +317,7 @@
   "earningsTimestamp": 1792499400,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.0217,
-  "_ts": "2026-12-20T17:11:45"
+  "_ts": "2026-12-20T17:24:26"
  },
  "AOS": {
   "trailingPE": 17.240793,
@@ -349,7 +349,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1793318400,
   "shortPercentOfFloat": 0.1178,
-  "_ts": "2026-12-20T17:11:46"
+  "_ts": "2026-12-20T17:24:27"
  },
  "ABT": {
   "trailingPE": 38.719555,
@@ -381,7 +381,7 @@
   "earningsTimestamp": 1792585800,
   "exDividendDate": 1799971200,
   "shortPercentOfFloat": 0.0111,
-  "_ts": "2026-12-20T17:11:47"
+  "_ts": "2026-12-20T17:24:28"
  },
  "ABBV": {
   "trailingPE": 48.998283,
@@ -413,7 +413,7 @@
   "earningsTimestamp": 1793363400,
   "exDividendDate": 1799971200,
   "shortPercentOfFloat": 0.0109,
-  "_ts": "2026-12-20T17:11:48"
+  "_ts": "2026-12-20T17:24:29"
  },
  "ACN": {
   "trailingPE": 15.7776985,
@@ -445,7 +445,7 @@
   "earningsTimestamp": 1805373000,
   "exDividendDate": 1791849600,
   "shortPercentOfFloat": 0.0382,
-  "_ts": "2026-12-20T17:11:48"
+  "_ts": "2026-12-20T17:24:29"
  },
  "ADBE": {
   "trailingPE": 11.079956,
@@ -477,7 +477,7 @@
   "earningsTimestamp": 1796850000,
   "exDividendDate": 1111622400,
   "shortPercentOfFloat": 0.0512,
-  "_ts": "2026-12-20T17:11:49"
+  "_ts": "2026-12-20T17:24:29"
  },
  "AMD": {
   "trailingPE": 109.58121,
@@ -509,7 +509,7 @@
   "earningsTimestamp": 1793739600,
   "exDividendDate": 798940800,
   "shortPercentOfFloat": 0.0273,
-  "_ts": "2026-12-20T17:11:49"
+  "_ts": "2026-12-20T17:24:30"
  },
  "AFL": {
   "trailingPE": 16.588322,
@@ -541,7 +541,7 @@
   "earningsTimestamp": 1801688400,
   "exDividendDate": 1802822400,
   "shortPercentOfFloat": 0.0217,
-  "_ts": "2026-12-20T17:11:50"
+  "_ts": "2026-12-20T17:24:30"
  },
  "A": {
   "trailingPE": 35.980507,
@@ -573,7 +573,7 @@
   "earningsTimestamp": 1795467600,
   "exDividendDate": 1799107200,
   "shortPercentOfFloat": 0.0186,
-  "_ts": "2026-12-20T17:11:50"
+  "_ts": "2026-12-20T17:24:31"
  },
  "APD": {
   "trailingPE": 121.05439,
@@ -605,7 +605,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1799020800,
   "shortPercentOfFloat": 0.020499999,
-  "_ts": "2026-12-20T17:11:51"
+  "_ts": "2026-12-20T17:24:31"
  },
  "ABNB": {
   "trailingPE": 34.205936,
@@ -637,7 +637,7 @@
   "earningsTimestamp": 1793912400,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0324,
-  "_ts": "2026-12-20T17:11:51"
+  "_ts": "2026-12-20T17:24:32"
  },
  "AKAM": {
   "trailingPE": 43.8125,
@@ -669,7 +669,7 @@
   "earningsTimestamp": 1793912400,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.2123,
-  "_ts": "2026-12-20T17:11:51"
+  "_ts": "2026-12-20T17:24:32"
  },
  "ALB": {
   "trailingPE": 19.58554,
@@ -701,7 +701,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1797552000,
   "shortPercentOfFloat": 0.0011,
-  "_ts": "2026-12-20T17:11:52"
+  "_ts": "2026-12-20T17:24:32"
  },
  "ARE": {
   "trailingPE": null,
@@ -733,7 +733,7 @@
   "earningsTimestamp": 1800910800,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.0504,
-  "_ts": "2026-12-20T17:11:52"
+  "_ts": "2026-12-20T17:24:33"
  },
  "ALGN": {
   "trailingPE": 20.728838,
@@ -765,7 +765,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.073,
-  "_ts": "2026-12-20T17:11:53"
+  "_ts": "2026-12-20T17:24:33"
  },
  "ALLE": {
   "trailingPE": 22.840052,
@@ -797,7 +797,7 @@
   "earningsTimestamp": 1792672200,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.027,
-  "_ts": "2026-12-20T17:11:53"
+  "_ts": "2026-12-20T17:24:34"
  },
  "LNT": {
   "trailingPE": 19.31198,
@@ -829,7 +829,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": 1793318400,
   "shortPercentOfFloat": 0.1066,
-  "_ts": "2026-12-20T17:11:54"
+  "_ts": "2026-12-20T17:24:34"
  },
  "ALL": {
   "trailingPE": 5.8369017,
@@ -861,7 +861,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1795996800,
   "shortPercentOfFloat": 0.0004,
-  "_ts": "2026-12-20T17:11:54"
+  "_ts": "2026-12-20T17:24:34"
  },
  "GOOGL": {
   "trailingPE": 14.751436,
@@ -893,7 +893,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": 1796601600,
   "shortPercentOfFloat": 0.0149,
-  "_ts": "2026-12-20T17:11:54"
+  "_ts": "2026-12-20T17:24:35"
  },
  "GOOG": {
   "trailingPE": 14.548824,
@@ -925,7 +925,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": 1796601600,
   "shortPercentOfFloat": null,
-  "_ts": "2026-12-20T17:11:55"
+  "_ts": "2026-12-20T17:24:35"
  },
  "AMCR": {
   "trailingPE": 17.403433,
@@ -957,7 +957,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1795564800,
   "shortPercentOfFloat": 0.052199997,
-  "_ts": "2026-12-20T17:11:55"
+  "_ts": "2026-12-20T17:24:36"
  },
  "AEE": {
   "trailingPE": 18.56,
@@ -989,7 +989,7 @@
   "earningsTimestamp": 1793912400,
   "exDividendDate": 1796688000,
   "shortPercentOfFloat": 0.0563,
-  "_ts": "2026-12-20T17:11:56"
+  "_ts": "2026-12-20T17:24:36"
  },
  "AEP": {
   "trailingPE": 20.261438,
@@ -1021,7 +1021,7 @@
   "earningsTimestamp": 1803562200,
   "exDividendDate": 1794268800,
   "shortPercentOfFloat": 0.047,
-  "_ts": "2026-12-20T17:11:56"
+  "_ts": "2026-12-20T17:24:37"
  },
  "AXP": {
   "trailingPE": 17.02648,
@@ -1053,7 +1053,7 @@
   "earningsTimestamp": 1801229400,
   "exDividendDate": 1799366400,
   "shortPercentOfFloat": 0.0216,
-  "_ts": "2026-12-20T17:11:57"
+  "_ts": "2026-12-20T17:24:37"
  },
  "AIG": {
   "trailingPE": 12.150082,
@@ -1085,7 +1085,7 @@
   "earningsTimestamp": 1793739600,
   "exDividendDate": 1797379200,
   "shortPercentOfFloat": 0.026800001,
-  "_ts": "2026-12-20T17:11:57"
+  "_ts": "2026-12-20T17:24:37"
  },
  "AMT": {
   "trailingPE": 27.612814,
@@ -1117,7 +1117,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1798502400,
   "shortPercentOfFloat": 0.0165,
-  "_ts": "2026-12-20T17:11:57"
+  "_ts": "2026-12-20T17:24:38"
  },
  "AWK": {
   "trailingPE": 26.573402,
@@ -1149,7 +1149,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": 1802131200,
   "shortPercentOfFloat": 0.105900005,
-  "_ts": "2026-12-20T17:11:58"
+  "_ts": "2026-12-20T17:24:38"
  },
  "AMP": {
   "trailingPE": 10.586711,
@@ -1181,7 +1181,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1794182400,
   "shortPercentOfFloat": 0.045100003,
-  "_ts": "2026-12-20T17:11:58"
+  "_ts": "2026-12-20T17:24:39"
  },
  "AME": {
   "trailingPE": 33.850494,
@@ -1213,7 +1213,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.0182,
-  "_ts": "2026-12-20T17:11:59"
+  "_ts": "2026-12-20T17:24:39"
  },
  "AMGN": {
   "trailingPE": 27.361336,
@@ -1245,7 +1245,7 @@
   "earningsTimestamp": 1793739600,
   "exDividendDate": 1802390400,
   "shortPercentOfFloat": 0.0275,
-  "_ts": "2026-12-20T17:11:59"
+  "_ts": "2026-12-20T17:24:40"
  },
  "APH": {
   "trailingPE": 33.598293,
@@ -1277,7 +1277,7 @@
   "earningsTimestamp": 1801056600,
   "exDividendDate": 1797897600,
   "shortPercentOfFloat": 0.0124,
-  "_ts": "2026-12-20T17:12:00"
+  "_ts": "2026-12-20T17:24:40"
  },
  "ADI": {
   "trailingPE": 35.54211,
@@ -1309,7 +1309,7 @@
   "earningsTimestamp": 1795527000,
   "exDividendDate": 1796601600,
   "shortPercentOfFloat": 0.0255,
-  "_ts": "2026-12-20T17:12:00"
+  "_ts": "2026-12-20T17:24:41"
  },
  "AON": {
   "trailingPE": 17.5156,
@@ -1341,7 +1341,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": 1793577600,
   "shortPercentOfFloat": 0.0187,
-  "_ts": "2026-12-20T17:12:01"
+  "_ts": "2026-12-20T17:24:41"
  },
  "APA": {
   "trailingPE": 6.549593,
@@ -1373,7 +1373,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1800576000,
   "shortPercentOfFloat": 0.0912,
-  "_ts": "2026-12-20T17:12:01"
+  "_ts": "2026-12-20T17:24:41"
  },
  "APO": {
   "trailingPE": null,
@@ -1405,7 +1405,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": 1794960000,
   "shortPercentOfFloat": 0.0427,
-  "_ts": "2026-12-20T17:12:01"
+  "_ts": "2026-12-20T17:24:42"
  },
  "AAPL": {
   "trailingPE": 36.59372,
@@ -1437,7 +1437,7 @@
   "earningsTimestamp": 1793653200,
   "exDividendDate": 1794441600,
   "shortPercentOfFloat": 0.0114,
-  "_ts": "2026-12-20T17:12:02"
+  "_ts": "2026-12-20T17:24:42"
  },
  "APP": {
   "trailingPE": 30.315044,
@@ -1469,7 +1469,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0427,
-  "_ts": "2026-12-20T17:12:02"
+  "_ts": "2026-12-20T17:24:43"
  },
  "APTV": {
   "trailingPE": 10.125698,
@@ -1501,7 +1501,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": 1580774400,
   "shortPercentOfFloat": 0.0783,
-  "_ts": "2026-12-20T17:12:03"
+  "_ts": "2026-12-20T17:24:43"
  },
  "ACGL": {
   "trailingPE": 8.152157,
@@ -1533,7 +1533,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": 1731888000,
   "shortPercentOfFloat": 0.0315,
-  "_ts": "2026-12-20T17:12:03"
+  "_ts": "2026-12-20T17:24:43"
  },
  "ADM": {
   "trailingPE": 12.060784,
@@ -1565,7 +1565,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": 1794960000,
   "shortPercentOfFloat": 0.044899996,
-  "_ts": "2026-12-20T17:12:04"
+  "_ts": "2026-12-20T17:24:44"
  },
  "ARES": {
   "trailingPE": 102.631996,
@@ -1597,7 +1597,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1797465600,
   "shortPercentOfFloat": 0.1313,
-  "_ts": "2026-12-20T17:12:04"
+  "_ts": "2026-12-20T17:24:44"
  },
  "ANET": {
   "trailingPE": 60.64343,
@@ -1629,7 +1629,7 @@
   "earningsTimestamp": 1793739600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0134000005,
-  "_ts": "2026-12-20T17:12:04"
+  "_ts": "2026-12-20T17:24:45"
  },
  "AJG": {
   "trailingPE": 42.8229,
@@ -1661,7 +1661,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": 1796601600,
   "shortPercentOfFloat": 0.032899998,
-  "_ts": "2026-12-20T17:12:05"
+  "_ts": "2026-12-20T17:24:45"
  },
  "AIZ": {
   "trailingPE": 13.97577,
@@ -1693,7 +1693,7 @@
   "earningsTimestamp": 1793739600,
   "exDividendDate": 1796601600,
   "shortPercentOfFloat": 0.0361,
-  "_ts": "2026-12-20T17:12:05"
+  "_ts": "2026-12-20T17:24:45"
  },
  "T": {
   "trailingPE": 12.175258,
@@ -1725,7 +1725,7 @@
   "earningsTimestamp": 1801056600,
   "exDividendDate": 1799625600,
   "shortPercentOfFloat": 0.0224,
-  "_ts": "2026-12-20T17:12:06"
+  "_ts": "2026-12-20T17:24:46"
  },
  "ATO": {
   "trailingPE": 19.197882,
@@ -1757,7 +1757,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1795392000,
   "shortPercentOfFloat": 0.0271,
-  "_ts": "2026-12-20T17:12:06"
+  "_ts": "2026-12-20T17:24:47"
  },
  "ADSK": {
   "trailingPE": 25.313635,
@@ -1821,7 +1821,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": 1796947200,
   "shortPercentOfFloat": 0.028399998,
-  "_ts": "2026-12-20T17:12:07"
+  "_ts": "2026-12-20T17:24:47"
  },
  "AZO": {
   "trailingPE": 18.414534,
@@ -1853,7 +1853,7 @@
   "earningsTimestamp": 1796736600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.03,
-  "_ts": "2026-12-20T17:12:08"
+  "_ts": "2026-12-20T17:24:48"
  },
  "AVY": {
   "trailingPE": 18.673843,
@@ -1885,7 +1885,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1796169600,
   "shortPercentOfFloat": 0.027999999,
-  "_ts": "2026-12-20T17:12:08"
+  "_ts": "2026-12-20T17:24:48"
  },
  "AXON": {
   "trailingPE": 133.17523,
@@ -1917,7 +1917,7 @@
   "earningsTimestamp": 1793912400,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0801,
-  "_ts": "2026-12-20T17:12:08"
+  "_ts": "2026-12-20T17:24:48"
  },
  "BKR": {
   "trailingPE": 15.733334,
@@ -1949,7 +1949,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": 1794268800,
   "shortPercentOfFloat": 0.0328,
-  "_ts": "2026-12-20T17:12:09"
+  "_ts": "2026-12-20T17:24:49"
  },
  "BALL": {
   "trailingPE": 31.64467,
@@ -1981,7 +1981,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": 1796083200,
   "shortPercentOfFloat": 0.0429,
-  "_ts": "2026-12-20T17:12:09"
+  "_ts": "2026-12-20T17:24:49"
  },
  "BAC": {
   "trailingPE": 11.007092,
@@ -2013,7 +2013,7 @@
   "earningsTimestamp": 1800019800,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.0,
-  "_ts": "2026-12-20T17:12:10"
+  "_ts": "2026-12-20T17:24:50"
  },
  "BAX": {
   "trailingPE": null,
@@ -2031,7 +2031,7 @@
   "currentRatio": 1.792,
   "freeCashflow": 1222499968,
   "marketCap": 13321715712,
-  "dividendYield": 16.0,
+  "dividendYield": 0.16,
   "dividendRate": 0.04,
   "payoutRatio": 1.5467,
   "fiveYearAvgDividendYield": 1.23,
@@ -2045,7 +2045,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1795737600,
   "shortPercentOfFloat": 0.078,
-  "_ts": "2026-12-20T17:12:10"
+  "_ts": "2026-12-20T17:24:50"
  },
  "BDX": {
   "trailingPE": 40.931103,
@@ -2077,7 +2077,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1796860800,
   "shortPercentOfFloat": 0.030299999,
-  "_ts": "2026-12-20T17:12:11"
+  "_ts": "2026-12-20T17:24:50"
  },
  "BRK.B": {
   "trailingPE": 15.85498,
@@ -2109,7 +2109,7 @@
   "earningsTimestamp": 1794085200,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0099,
-  "_ts": "2026-12-20T17:12:11"
+  "_ts": "2026-12-20T17:24:51"
  },
  "BBY": {
   "trailingPE": 13.322223,
@@ -2141,7 +2141,7 @@
   "earningsTimestamp": 1795527000,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.0954,
-  "_ts": "2026-12-20T17:12:12"
+  "_ts": "2026-12-20T17:24:51"
  },
  "BIIB": {
   "trailingPE": 129.32468,
@@ -2173,7 +2173,7 @@
   "earningsTimestamp": 1801747800,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0388,
-  "_ts": "2026-12-20T17:12:12"
+  "_ts": "2026-12-20T17:24:52"
  },
  "BLK": {
   "trailingPE": 24.888865,
@@ -2205,7 +2205,7 @@
   "earningsTimestamp": 1791981000,
   "exDividendDate": 1796688000,
   "shortPercentOfFloat": 0.0153,
-  "_ts": "2026-12-20T17:12:12"
+  "_ts": "2026-12-20T17:24:52"
  },
  "BX": {
   "trailingPE": 25.31626,
@@ -2237,7 +2237,7 @@
   "earningsTimestamp": 1792672200,
   "exDividendDate": 1793577600,
   "shortPercentOfFloat": 0.0294,
-  "_ts": "2026-12-20T17:12:13"
+  "_ts": "2026-12-20T17:24:53"
  },
  "XYZ": {
   "trailingPE": 97.17105,
@@ -2269,7 +2269,7 @@
   "earningsTimestamp": 1793739600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0306,
-  "_ts": "2026-12-20T17:12:13"
+  "_ts": "2026-12-20T17:24:53"
  },
  "BE": {
   "trailingPE": 128.23494,
@@ -2301,7 +2301,7 @@
   "earningsTimestamp": 1792699200,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0954,
-  "_ts": "2026-12-20T17:12:14"
+  "_ts": "2026-12-20T17:24:53"
  },
  "BNY": {
   "trailingPE": 15.571429,
@@ -2333,7 +2333,7 @@
   "earningsTimestamp": 1800019800,
   "exDividendDate": 1792972800,
   "shortPercentOfFloat": 0.0002,
-  "_ts": "2026-12-20T17:12:14"
+  "_ts": "2026-12-20T17:24:54"
  },
  "BA": {
   "trailingPE": 15.712563,
@@ -2365,7 +2365,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1581552000,
   "shortPercentOfFloat": 0.00029999999,
-  "_ts": "2026-12-20T17:12:15"
+  "_ts": "2026-12-20T17:24:54"
  },
  "BKNG": {
   "trailingPE": 16.07765,
@@ -2397,7 +2397,7 @@
   "earningsTimestamp": 1793739600,
   "exDividendDate": 1796947200,
   "shortPercentOfFloat": 0.0215,
-  "_ts": "2026-12-20T17:12:15"
+  "_ts": "2026-12-20T17:24:55"
  },
  "BSX": {
   "trailingPE": 18.991562,
@@ -2429,7 +2429,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0215,
-  "_ts": "2026-12-20T17:12:16"
+  "_ts": "2026-12-20T17:24:55"
  },
  "BMY": {
   "trailingPE": 11.952174,
@@ -2461,7 +2461,7 @@
   "earningsTimestamp": 1801575000,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.0232,
-  "_ts": "2026-12-20T17:12:16"
+  "_ts": "2026-12-20T17:24:56"
  },
  "AVGO": {
   "trailingPE": 41.778847,
@@ -2493,7 +2493,7 @@
   "earningsTimestamp": 1804107600,
   "exDividendDate": 1797811200,
   "shortPercentOfFloat": 0.0128999995,
-  "_ts": "2026-12-20T17:12:16"
+  "_ts": "2026-12-20T17:24:56"
  },
  "BR": {
   "trailingPE": 21.161325,
@@ -2525,7 +2525,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": 1796860800,
   "shortPercentOfFloat": 0.0349,
-  "_ts": "2026-12-20T17:12:17"
+  "_ts": "2026-12-20T17:24:56"
  },
  "BRO": {
   "trailingPE": 22.571428,
@@ -2557,7 +2557,7 @@
   "earningsTimestamp": 1793044800,
   "exDividendDate": 1793750400,
   "shortPercentOfFloat": 0.0679,
-  "_ts": "2026-12-20T17:12:17"
+  "_ts": "2026-12-20T17:24:57"
  },
  "BF.B": {
   "trailingPE": 17.538462,
@@ -2589,7 +2589,7 @@
   "earningsTimestamp": 1796304600,
   "exDividendDate": 1796601600,
   "shortPercentOfFloat": 0.11,
-  "_ts": "2026-12-20T17:12:18"
+  "_ts": "2026-12-20T17:24:57"
  },
  "BG": {
   "trailingPE": 14.953608,
@@ -2621,7 +2621,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1802736000,
   "shortPercentOfFloat": 0.069,
-  "_ts": "2026-12-20T17:12:18"
+  "_ts": "2026-12-20T17:24:58"
  },
  "BXP": {
   "trailingPE": 18.787426,
@@ -2653,7 +2653,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": 1790726400,
   "shortPercentOfFloat": 0.1001,
-  "_ts": "2026-12-20T17:12:19"
+  "_ts": "2026-12-20T17:24:58"
  },
  "CHRW": {
   "trailingPE": 26.168192,
@@ -2685,7 +2685,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.0652,
-  "_ts": "2026-12-20T17:12:19"
+  "_ts": "2026-12-20T17:24:58"
  },
  "CDNS": {
   "trailingPE": 64.09683,
@@ -2717,7 +2717,7 @@
   "earningsTimestamp": 1793044800,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.026700001,
-  "_ts": "2026-12-20T17:12:19"
+  "_ts": "2026-12-20T17:24:59"
  },
  "CPT": {
   "trailingPE": 9.114769,
@@ -2749,7 +2749,7 @@
   "earningsTimestamp": 1793912400,
   "exDividendDate": 1797379200,
   "shortPercentOfFloat": 0.0675,
-  "_ts": "2026-12-20T17:12:20"
+  "_ts": "2026-12-20T17:24:59"
  },
  "COF": {
   "trailingPE": 10.474877,
@@ -2781,7 +2781,7 @@
   "earningsTimestamp": 1800997200,
   "exDividendDate": 1794787200,
   "shortPercentOfFloat": 0.0165,
-  "_ts": "2026-12-20T17:12:20"
+  "_ts": "2026-12-20T17:25:00"
  },
  "CAH": {
   "trailingPE": 34.69599,
@@ -2813,7 +2813,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1799020800,
   "shortPercentOfFloat": 0.0296,
-  "_ts": "2026-12-20T17:12:21"
+  "_ts": "2026-12-20T17:25:00"
  },
  "CCL": {
   "trailingPE": 13.76652,
@@ -2845,7 +2845,7 @@
   "earningsTimestamp": 1797600600,
   "exDividendDate": 1793923200,
   "shortPercentOfFloat": 0.030199999,
-  "_ts": "2026-12-20T17:12:21"
+  "_ts": "2026-12-20T17:25:00"
  },
  "CARR": {
   "trailingPE": null,
@@ -2877,7 +2877,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1800403200,
   "shortPercentOfFloat": 0.0323,
-  "_ts": "2026-12-20T17:12:22"
+  "_ts": "2026-12-20T17:25:01"
  },
  "CVNA": {
   "trailingPE": 37.39906,
@@ -2909,7 +2909,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.1338,
-  "_ts": "2026-12-20T17:12:22"
+  "_ts": "2026-12-20T17:25:01"
  },
  "CASY": {
   "trailingPE": 36.624172,
@@ -2941,7 +2941,7 @@
   "earningsTimestamp": 1796763600,
   "exDividendDate": 1801440000,
   "shortPercentOfFloat": 0.077199996,
-  "_ts": "2026-12-20T17:12:22"
+  "_ts": "2026-12-20T17:25:02"
  },
  "CAT": {
   "trailingPE": 22.352642,
@@ -2973,7 +2973,7 @@
   "earningsTimestamp": 1801575000,
   "exDividendDate": 1800576000,
   "shortPercentOfFloat": 0.0252,
-  "_ts": "2026-12-20T17:12:23"
+  "_ts": "2026-12-20T17:25:02"
  },
  "CBOE": {
   "trailingPE": 25.922377,
@@ -3005,7 +3005,7 @@
   "earningsTimestamp": 1801834200,
   "exDividendDate": 1795996800,
   "shortPercentOfFloat": 0.0298,
-  "_ts": "2026-12-20T17:12:23"
+  "_ts": "2026-12-20T17:25:03"
  },
  "CBRE": {
   "trailingPE": 28.837257,
@@ -3037,7 +3037,7 @@
   "earningsTimestamp": 1792672200,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.020299999,
-  "_ts": "2026-12-20T17:12:24"
+  "_ts": "2026-12-20T17:25:03"
  },
  "CDW": {
   "trailingPE": 21.715288,
@@ -3069,7 +3069,7 @@
   "earningsTimestamp": 1793799000,
   "exDividendDate": 1795564800,
   "shortPercentOfFloat": 0.077199996,
-  "_ts": "2026-12-20T17:12:24"
+  "_ts": "2026-12-20T17:25:03"
  },
  "COR": {
   "trailingPE": 19.465155,
@@ -3101,7 +3101,7 @@
   "earningsTimestamp": 1793799000,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.0226,
-  "_ts": "2026-12-20T17:12:25"
+  "_ts": "2026-12-20T17:25:04"
  },
  "CNC": {
   "trailingPE": 21.426115,
@@ -3133,7 +3133,7 @@
   "earningsTimestamp": 1802179800,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.028099999,
-  "_ts": "2026-12-20T17:12:25"
+  "_ts": "2026-12-20T17:25:04"
  },
  "CNP": {
   "trailingPE": 22.596592,
@@ -3165,7 +3165,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1802908800,
   "shortPercentOfFloat": 0.089099996,
-  "_ts": "2026-12-20T17:12:26"
+  "_ts": "2026-12-20T17:25:05"
  },
  "CF": {
   "trailingPE": 7.6833563,
@@ -3197,7 +3197,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1794787200,
   "shortPercentOfFloat": 0.0637,
-  "_ts": "2026-12-20T17:12:26"
+  "_ts": "2026-12-20T17:25:05"
  },
  "CRL": {
   "trailingPE": 371.67743,
@@ -3229,7 +3229,7 @@
   "earningsTimestamp": 1793799000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.073,
-  "_ts": "2026-12-20T17:12:26"
+  "_ts": "2026-12-20T17:25:06"
  },
  "SCHW": {
   "trailingPE": 15.725423,
@@ -3261,7 +3261,7 @@
   "earningsTimestamp": 1800538200,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.0,
-  "_ts": "2026-12-20T17:12:27"
+  "_ts": "2026-12-20T17:25:06"
  },
  "CHTR": {
   "trailingPE": 17.284775,
@@ -3293,7 +3293,7 @@
   "earningsTimestamp": 1801229400,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.4076,
-  "_ts": "2026-12-20T17:12:27"
+  "_ts": "2026-12-20T17:25:06"
  },
  "CVX": {
   "trailingPE": 14.726139,
@@ -3325,7 +3325,7 @@
   "earningsTimestamp": 1793363400,
   "exDividendDate": 1794960000,
   "shortPercentOfFloat": 0.014099999,
-  "_ts": "2026-12-20T17:12:28"
+  "_ts": "2026-12-20T17:25:07"
  },
  "CMG": {
   "trailingPE": 33.39252,
@@ -3357,7 +3357,7 @@
   "earningsTimestamp": 1801602000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0296,
-  "_ts": "2026-12-20T17:12:28"
+  "_ts": "2026-12-20T17:25:07"
  },
  "CB": {
   "trailingPE": 12.6402855,
@@ -3389,7 +3389,7 @@
   "earningsTimestamp": 1792526400,
   "exDividendDate": 1796947200,
   "shortPercentOfFloat": 0.0086,
-  "_ts": "2026-12-20T17:12:29"
+  "_ts": "2026-12-20T17:25:08"
  },
  "CHD": {
   "trailingPE": 33.661587,
@@ -3421,7 +3421,7 @@
   "earningsTimestamp": 1793363400,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.0508,
-  "_ts": "2026-12-20T17:12:29"
+  "_ts": "2026-12-20T17:25:08"
  },
  "CIEN": {
   "trailingPE": 50.48365,
@@ -3453,7 +3453,7 @@
   "earningsTimestamp": 1796909400,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0511,
-  "_ts": "2026-12-20T17:12:30"
+  "_ts": "2026-12-20T17:25:08"
  },
  "CI": {
   "trailingPE": 11.186649,
@@ -3485,7 +3485,7 @@
   "earningsTimestamp": 1801747800,
   "exDividendDate": 1796256000,
   "shortPercentOfFloat": 0.0249,
-  "_ts": "2026-12-20T17:12:30"
+  "_ts": "2026-12-20T17:25:09"
  },
  "CINF": {
   "trailingPE": 10.362089,
@@ -3517,7 +3517,7 @@
   "earningsTimestamp": 1793044800,
   "exDividendDate": 1797984000,
   "shortPercentOfFloat": 0.0298,
-  "_ts": "2026-12-20T17:12:30"
+  "_ts": "2026-12-20T17:25:09"
  },
  "CTAS": {
   "trailingPE": 44.278107,
@@ -3549,7 +3549,7 @@
   "earningsTimestamp": 1797514200,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.0436,
-  "_ts": "2026-12-20T17:12:31"
+  "_ts": "2026-12-20T17:25:10"
  },
  "CSCO": {
   "trailingPE": 34.832447,
@@ -3581,7 +3581,7 @@
   "earningsTimestamp": 1802293200,
   "exDividendDate": 1799020800,
   "shortPercentOfFloat": 0.0184,
-  "_ts": "2026-12-20T17:12:31"
+  "_ts": "2026-12-20T17:25:10"
  },
  "C": {
   "trailingPE": 10.7641325,
@@ -3613,7 +3613,7 @@
   "earningsTimestamp": 1799933400,
   "exDividendDate": 1793577600,
   "shortPercentOfFloat": 0.00029999999,
-  "_ts": "2026-12-20T17:12:32"
+  "_ts": "2026-12-20T17:25:11"
  },
  "CFG": {
   "trailingPE": 11.0525255,
@@ -3645,7 +3645,7 @@
   "earningsTimestamp": 1800019800,
   "exDividendDate": 1793318400,
   "shortPercentOfFloat": 0.0001,
-  "_ts": "2026-12-20T17:12:32"
+  "_ts": "2026-12-20T17:25:11"
  },
  "CLX": {
   "trailingPE": 19.634892,
@@ -3677,7 +3677,7 @@
   "earningsTimestamp": 1793653200,
   "exDividendDate": 1801008000,
   "shortPercentOfFloat": 0.082100004,
-  "_ts": "2026-12-20T17:12:33"
+  "_ts": "2026-12-20T17:25:11"
  },
  "CME": {
   "trailingPE": 25.596722,
@@ -3709,7 +3709,7 @@
   "earningsTimestamp": 1801661400,
   "exDividendDate": 1796947200,
   "shortPercentOfFloat": 0.0148,
-  "_ts": "2026-12-20T17:12:33"
+  "_ts": "2026-12-20T17:25:12"
  },
  "CMS": {
   "trailingPE": 24.439716,
@@ -3741,7 +3741,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1793923200,
   "shortPercentOfFloat": 0.00029999999,
-  "_ts": "2026-12-20T17:12:34"
+  "_ts": "2026-12-20T17:25:12"
  },
  "KO": {
   "trailingPE": 27.384163,
@@ -3773,7 +3773,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1796083200,
   "shortPercentOfFloat": 0.0138,
-  "_ts": "2026-12-20T17:12:34"
+  "_ts": "2026-12-20T17:25:13"
  },
  "CTSH": {
   "trailingPE": 10.895986,
@@ -3805,7 +3805,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.0615,
-  "_ts": "2026-12-20T17:12:34"
+  "_ts": "2026-12-20T17:25:13"
  },
  "COHR": {
   "trailingPE": 59.501015,
@@ -3837,7 +3837,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.059699997,
-  "_ts": "2026-12-20T17:12:35"
+  "_ts": "2026-12-20T17:25:14"
  },
  "COIN": {
   "trailingPE": null,
@@ -3869,7 +3869,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.1267,
-  "_ts": "2026-12-20T17:12:35"
+  "_ts": "2026-12-20T17:25:14"
  },
  "CL": {
   "trailingPE": 36.615383,
@@ -3901,7 +3901,7 @@
   "earningsTimestamp": 1793363400,
   "exDividendDate": 1800489600,
   "shortPercentOfFloat": 0.03,
-  "_ts": "2026-12-20T17:12:36"
+  "_ts": "2026-12-20T17:25:14"
  },
  "CMCSA": {
   "trailingPE": 8.091186,
@@ -3933,7 +3933,7 @@
   "earningsTimestamp": 1801143000,
   "exDividendDate": 1799193600,
   "shortPercentOfFloat": 0.028199999,
-  "_ts": "2026-12-20T17:12:36"
+  "_ts": "2026-12-20T17:25:15"
  },
  "FIX": {
   "trailingPE": 26.293304,
@@ -3965,7 +3965,7 @@
   "earningsTimestamp": 1792699200,
   "exDividendDate": 1794441600,
   "shortPercentOfFloat": 0.045100003,
-  "_ts": "2026-12-20T17:12:37"
+  "_ts": "2026-12-20T17:25:15"
  },
  "COP": {
   "trailingPE": 13.678609,
@@ -3997,7 +3997,7 @@
   "earningsTimestamp": 1801747800,
   "exDividendDate": 1794787200,
   "shortPercentOfFloat": 0.0166,
-  "_ts": "2026-12-20T17:12:37"
+  "_ts": "2026-12-20T17:25:16"
  },
  "ED": {
   "trailingPE": 18.452648,
@@ -4029,7 +4029,7 @@
   "earningsTimestamp": 1793912400,
   "exDividendDate": 1794960000,
   "shortPercentOfFloat": 0.0369,
-  "_ts": "2026-12-20T17:12:38"
+  "_ts": "2026-12-20T17:25:16"
  },
  "STZ": {
   "trailingPE": 12.25763,
@@ -4061,7 +4061,7 @@
   "earningsTimestamp": 1799269200,
   "exDividendDate": 1793318400,
   "shortPercentOfFloat": 0.0621,
-  "_ts": "2026-12-20T17:12:38"
+  "_ts": "2026-12-20T17:25:16"
  },
  "AMAT": {
   "trailingPE": 25.867615,
@@ -4093,7 +4093,7 @@
   "earningsTimestamp": 1794517200,
   "exDividendDate": 1803513600,
   "shortPercentOfFloat": 0.0278,
-  "_ts": "2026-12-20T17:09:00"
+  "_ts": "2026-12-20T17:21:49"
  },
  "CEG": {
   "trailingPE": 21.999199,
@@ -4125,7 +4125,7 @@
   "earningsTimestamp": 1794231000,
   "exDividendDate": 1794787200,
   "shortPercentOfFloat": 0.0366,
-  "_ts": "2026-12-20T17:09:01"
+  "_ts": "2026-12-20T17:21:50"
  },
  "COO": {
   "trailingPE": 18.84091,
@@ -4157,7 +4157,7 @@
   "earningsTimestamp": 1796331600,
   "exDividendDate": 1690329600,
   "shortPercentOfFloat": 0.060500003,
-  "_ts": "2026-12-20T17:09:01"
+  "_ts": "2026-12-20T17:21:50"
  },
  "CPRT": {
   "trailingPE": 21.831081,
@@ -4189,7 +4189,7 @@
   "earningsTimestamp": 1796131800,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0596,
-  "_ts": "2026-12-20T17:09:02"
+  "_ts": "2026-12-20T17:21:51"
  },
  "GLW": {
   "trailingPE": 45.190285,
@@ -4221,7 +4221,7 @@
   "earningsTimestamp": 1801056600,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.0255,
-  "_ts": "2026-12-20T17:09:02"
+  "_ts": "2026-12-20T17:21:51"
  },
  "CPAY": {
   "trailingPE": 25.920284,
@@ -4253,7 +4253,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.059,
-  "_ts": "2026-12-20T17:09:03"
+  "_ts": "2026-12-20T17:21:51"
  },
  "CSGP": {
   "trailingPE": 70.837204,
@@ -4285,7 +4285,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.035099998,
-  "_ts": "2026-12-20T17:09:03"
+  "_ts": "2026-12-20T17:21:52"
  },
  "COST": {
   "trailingPE": 47.49179,
@@ -4317,7 +4317,7 @@
   "earningsTimestamp": 1804194000,
   "exDividendDate": 1795478400,
   "shortPercentOfFloat": 0.02,
-  "_ts": "2026-12-20T17:09:03"
+  "_ts": "2026-12-20T17:21:52"
  },
  "CRH": {
   "trailingPE": 16.163843,
@@ -4349,7 +4349,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.0229,
-  "_ts": "2026-12-20T17:09:04"
+  "_ts": "2026-12-20T17:21:53"
  },
  "CRWD": {
   "trailingPE": 1962.6155,
@@ -4381,7 +4381,7 @@
   "earningsTimestamp": 1795440600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0293,
-  "_ts": "2026-12-20T17:09:04"
+  "_ts": "2026-12-20T17:21:53"
  },
  "CCI": {
   "trailingPE": 35.44488,
@@ -4413,7 +4413,7 @@
   "earningsTimestamp": 1792612800,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.028099999,
-  "_ts": "2026-12-20T17:09:05"
+  "_ts": "2026-12-20T17:21:53"
  },
  "CSX": {
   "trailingPE": 25.465609,
@@ -4445,7 +4445,7 @@
   "earningsTimestamp": 1792612800,
   "exDividendDate": 1795996800,
   "shortPercentOfFloat": 0.0211,
-  "_ts": "2026-12-20T17:09:05"
+  "_ts": "2026-12-20T17:21:54"
  },
  "CMI": {
   "trailingPE": 18.157585,
@@ -4477,7 +4477,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1795132800,
   "shortPercentOfFloat": 0.0336,
-  "_ts": "2026-12-20T17:09:06"
+  "_ts": "2026-12-20T17:21:54"
  },
  "CVS": {
   "trailingPE": 9.176539,
@@ -4509,7 +4509,7 @@
   "earningsTimestamp": 1793799000,
   "exDividendDate": 1792627200,
   "shortPercentOfFloat": 0.014199999,
-  "_ts": "2026-12-20T17:09:06"
+  "_ts": "2026-12-20T17:21:55"
  },
  "DHR": {
   "trailingPE": 38.797005,
@@ -4541,7 +4541,7 @@
   "earningsTimestamp": 1792585800,
   "exDividendDate": 1797984000,
   "shortPercentOfFloat": 0.0124,
-  "_ts": "2026-12-20T17:09:06"
+  "_ts": "2026-12-20T17:21:55"
  },
  "DRI": {
   "trailingPE": 23.822329,
@@ -4573,7 +4573,7 @@
   "earningsTimestamp": 1797600600,
   "exDividendDate": 1791504000,
   "shortPercentOfFloat": 0.0917,
-  "_ts": "2026-12-20T17:09:07"
+  "_ts": "2026-12-20T17:21:56"
  },
  "DDOG": {
   "trailingPE": 282.11108,
@@ -4605,7 +4605,7 @@
   "earningsTimestamp": 1793799000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0399,
-  "_ts": "2026-12-20T17:09:07"
+  "_ts": "2026-12-20T17:21:56"
  },
  "DVA": {
   "trailingPE": 12.213474,
@@ -4637,7 +4637,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.1538,
-  "_ts": "2026-12-20T17:09:08"
+  "_ts": "2026-12-20T17:21:56"
  },
  "DECK": {
   "trailingPE": 9.8567705,
@@ -4669,7 +4669,7 @@
   "earningsTimestamp": 1792699200,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0915,
-  "_ts": "2026-12-20T17:09:08"
+  "_ts": "2026-12-20T17:21:57"
  },
  "DE": {
   "trailingPE": 34.178375,
@@ -4701,7 +4701,7 @@
   "earningsTimestamp": 1795613400,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.020299999,
-  "_ts": "2026-12-20T17:09:09"
+  "_ts": "2026-12-20T17:21:57"
  },
  "DELL": {
   "trailingPE": 14.748126,
@@ -4733,7 +4733,7 @@
   "earningsTimestamp": 1795554000,
   "exDividendDate": 1800316800,
   "shortPercentOfFloat": 0.0422,
-  "_ts": "2026-12-20T17:09:09"
+  "_ts": "2026-12-20T17:21:58"
  },
  "DAL": {
   "trailingPE": 16.297405,
@@ -4765,7 +4765,7 @@
   "earningsTimestamp": 1791549000,
   "exDividendDate": 1792022400,
   "shortPercentOfFloat": 0.0248,
-  "_ts": "2026-12-20T17:09:09"
+  "_ts": "2026-12-20T17:21:58"
  },
  "DXCM": {
   "trailingPE": 31.284586,
@@ -4797,7 +4797,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.055,
-  "_ts": "2026-12-20T17:09:10"
+  "_ts": "2026-12-20T17:21:58"
  },
  "FANG": {
   "trailingPE": 22.86003,
@@ -4829,7 +4829,7 @@
   "earningsTimestamp": 1793653200,
   "exDividendDate": 1794441600,
   "shortPercentOfFloat": 0.048499998,
-  "_ts": "2026-12-20T17:09:10"
+  "_ts": "2026-12-20T17:21:59"
  },
  "DLR": {
   "trailingPE": 71.13169,
@@ -4861,7 +4861,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.0,
-  "_ts": "2026-12-20T17:09:11"
+  "_ts": "2026-12-20T17:21:59"
  },
  "DG": {
   "trailingPE": 18.338963,
@@ -4893,7 +4893,7 @@
   "earningsTimestamp": 1796304600,
   "exDividendDate": 1799107200,
   "shortPercentOfFloat": 0.027999999,
-  "_ts": "2026-12-20T17:09:11"
+  "_ts": "2026-12-20T17:22:00"
  },
  "DLTR": {
   "trailingPE": 17.865248,
@@ -4925,7 +4925,7 @@
   "earningsTimestamp": 1795527000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.066700004,
-  "_ts": "2026-12-20T17:09:12"
+  "_ts": "2026-12-20T17:22:00"
  },
  "D": {
   "trailingPE": 21.577557,
@@ -4957,7 +4957,7 @@
   "earningsTimestamp": 1793363400,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.0309,
-  "_ts": "2026-12-20T17:09:12"
+  "_ts": "2026-12-20T17:22:00"
  },
  "DPZ": {
   "trailingPE": 20.290909,
@@ -4989,7 +4989,7 @@
   "earningsTimestamp": 1791894600,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.070700005,
-  "_ts": "2026-12-20T17:09:13"
+  "_ts": "2026-12-20T17:22:01"
  },
  "DASH": {
   "trailingPE": 70.64609,
@@ -5021,7 +5021,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0364,
-  "_ts": "2026-12-20T17:09:13"
+  "_ts": "2026-12-20T17:22:01"
  },
  "DOV": {
   "trailingPE": 23.116688,
@@ -5053,7 +5053,7 @@
   "earningsTimestamp": 1801143000,
   "exDividendDate": 1795996800,
   "shortPercentOfFloat": 0.0479,
-  "_ts": "2026-12-20T17:09:13"
+  "_ts": "2026-12-20T17:22:02"
  },
  "DOW": {
   "trailingPE": null,
@@ -5085,7 +5085,7 @@
   "earningsTimestamp": 1801143000,
   "exDividendDate": 1795996800,
   "shortPercentOfFloat": 0.048800003,
-  "_ts": "2026-12-20T17:09:14"
+  "_ts": "2026-12-20T17:22:02"
  },
  "DHI": {
   "trailingPE": 12.917904,
@@ -5117,7 +5117,7 @@
   "earningsTimestamp": 1800365400,
   "exDividendDate": 1794441600,
   "shortPercentOfFloat": 0.0679,
-  "_ts": "2026-12-20T17:09:14"
+  "_ts": "2026-12-20T17:22:03"
  },
  "DTE": {
   "trailingPE": 20.404545,
@@ -5149,7 +5149,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1797811200,
   "shortPercentOfFloat": 0.031,
-  "_ts": "2026-12-20T17:09:15"
+  "_ts": "2026-12-20T17:22:03"
  },
  "DUK": {
   "trailingPE": 18.37189,
@@ -5181,7 +5181,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.034,
-  "_ts": "2026-12-20T17:09:15"
+  "_ts": "2026-12-20T17:22:03"
  },
  "DD": {
   "trailingPE": 52.979378,
@@ -5213,7 +5213,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": 1795996800,
   "shortPercentOfFloat": 0.030199999,
-  "_ts": "2026-12-20T17:09:16"
+  "_ts": "2026-12-20T17:22:04"
  },
  "ETN": {
   "trailingPE": 33.136364,
@@ -5245,7 +5245,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": 1794268800,
   "shortPercentOfFloat": 0.022,
-  "_ts": "2026-12-20T17:09:16"
+  "_ts": "2026-12-20T17:22:04"
  },
  "EBAY": {
   "trailingPE": 21.737635,
@@ -5277,7 +5277,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.0373,
-  "_ts": "2026-12-20T17:09:16"
+  "_ts": "2026-12-20T17:22:05"
  },
  "ECHO": {
   "trailingPE": 3.6997826,
@@ -5309,7 +5309,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.2178,
-  "_ts": "2026-12-20T17:09:17"
+  "_ts": "2026-12-20T17:22:05"
  },
  "ECL": {
   "trailingPE": 41.091156,
@@ -5341,7 +5341,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.0145000005,
-  "_ts": "2026-12-20T17:09:17"
+  "_ts": "2026-12-20T17:22:05"
  },
  "EIX": {
   "trailingPE": 6.7838125,
@@ -5373,7 +5373,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": 1799280000,
   "shortPercentOfFloat": 0.0479,
-  "_ts": "2026-12-20T17:09:18"
+  "_ts": "2026-12-20T17:22:06"
  },
  "EW": {
   "trailingPE": 61.569767,
@@ -5405,7 +5405,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0188,
-  "_ts": "2026-12-20T17:09:18"
+  "_ts": "2026-12-20T17:22:06"
  },
  "ELV": {
   "trailingPE": 15.7448,
@@ -5437,7 +5437,7 @@
   "earningsTimestamp": 1792585800,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.026199998,
-  "_ts": "2026-12-20T17:09:19"
+  "_ts": "2026-12-20T17:22:07"
  },
  "EME": {
   "trailingPE": 19.69676,
@@ -5455,7 +5455,7 @@
   "currentRatio": 1.17,
   "freeCashflow": 1285164672,
   "marketCap": 30087868416,
-  "dividendYield": 23.0,
+  "dividendYield": 0.23,
   "dividendRate": 1.6,
   "payoutRatio": 0.0419,
   "fiveYearAvgDividendYield": 0.24,
@@ -5469,7 +5469,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1792022400,
   "shortPercentOfFloat": 0.0218,
-  "_ts": "2026-12-20T17:09:19"
+  "_ts": "2026-12-20T17:22:07"
  },
  "EMR": {
   "trailingPE": 33.92902,
@@ -5501,7 +5501,7 @@
   "earningsTimestamp": 1793799000,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.0196,
-  "_ts": "2026-12-20T17:09:20"
+  "_ts": "2026-12-20T17:22:08"
  },
  "ETR": {
   "trailingPE": 23.714945,
@@ -5533,7 +5533,7 @@
   "earningsTimestamp": 1793626200,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.0374,
-  "_ts": "2026-12-20T17:09:20"
+  "_ts": "2026-12-20T17:22:08"
  },
  "EOG": {
   "trailingPE": 9.131053,
@@ -5565,7 +5565,7 @@
   "earningsTimestamp": 1793912400,
   "exDividendDate": 1799971200,
   "shortPercentOfFloat": 0.0357,
-  "_ts": "2026-12-20T17:09:21"
+  "_ts": "2026-12-20T17:22:08"
  },
  "EQT": {
   "trailingPE": 10.838338,
@@ -5597,7 +5597,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": 1793750400,
   "shortPercentOfFloat": 0.0531,
-  "_ts": "2026-12-20T17:09:21"
+  "_ts": "2026-12-20T17:22:09"
  },
  "EFX": {
   "trailingPE": 27.12136,
@@ -5629,7 +5629,7 @@
   "earningsTimestamp": 1792499400,
   "exDividendDate": 1795564800,
   "shortPercentOfFloat": 0.060100004,
-  "_ts": "2026-12-20T17:09:21"
+  "_ts": "2026-12-20T17:22:09"
  },
  "EQIX": {
   "trailingPE": 64.248024,
@@ -5661,7 +5661,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": 1794960000,
   "shortPercentOfFloat": 0.0228,
-  "_ts": "2026-12-20T17:09:22"
+  "_ts": "2026-12-20T17:22:10"
  },
  "ERIE": {
   "trailingPE": 22.976576,
@@ -5693,7 +5693,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": 1799107200,
   "shortPercentOfFloat": 0.0995,
-  "_ts": "2026-12-20T17:09:22"
+  "_ts": "2026-12-20T17:22:10"
  },
  "ESS": {
   "trailingPE": 50.157703,
@@ -5725,7 +5725,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": 1799020800,
   "shortPercentOfFloat": 0.0623,
-  "_ts": "2026-12-20T17:09:23"
+  "_ts": "2026-12-20T17:22:11"
  },
  "EL": {
   "trailingPE": 105.51961,
@@ -5757,7 +5757,7 @@
   "earningsTimestamp": 1801661400,
   "exDividendDate": 1795996800,
   "shortPercentOfFloat": 0.04,
-  "_ts": "2026-12-20T17:09:23"
+  "_ts": "2026-12-20T17:22:11"
  },
  "EG": {
   "trailingPE": 8.125339,
@@ -5789,7 +5789,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.040700004,
-  "_ts": "2026-12-20T17:09:24"
+  "_ts": "2026-12-20T17:22:12"
  },
  "EVRG": {
   "trailingPE": 18.237137,
@@ -5821,7 +5821,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1795132800,
   "shortPercentOfFloat": 0.0847,
-  "_ts": "2026-12-20T17:09:24"
+  "_ts": "2026-12-20T17:22:12"
  },
  "P": {
   "trailingPE": 155.41861,
@@ -5853,7 +5853,7 @@
   "earningsTimestamp": 1795035600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0373,
-  "_ts": "2026-12-20T17:09:24"
+  "_ts": "2026-12-20T17:22:12"
  },
  "ES": {
   "trailingPE": 18.227154,
@@ -5885,7 +5885,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1797206400,
   "shortPercentOfFloat": 0.0348,
-  "_ts": "2026-12-20T17:09:25"
+  "_ts": "2026-12-20T17:22:13"
  },
  "EXC": {
   "trailingPE": 16.898832,
@@ -5917,7 +5917,7 @@
   "earningsTimestamp": 1793363400,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.0431,
-  "_ts": "2026-12-20T17:09:25"
+  "_ts": "2026-12-20T17:22:13"
  },
  "EXE": {
   "trailingPE": 7.161346,
@@ -5949,7 +5949,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": 1794441600,
   "shortPercentOfFloat": 0.0583,
-  "_ts": "2026-12-20T17:09:26"
+  "_ts": "2026-12-20T17:22:14"
  },
  "EXPE": {
   "trailingPE": 13.699709,
@@ -5981,7 +5981,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1794960000,
   "shortPercentOfFloat": 0.108,
-  "_ts": "2026-12-20T17:09:26"
+  "_ts": "2026-12-20T17:22:14"
  },
  "EXPD": {
   "trailingPE": 25.343075,
@@ -6013,7 +6013,7 @@
   "earningsTimestamp": 1802784600,
   "exDividendDate": 1796083200,
   "shortPercentOfFloat": 0.041300002,
-  "_ts": "2026-12-20T17:09:27"
+  "_ts": "2026-12-20T17:22:15"
  },
  "EXR": {
   "trailingPE": 31.68496,
@@ -6045,7 +6045,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.0249,
-  "_ts": "2026-12-20T17:09:27"
+  "_ts": "2026-12-20T17:22:15"
  },
  "XOM": {
   "trailingPE": 15.446446,
@@ -6077,7 +6077,7 @@
   "earningsTimestamp": 1793363400,
   "exDividendDate": 1794787200,
   "shortPercentOfFloat": 0.0119,
-  "_ts": "2026-12-20T17:09:27"
+  "_ts": "2026-12-20T17:22:15"
  },
  "FFIV": {
   "trailingPE": 35.186047,
@@ -6109,7 +6109,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0328,
-  "_ts": "2026-12-20T17:09:28"
+  "_ts": "2026-12-20T17:22:16"
  },
  "FDS": {
   "trailingPE": 19.887941,
@@ -6141,7 +6141,7 @@
   "earningsTimestamp": 1797514200,
   "exDividendDate": 1795996800,
   "shortPercentOfFloat": 0.14770001,
-  "_ts": "2026-12-20T17:09:28"
+  "_ts": "2026-12-20T17:22:16"
  },
  "FICO": {
   "trailingPE": 17.43282,
@@ -6173,7 +6173,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1488326400,
   "shortPercentOfFloat": 0.1399,
-  "_ts": "2026-12-20T17:09:29"
+  "_ts": "2026-12-20T17:22:17"
  },
  "FAST": {
   "trailingPE": 42.064514,
@@ -6205,7 +6205,7 @@
   "earningsTimestamp": 1800365400,
   "exDividendDate": 1793145600,
   "shortPercentOfFloat": 0.0428,
-  "_ts": "2026-12-20T17:09:29"
+  "_ts": "2026-12-20T17:22:17"
  },
  "FRT": {
   "trailingPE": 21.77,
@@ -6237,7 +6237,7 @@
   "earningsTimestamp": 1793363400,
   "exDividendDate": 1799020800,
   "shortPercentOfFloat": 0.00029999999,
-  "_ts": "2026-12-20T17:09:30"
+  "_ts": "2026-12-20T17:22:18"
  },
  "FDX": {
   "trailingPE": 16.156652,
@@ -6269,7 +6269,7 @@
   "earningsTimestamp": 1801602000,
   "exDividendDate": 1789344000,
   "shortPercentOfFloat": 0.019,
-  "_ts": "2026-12-20T17:09:30"
+  "_ts": "2026-12-20T17:22:18"
  },
  "FDXF": {
   "trailingPE": 35.18023,
@@ -6301,7 +6301,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.040599998,
-  "_ts": "2026-12-20T17:09:31"
+  "_ts": "2026-12-20T17:22:18"
  },
  "FERG": {
   "trailingPE": 22.642385,
@@ -6333,7 +6333,7 @@
   "earningsTimestamp": 1794231000,
   "exDividendDate": 1795132800,
   "shortPercentOfFloat": 0.0336,
-  "_ts": "2026-12-20T17:09:31"
+  "_ts": "2026-12-20T17:22:19"
  },
  "FIS": {
   "trailingPE": 3.5837038,
@@ -6365,7 +6365,7 @@
   "earningsTimestamp": 1793799000,
   "exDividendDate": 1797206400,
   "shortPercentOfFloat": 0.0542,
-  "_ts": "2026-12-20T17:09:31"
+  "_ts": "2026-12-20T17:22:19"
  },
  "FITB": {
   "trailingPE": 15.407285,
@@ -6397,7 +6397,7 @@
   "earningsTimestamp": 1800365400,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.0001,
-  "_ts": "2026-12-20T17:09:32"
+  "_ts": "2026-12-20T17:22:20"
  },
  "FSLR": {
   "trailingPE": 8.572821,
@@ -6429,7 +6429,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.1428,
-  "_ts": "2026-12-20T17:09:32"
+  "_ts": "2026-12-20T17:22:20"
  },
  "FE": {
   "trailingPE": 21.48077,
@@ -6461,7 +6461,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": 1801785600,
   "shortPercentOfFloat": 0.076,
-  "_ts": "2026-12-20T17:09:33"
+  "_ts": "2026-12-20T17:22:20"
  },
  "FISV": {
   "trailingPE": null,
@@ -6493,7 +6493,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": null,
   "shortPercentOfFloat": null,
-  "_ts": "2026-12-20T17:09:33"
+  "_ts": "2026-12-20T17:22:21"
  },
  "FLEX": {
   "trailingPE": 31.946043,
@@ -6525,7 +6525,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0359,
-  "_ts": "2026-12-20T17:09:34"
+  "_ts": "2026-12-20T17:22:21"
  },
  "F": {
   "trailingPE": null,
@@ -6557,7 +6557,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": 1794268800,
   "shortPercentOfFloat": 0.0,
-  "_ts": "2026-12-20T17:09:34"
+  "_ts": "2026-12-20T17:22:22"
  },
  "FTNT": {
   "trailingPE": 62.032684,
@@ -6589,7 +6589,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0208,
-  "_ts": "2026-12-20T17:09:35"
+  "_ts": "2026-12-20T17:22:22"
  },
  "FTV": {
   "trailingPE": 30.121494,
@@ -6621,7 +6621,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": 1795737600,
   "shortPercentOfFloat": 0.0708,
-  "_ts": "2026-12-20T17:09:35"
+  "_ts": "2026-12-20T17:22:22"
  },
  "FOXA": {
   "trailingPE": 14.557447,
@@ -6653,7 +6653,7 @@
   "earningsTimestamp": 1793626200,
   "exDividendDate": 1788307200,
   "shortPercentOfFloat": 0.071,
-  "_ts": "2026-12-20T17:09:36"
+  "_ts": "2026-12-20T17:22:23"
  },
  "FOX": {
   "trailingPE": 13.010639,
@@ -6685,7 +6685,7 @@
   "earningsTimestamp": 1793626200,
   "exDividendDate": 1788307200,
   "shortPercentOfFloat": 0.0429,
-  "_ts": "2026-12-20T17:09:36"
+  "_ts": "2026-12-20T17:22:23"
  },
  "BEN": {
   "trailingPE": 15.796954,
@@ -6717,7 +6717,7 @@
   "earningsTimestamp": 1793971800,
   "exDividendDate": 1790726400,
   "shortPercentOfFloat": 0.0369,
-  "_ts": "2026-12-20T17:09:36"
+  "_ts": "2026-12-20T17:22:24"
  },
  "FCX": {
   "trailingPE": 21.204166,
@@ -6749,7 +6749,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1799971200,
   "shortPercentOfFloat": 0.0177,
-  "_ts": "2026-12-20T17:09:37"
+  "_ts": "2026-12-20T17:22:24"
  },
  "GRMN": {
   "trailingPE": 26.246655,
@@ -6781,7 +6781,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": 1804809600,
   "shortPercentOfFloat": 0.0224,
-  "_ts": "2026-12-20T17:09:37"
+  "_ts": "2026-12-20T17:22:25"
  },
  "IT": {
   "trailingPE": 12.119527,
@@ -6813,7 +6813,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": 932342400,
   "shortPercentOfFloat": 0.1417,
-  "_ts": "2026-12-20T17:09:38"
+  "_ts": "2026-12-20T17:22:25"
  },
  "GE": {
   "trailingPE": 37.926258,
@@ -6845,7 +6845,7 @@
   "earningsTimestamp": 1800538200,
   "exDividendDate": 1798416000,
   "shortPercentOfFloat": 0.013200001,
-  "_ts": "2026-12-20T17:09:38"
+  "_ts": "2026-12-20T17:22:25"
  },
  "GEHC": {
   "trailingPE": 16.233332,
@@ -6863,7 +6863,7 @@
   "currentRatio": 1.304,
   "freeCashflow": 1831124992,
   "marketCap": 35230576640,
-  "dividendYield": 21.0,
+  "dividendYield": 0.21,
   "dividendRate": 0.16,
   "payoutRatio": 0.0296,
   "fiveYearAvgDividendYield": null,
@@ -6877,7 +6877,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": 1799971200,
   "shortPercentOfFloat": 0.045700002,
-  "_ts": "2026-12-20T17:09:39"
+  "_ts": "2026-12-20T17:22:26"
  },
  "GEV": {
   "trailingPE": 21.466526,
@@ -6909,7 +6909,7 @@
   "earningsTimestamp": 1801056600,
   "exDividendDate": 1799712000,
   "shortPercentOfFloat": 0.0402,
-  "_ts": "2026-12-20T17:09:39"
+  "_ts": "2026-12-20T17:22:26"
  },
  "GEN": {
   "trailingPE": 15.686275,
@@ -6941,7 +6941,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": 1794787200,
   "shortPercentOfFloat": 0.0679,
-  "_ts": "2026-12-20T17:09:39"
+  "_ts": "2026-12-20T17:22:27"
  },
  "GNRC": {
   "trailingPE": 44.913128,
@@ -6973,7 +6973,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": 1370822400,
   "shortPercentOfFloat": 0.062,
-  "_ts": "2026-12-20T17:09:40"
+  "_ts": "2026-12-20T17:22:27"
  },
  "GD": {
   "trailingPE": 22.17381,
@@ -7005,7 +7005,7 @@
   "earningsTimestamp": 1793363400,
   "exDividendDate": 1799971200,
   "shortPercentOfFloat": 0.0108,
-  "_ts": "2026-12-20T17:09:40"
+  "_ts": "2026-12-20T17:22:27"
  },
  "GIS": {
   "trailingPE": null,
@@ -7037,7 +7037,7 @@
   "earningsTimestamp": 1797514200,
   "exDividendDate": 1799625600,
   "shortPercentOfFloat": 0.0952,
-  "_ts": "2026-12-20T17:09:41"
+  "_ts": "2026-12-20T17:22:28"
  },
  "GM": {
   "trailingPE": 18.621443,
@@ -7069,7 +7069,7 @@
   "earningsTimestamp": 1801056600,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.0225,
-  "_ts": "2026-12-20T17:09:41"
+  "_ts": "2026-12-20T17:22:28"
  },
  "GPC": {
   "trailingPE": 443.07693,
@@ -7101,7 +7101,7 @@
   "earningsTimestamp": 1792499400,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.0515,
-  "_ts": "2026-12-20T17:09:42"
+  "_ts": "2026-12-20T17:22:29"
  },
  "GILD": {
   "trailingPE": null,
@@ -7133,7 +7133,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.0178,
-  "_ts": "2026-12-20T17:09:42"
+  "_ts": "2026-12-20T17:22:29"
  },
  "GPN": {
   "trailingPE": 156.8393,
@@ -7165,7 +7165,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1796860800,
   "shortPercentOfFloat": 0.051799998,
-  "_ts": "2026-12-20T17:09:42"
+  "_ts": "2026-12-20T17:22:29"
  },
  "GL": {
   "trailingPE": 9.263721,
@@ -7197,7 +7197,7 @@
   "earningsTimestamp": 1792612800,
   "exDividendDate": 1799366400,
   "shortPercentOfFloat": 0.0001,
-  "_ts": "2026-12-20T17:09:43"
+  "_ts": "2026-12-20T17:22:30"
  },
  "GDDY": {
   "trailingPE": 14.023383,
@@ -7229,7 +7229,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0548,
-  "_ts": "2026-12-20T17:09:43"
+  "_ts": "2026-12-20T17:22:30"
  },
  "GS": {
   "trailingPE": 11.832063,
@@ -7261,7 +7261,7 @@
   "earningsTimestamp": 1800365400,
   "exDividendDate": 1796169600,
   "shortPercentOfFloat": 0.0199,
-  "_ts": "2026-12-20T17:09:44"
+  "_ts": "2026-12-20T17:22:31"
  },
  "HAL": {
   "trailingPE": 12.04918,
@@ -7293,7 +7293,7 @@
   "earningsTimestamp": 1800970200,
   "exDividendDate": 1796169600,
   "shortPercentOfFloat": 0.049099997,
-  "_ts": "2026-12-20T17:09:44"
+  "_ts": "2026-12-20T17:22:31"
  },
  "HIG": {
   "trailingPE": 8.298398,
@@ -7325,7 +7325,7 @@
   "earningsTimestamp": 1793044800,
   "exDividendDate": 1796083200,
   "shortPercentOfFloat": 0.0,
-  "_ts": "2026-12-20T17:09:45"
+  "_ts": "2026-12-20T17:22:32"
  },
  "HAS": {
   "trailingPE": 16.746647,
@@ -7357,7 +7357,7 @@
   "earningsTimestamp": 1792499400,
   "exDividendDate": 1794960000,
   "shortPercentOfFloat": 0.0558,
-  "_ts": "2026-12-20T17:09:45"
+  "_ts": "2026-12-20T17:22:32"
  },
  "HCA": {
   "trailingPE": 16.04254,
@@ -7389,7 +7389,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.0334,
-  "_ts": "2026-12-20T17:09:46"
+  "_ts": "2026-12-20T17:22:32"
  },
  "DOC": {
   "trailingPE": 36.854546,
@@ -7421,7 +7421,7 @@
   "earningsTimestamp": 1793653200,
   "exDividendDate": 1797552000,
   "shortPercentOfFloat": 0.0467,
-  "_ts": "2026-12-20T17:09:46"
+  "_ts": "2026-12-20T17:22:33"
  },
  "HSIC": {
   "trailingPE": 23.339725,
@@ -7453,7 +7453,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.113800004,
-  "_ts": "2026-12-20T17:09:46"
+  "_ts": "2026-12-20T17:22:33"
  },
  "HSY": {
   "trailingPE": 19.090496,
@@ -7485,7 +7485,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1794787200,
   "shortPercentOfFloat": 0.0883,
-  "_ts": "2026-12-20T17:09:47"
+  "_ts": "2026-12-20T17:22:34"
  },
  "HPE": {
   "trailingPE": 15.739414,
@@ -7517,7 +7517,7 @@
   "earningsTimestamp": 1795467600,
   "exDividendDate": 1796774400,
   "shortPercentOfFloat": 0.0436,
-  "_ts": "2026-12-20T17:09:47"
+  "_ts": "2026-12-20T17:22:34"
  },
  "HLT": {
   "trailingPE": 47.31309,
@@ -7535,7 +7535,7 @@
   "currentRatio": 0.59,
   "freeCashflow": 1472375040,
   "marketCap": 78007803904,
-  "dividendYield": 17.0,
+  "dividendYield": 0.17,
   "dividendRate": 0.6,
   "payoutRatio": 0.081,
   "fiveYearAvgDividendYield": 0.24,
@@ -7549,7 +7549,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1796083200,
   "shortPercentOfFloat": 0.0335,
-  "_ts": "2026-12-20T17:09:48"
+  "_ts": "2026-12-20T17:22:35"
  },
  "HD": {
   "trailingPE": 23.31228,
@@ -7581,7 +7581,7 @@
   "earningsTimestamp": 1803389400,
   "exDividendDate": 1796256000,
   "shortPercentOfFloat": 0.014099999,
-  "_ts": "2026-12-20T17:09:48"
+  "_ts": "2026-12-20T17:22:35"
  },
  "HONA": {
   "trailingPE": 47.868713,
@@ -7613,7 +7613,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": null,
-  "_ts": "2026-12-20T17:09:49"
+  "_ts": "2026-12-20T17:22:35"
  },
  "HON": {
   "trailingPE": 11.279127,
@@ -7645,7 +7645,7 @@
   "earningsTimestamp": 1792672200,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.025899999,
-  "_ts": "2026-12-20T17:09:49"
+  "_ts": "2026-12-20T17:22:36"
  },
  "HRL": {
   "trailingPE": 29.532257,
@@ -7677,7 +7677,7 @@
   "earningsTimestamp": 1796304600,
   "exDividendDate": 1799625600,
   "shortPercentOfFloat": 0.0746,
-  "_ts": "2026-12-20T17:09:49"
+  "_ts": "2026-12-20T17:22:36"
  },
  "HST": {
   "trailingPE": 17.669119,
@@ -7709,7 +7709,7 @@
   "earningsTimestamp": 1802293200,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.082399994,
-  "_ts": "2026-12-20T17:09:50"
+  "_ts": "2026-12-20T17:22:37"
  },
  "HWM": {
   "trailingPE": 47.225933,
@@ -7727,7 +7727,7 @@
   "currentRatio": 1.859,
   "freeCashflow": 1291250048,
   "marketCap": 95589629952,
-  "dividendYield": 23.0,
+  "dividendYield": 0.23,
   "dividendRate": 0.56,
   "payoutRatio": 0.098000005,
   "fiveYearAvgDividendYield": 0.23,
@@ -7741,7 +7741,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1793923200,
   "shortPercentOfFloat": 0.0274,
-  "_ts": "2026-12-20T17:09:50"
+  "_ts": "2026-12-20T17:22:37"
  },
  "HPQ": {
   "trailingPE": 11.055555,
@@ -7773,7 +7773,7 @@
   "earningsTimestamp": 1795554000,
   "exDividendDate": 1796774400,
   "shortPercentOfFloat": 0.1089,
-  "_ts": "2026-12-20T17:09:51"
+  "_ts": "2026-12-20T17:22:37"
  },
  "HUBB": {
   "trailingPE": 25.109573,
@@ -7805,7 +7805,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1795996800,
   "shortPercentOfFloat": 0.0699,
-  "_ts": "2026-12-20T17:09:51"
+  "_ts": "2026-12-20T17:22:38"
  },
  "HUM": {
   "trailingPE": 42.121952,
@@ -7837,7 +7837,7 @@
   "earningsTimestamp": 1802266200,
   "exDividendDate": 1798070400,
   "shortPercentOfFloat": 0.0318,
-  "_ts": "2026-12-20T17:09:52"
+  "_ts": "2026-12-20T17:22:38"
  },
  "HBAN": {
   "trailingPE": 10.844262,
@@ -7869,7 +7869,7 @@
   "earningsTimestamp": 1792672200,
   "exDividendDate": 1797552000,
   "shortPercentOfFloat": 0.0276,
-  "_ts": "2026-12-20T17:09:52"
+  "_ts": "2026-12-20T17:22:39"
  },
  "HII": {
   "trailingPE": 16.001038,
@@ -7901,7 +7901,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1795737600,
   "shortPercentOfFloat": 0.041100003,
-  "_ts": "2026-12-20T17:09:52"
+  "_ts": "2026-12-20T17:22:39"
  },
  "IBM": {
   "trailingPE": 23.598974,
@@ -7933,7 +7933,7 @@
   "earningsTimestamp": 1792612800,
   "exDividendDate": 1794268800,
   "shortPercentOfFloat": 0.0207,
-  "_ts": "2026-12-20T17:09:53"
+  "_ts": "2026-12-20T17:22:39"
  },
  "IEX": {
   "trailingPE": 32.08889,
@@ -7965,7 +7965,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": 1799798400,
   "shortPercentOfFloat": 0.031400003,
-  "_ts": "2026-12-20T17:09:53"
+  "_ts": "2026-12-20T17:22:40"
  },
  "IDXX": {
   "trailingPE": 47.892857,
@@ -7997,7 +7997,7 @@
   "earningsTimestamp": 1793626200,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0309,
-  "_ts": "2026-12-20T17:09:54"
+  "_ts": "2026-12-20T17:22:40"
  },
  "ITW": {
   "trailingPE": 24.19717,
@@ -8029,7 +8029,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.031400003,
-  "_ts": "2026-12-20T17:09:54"
+  "_ts": "2026-12-20T17:22:41"
  },
  "ILMN": {
   "trailingPE": 40.184166,
@@ -8061,7 +8061,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0792,
-  "_ts": "2026-12-20T17:09:55"
+  "_ts": "2026-12-20T17:22:41"
  },
  "INCY": {
   "trailingPE": 58.96985,
@@ -8093,7 +8093,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.073699996,
-  "_ts": "2026-12-20T17:09:55"
+  "_ts": "2026-12-20T17:22:42"
  },
  "IR": {
   "trailingPE": 23.44944,
@@ -8111,7 +8111,7 @@
   "currentRatio": 1.689,
   "freeCashflow": 1017662528,
   "marketCap": 32057972736,
-  "dividendYield": 10.0,
+  "dividendYield": 0.1,
   "dividendRate": 0.08,
   "payoutRatio": 0.0227,
   "fiveYearAvgDividendYield": 0.1,
@@ -8125,7 +8125,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": 1794441600,
   "shortPercentOfFloat": 0.045900002,
-  "_ts": "2026-12-20T17:09:56"
+  "_ts": "2026-12-20T17:22:42"
  },
  "PODD": {
   "trailingPE": 22.509804,
@@ -8157,7 +8157,7 @@
   "earningsTimestamp": 1793799000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.11270001,
-  "_ts": "2026-12-20T17:09:56"
+  "_ts": "2026-12-20T17:22:42"
  },
  "INTC": {
   "trailingPE": null,
@@ -8189,7 +8189,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": 1722988800,
   "shortPercentOfFloat": 0.0337,
-  "_ts": "2026-12-20T17:09:56"
+  "_ts": "2026-12-20T17:22:43"
  },
  "ICE": {
   "trailingPE": 23.69758,
@@ -8221,7 +8221,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1797379200,
   "shortPercentOfFloat": 0.0123000005,
-  "_ts": "2026-12-20T17:09:57"
+  "_ts": "2026-12-20T17:22:43"
  },
  "IFF": {
   "trailingPE": 226.57144,
@@ -8253,7 +8253,7 @@
   "earningsTimestamp": 1793739600,
   "exDividendDate": 1797552000,
   "shortPercentOfFloat": 0.069699995,
-  "_ts": "2026-12-20T17:09:57"
+  "_ts": "2026-12-20T17:22:44"
  },
  "IP": {
   "trailingPE": null,
@@ -8285,7 +8285,7 @@
   "earningsTimestamp": 1801575000,
   "exDividendDate": 1794787200,
   "shortPercentOfFloat": 0.1709,
-  "_ts": "2026-12-20T17:09:58"
+  "_ts": "2026-12-20T17:22:44"
  },
  "INTU": {
   "trailingPE": 15.808765,
@@ -8317,7 +8317,7 @@
   "earningsTimestamp": 1795122000,
   "exDividendDate": 1799366400,
   "shortPercentOfFloat": 0.0309,
-  "_ts": "2026-12-20T17:09:58"
+  "_ts": "2026-12-20T17:22:44"
  },
  "ISRG": {
   "trailingPE": 51.541973,
@@ -8349,7 +8349,7 @@
   "earningsTimestamp": 1792526400,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.021300001,
-  "_ts": "2026-12-20T17:09:59"
+  "_ts": "2026-12-20T17:22:45"
  },
  "IVZ": {
   "trailingPE": null,
@@ -8381,7 +8381,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.0471,
-  "_ts": "2026-12-20T17:09:59"
+  "_ts": "2026-12-20T17:22:45"
  },
  "INVH": {
   "trailingPE": 23.754387,
@@ -8413,7 +8413,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": 1798502400,
   "shortPercentOfFloat": 0.0423,
-  "_ts": "2026-12-20T17:10:00"
+  "_ts": "2026-12-20T17:22:46"
  },
  "IQV": {
   "trailingPE": 32.71411,
@@ -8445,7 +8445,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0218,
-  "_ts": "2026-12-20T17:10:00"
+  "_ts": "2026-12-20T17:22:46"
  },
  "IRM": {
   "trailingPE": 71.833336,
@@ -8477,7 +8477,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.0306,
-  "_ts": "2026-12-20T17:10:00"
+  "_ts": "2026-12-20T17:22:46"
  },
  "JBHT": {
   "trailingPE": 30.658335,
@@ -8509,7 +8509,7 @@
   "earningsTimestamp": 1800046800,
   "exDividendDate": 1793923200,
   "shortPercentOfFloat": 0.037100002,
-  "_ts": "2026-12-20T17:10:01"
+  "_ts": "2026-12-20T17:22:47"
  },
  "JBL": {
   "trailingPE": 25.056845,
@@ -8527,7 +8527,7 @@
   "currentRatio": 0.985,
   "freeCashflow": 1470499968,
   "marketCap": 32122761216,
-  "dividendYield": 10.0,
+  "dividendYield": 0.1,
   "dividendRate": 0.32,
   "payoutRatio": 0.0328,
   "fiveYearAvgDividendYield": 0.21,
@@ -8541,7 +8541,7 @@
   "earningsTimestamp": 1797427800,
   "exDividendDate": 1794787200,
   "shortPercentOfFloat": 0.0402,
-  "_ts": "2026-12-20T17:10:01"
+  "_ts": "2026-12-20T17:22:47"
  },
  "JKHY": {
   "trailingPE": 20.932692,
@@ -8573,7 +8573,7 @@
   "earningsTimestamp": 1793739600,
   "exDividendDate": 1796774400,
   "shortPercentOfFloat": 0.059,
-  "_ts": "2026-12-20T17:10:02"
+  "_ts": "2026-12-20T17:22:48"
  },
  "J": {
   "trailingPE": 43.40774,
@@ -8605,7 +8605,7 @@
   "earningsTimestamp": 1795467600,
   "exDividendDate": 1796256000,
   "shortPercentOfFloat": 0.0322,
-  "_ts": "2026-12-20T17:10:02"
+  "_ts": "2026-12-20T17:22:48"
  },
  "JNJ": {
   "trailingPE": 38.385197,
@@ -8637,7 +8637,7 @@
   "earningsTimestamp": 1800970200,
   "exDividendDate": 1795478400,
   "shortPercentOfFloat": 0.0107,
-  "_ts": "2026-12-20T17:10:03"
+  "_ts": "2026-12-20T17:22:48"
  },
  "JCI": {
   "trailingPE": 30.167374,
@@ -8669,7 +8669,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1797811200,
   "shortPercentOfFloat": 0.0227,
-  "_ts": "2026-12-20T17:10:03"
+  "_ts": "2026-12-20T17:22:49"
  },
  "JPM": {
   "trailingPE": 12.6236515,
@@ -8701,7 +8701,7 @@
   "earningsTimestamp": 1799933400,
   "exDividendDate": 1799193600,
   "shortPercentOfFloat": 0.0098,
-  "_ts": "2026-12-20T17:10:03"
+  "_ts": "2026-12-20T17:22:49"
  },
  "KDP": {
   "trailingPE": 29.486725,
@@ -8733,7 +8733,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": 1799020800,
   "shortPercentOfFloat": 0.0479,
-  "_ts": "2026-12-20T17:10:04"
+  "_ts": "2026-12-20T17:22:50"
  },
  "KEY": {
   "trailingPE": 9.786885,
@@ -8765,7 +8765,7 @@
   "earningsTimestamp": 1800451800,
   "exDividendDate": 1796083200,
   "shortPercentOfFloat": 0.0,
-  "_ts": "2026-12-20T17:10:04"
+  "_ts": "2026-12-20T17:22:50"
  },
  "KEYS": {
   "trailingPE": 37.43307,
@@ -8797,7 +8797,7 @@
   "earningsTimestamp": 1795122000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0183,
-  "_ts": "2026-12-20T17:10:05"
+  "_ts": "2026-12-20T17:22:51"
  },
  "KMB": {
   "trailingPE": 19.624046,
@@ -8829,7 +8829,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.0358,
-  "_ts": "2026-12-20T17:10:05"
+  "_ts": "2026-12-20T17:22:51"
  },
  "KIM": {
   "trailingPE": 22.86111,
@@ -8861,7 +8861,7 @@
   "earningsTimestamp": 1801834200,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.0655,
-  "_ts": "2026-12-20T17:10:06"
+  "_ts": "2026-12-20T17:22:51"
  },
  "KMI": {
   "trailingPE": 19.596386,
@@ -8893,10 +8893,10 @@
   "earningsTimestamp": 1792612800,
   "exDividendDate": 1793577600,
   "shortPercentOfFloat": 0.024500001,
-  "_ts": "2026-12-20T17:10:06"
+  "_ts": "2026-12-20T17:22:52"
  },
  "KKR": {
-  "trailingPE": 27.049852,
+  "trailingPE": 26.204544,
   "forwardPE": 12.86213,
   "priceToBook": 2.9829893,
   "pegRatio": 3.84,
@@ -8925,7 +8925,7 @@
   "earningsTimestamp": 1794231000,
   "exDividendDate": 1795046400,
   "shortPercentOfFloat": 0.0189,
-  "_ts": "2026-12-20T17:10:07"
+  "_ts": "2026-12-20T17:22:52"
  },
  "KLAC": {
   "trailingPE": 38.396988,
@@ -8957,7 +8957,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": 1794787200,
   "shortPercentOfFloat": 0.02,
-  "_ts": "2026-12-20T17:10:07"
+  "_ts": "2026-12-20T17:22:53"
  },
  "KHC": {
   "trailingPE": null,
@@ -8989,7 +8989,7 @@
   "earningsTimestamp": 1793799000,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.13,
-  "_ts": "2026-12-20T17:10:07"
+  "_ts": "2026-12-20T17:22:53"
  },
  "KR": {
   "trailingPE": 13.66998,
@@ -9021,7 +9021,7 @@
   "earningsTimestamp": 1796304600,
   "exDividendDate": 1794787200,
   "shortPercentOfFloat": 0.048,
-  "_ts": "2026-12-20T17:10:08"
+  "_ts": "2026-12-20T17:22:53"
  },
  "LHX": {
   "trailingPE": 24.022749,
@@ -9053,7 +9053,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.026600001,
-  "_ts": "2026-12-20T17:10:08"
+  "_ts": "2026-12-20T17:22:54"
  },
  "LH": {
   "trailingPE": 31.17787,
@@ -9085,7 +9085,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": 1795478400,
   "shortPercentOfFloat": 0.026400002,
-  "_ts": "2026-12-20T17:10:09"
+  "_ts": "2026-12-20T17:22:54"
  },
  "LRCX": {
   "trailingPE": 29.38599,
@@ -9117,7 +9117,7 @@
   "earningsTimestamp": 1792612800,
   "exDividendDate": 1796169600,
   "shortPercentOfFloat": 0.025799999,
-  "_ts": "2026-12-20T17:10:09"
+  "_ts": "2026-12-20T17:22:55"
  },
  "LVS": {
   "trailingPE": 14.459016,
@@ -9149,7 +9149,7 @@
   "earningsTimestamp": 1792612800,
   "exDividendDate": 1793577600,
   "shortPercentOfFloat": 0.19590001,
-  "_ts": "2026-12-20T17:10:10"
+  "_ts": "2026-12-20T17:22:55"
  },
  "LDOS": {
   "trailingPE": 12.424486,
@@ -9181,7 +9181,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.0357,
-  "_ts": "2026-12-20T17:10:10"
+  "_ts": "2026-12-20T17:22:55"
  },
  "LEN": {
   "trailingPE": 12.217557,
@@ -9213,7 +9213,7 @@
   "earningsTimestamp": 1797454800,
   "exDividendDate": 1791331200,
   "shortPercentOfFloat": 0.0022,
-  "_ts": "2026-12-20T17:10:10"
+  "_ts": "2026-12-20T17:22:56"
  },
  "LII": {
   "trailingPE": 15.640886,
@@ -9245,7 +9245,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.0765,
-  "_ts": "2026-12-20T17:10:11"
+  "_ts": "2026-12-20T17:22:56"
  },
  "LLY": {
   "trailingPE": 43.00196,
@@ -9277,7 +9277,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1802390400,
   "shortPercentOfFloat": 0.0089,
-  "_ts": "2026-12-20T17:10:11"
+  "_ts": "2026-12-20T17:22:57"
  },
  "LIN": {
   "trailingPE": 32.681877,
@@ -9309,7 +9309,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1796256000,
   "shortPercentOfFloat": 0.0156,
-  "_ts": "2026-12-20T17:10:12"
+  "_ts": "2026-12-20T17:22:57"
  },
  "LYV": {
   "trailingPE": null,
@@ -9341,7 +9341,7 @@
   "earningsTimestamp": 1793912400,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.1723,
-  "_ts": "2026-12-20T17:10:12"
+  "_ts": "2026-12-20T17:22:58"
  },
  "LMT": {
   "trailingPE": 20.693975,
@@ -9373,7 +9373,7 @@
   "earningsTimestamp": 1792672200,
   "exDividendDate": 1796083200,
   "shortPercentOfFloat": 0.0165,
-  "_ts": "2026-12-20T17:10:13"
+  "_ts": "2026-12-20T17:22:58"
  },
  "L": {
   "trailingPE": 14.185695,
@@ -9391,7 +9391,7 @@
   "currentRatio": 0.494,
   "freeCashflow": 1998875008,
   "marketCap": 20855488512,
-  "dividendYield": 24.0,
+  "dividendYield": 0.24,
   "dividendRate": 0.25,
   "payoutRatio": 0.0346,
   "fiveYearAvgDividendYield": 0.31,
@@ -9405,7 +9405,7 @@
   "earningsTimestamp": 1793626200,
   "exDividendDate": 1795564800,
   "shortPercentOfFloat": 0.025799999,
-  "_ts": "2026-12-20T17:10:13"
+  "_ts": "2026-12-20T17:22:58"
  },
  "LOW": {
   "trailingPE": 18.092869,
@@ -9437,7 +9437,7 @@
   "earningsTimestamp": 1803475800,
   "exDividendDate": 1800403200,
   "shortPercentOfFloat": 0.021,
-  "_ts": "2026-12-20T17:10:13"
+  "_ts": "2026-12-20T17:22:59"
  },
  "LULU": {
   "trailingPE": 8.167567,
@@ -9469,7 +9469,7 @@
   "earningsTimestamp": 1796763600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.1228,
-  "_ts": "2026-12-20T17:10:14"
+  "_ts": "2026-12-20T17:22:59"
  },
  "LITE": {
   "trailingPE": null,
@@ -9501,7 +9501,7 @@
   "earningsTimestamp": 1793626200,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0749,
-  "_ts": "2026-12-20T17:10:14"
+  "_ts": "2026-12-20T17:23:00"
  },
  "LYB": {
   "trailingPE": 11.377724,
@@ -9533,7 +9533,7 @@
   "earningsTimestamp": 1793363400,
   "exDividendDate": 1795996800,
   "shortPercentOfFloat": 0.045,
-  "_ts": "2026-12-20T17:10:15"
+  "_ts": "2026-12-20T17:23:00"
  },
  "MTB": {
   "trailingPE": 9.820073,
@@ -9565,7 +9565,7 @@
   "earningsTimestamp": 1800365400,
   "exDividendDate": 1796083200,
   "shortPercentOfFloat": 0.044499997,
-  "_ts": "2026-12-20T17:10:15"
+  "_ts": "2026-12-20T17:23:01"
  },
  "MPC": {
   "trailingPE": 6.9947515,
@@ -9597,7 +9597,7 @@
   "earningsTimestamp": 1801575000,
   "exDividendDate": 1794960000,
   "shortPercentOfFloat": 0.028800001,
-  "_ts": "2026-12-20T17:10:16"
+  "_ts": "2026-12-20T17:23:01"
  },
  "MAR": {
   "trailingPE": 40.17647,
@@ -9629,7 +9629,7 @@
   "earningsTimestamp": 1793626200,
   "exDividendDate": 1795046400,
   "shortPercentOfFloat": 0.0328,
-  "_ts": "2026-12-20T17:10:16"
+  "_ts": "2026-12-20T17:23:01"
  },
  "MRSH": {
   "trailingPE": 24.613285,
@@ -9661,7 +9661,7 @@
   "earningsTimestamp": 1792067400,
   "exDividendDate": 1790812800,
   "shortPercentOfFloat": 0.0159,
-  "_ts": "2026-12-20T17:10:17"
+  "_ts": "2026-12-20T17:23:02"
  },
  "MLM": {
   "trailingPE": 40.689552,
@@ -9693,7 +9693,7 @@
   "earningsTimestamp": 1793799000,
   "exDividendDate": 1796083200,
   "shortPercentOfFloat": 0.0678,
-  "_ts": "2026-12-20T17:10:17"
+  "_ts": "2026-12-20T17:23:02"
  },
  "MRVL": {
   "trailingPE": 109.5,
@@ -9711,7 +9711,7 @@
   "currentRatio": 3.02,
   "freeCashflow": 1574537472,
   "marketCap": 157555392512,
-  "dividendYield": 14.000000000000002,
+  "dividendYield": 0.14,
   "dividendRate": 0.24,
   "payoutRatio": 0.15,
   "fiveYearAvgDividendYield": 0.28,
@@ -9725,7 +9725,7 @@
   "earningsTimestamp": 1796158800,
   "exDividendDate": 1799366400,
   "shortPercentOfFloat": 0.0479,
-  "_ts": "2026-12-20T17:10:17"
+  "_ts": "2026-12-20T17:23:03"
  },
  "MAS": {
   "trailingPE": 16.804771,
@@ -9757,7 +9757,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": 1793923200,
   "shortPercentOfFloat": 0.050300002,
-  "_ts": "2026-12-20T17:10:18"
+  "_ts": "2026-12-20T17:23:03"
  },
  "MA": {
   "trailingPE": 34.264782,
@@ -9789,7 +9789,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1799366400,
   "shortPercentOfFloat": 0.0093,
-  "_ts": "2026-12-20T17:10:18"
+  "_ts": "2026-12-20T17:23:03"
  },
  "MKC": {
   "trailingPE": 8.531646,
@@ -9821,7 +9821,7 @@
   "earningsTimestamp": 1790857800,
   "exDividendDate": 1798416000,
   "shortPercentOfFloat": null,
-  "_ts": "2026-12-20T17:10:19"
+  "_ts": "2026-12-20T17:23:04"
  },
  "MCD": {
   "trailingPE": 22.129992,
@@ -9853,7 +9853,7 @@
   "earningsTimestamp": 1793799000,
   "exDividendDate": 1796083200,
   "shortPercentOfFloat": 0.0175,
-  "_ts": "2026-12-20T17:10:19"
+  "_ts": "2026-12-20T17:23:04"
  },
  "MCK": {
   "trailingPE": 27.591713,
@@ -9885,7 +9885,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1796083200,
   "shortPercentOfFloat": 0.0164,
-  "_ts": "2026-12-20T17:10:20"
+  "_ts": "2026-12-20T17:23:05"
  },
  "MDT": {
   "trailingPE": 18.063953,
@@ -9917,7 +9917,7 @@
   "earningsTimestamp": 1795527000,
   "exDividendDate": 1797984000,
   "shortPercentOfFloat": 0.0159,
-  "_ts": "2026-12-20T17:10:20"
+  "_ts": "2026-12-20T17:23:05"
  },
  "MRK": {
   "trailingPE": 136.02,
@@ -9949,7 +9949,7 @@
   "earningsTimestamp": 1801575000,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.0117,
-  "_ts": "2026-12-20T17:10:20"
+  "_ts": "2026-12-20T17:23:05"
  },
  "META": {
   "trailingPE": 24.307747,
@@ -9981,7 +9981,7 @@
   "earningsTimestamp": 1792612800,
   "exDividendDate": 1797206400,
   "shortPercentOfFloat": 0.026800001,
-  "_ts": "2026-12-20T17:10:21"
+  "_ts": "2026-12-20T17:23:06"
  },
  "MET": {
   "trailingPE": 11.675817,
@@ -10013,7 +10013,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1793664000,
   "shortPercentOfFloat": 0.0217,
-  "_ts": "2026-12-20T17:10:21"
+  "_ts": "2026-12-20T17:23:06"
  },
  "MTD": {
   "trailingPE": 35.83208,
@@ -10045,7 +10045,7 @@
   "earningsTimestamp": 1793912400,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.033299997,
-  "_ts": "2026-12-20T17:10:22"
+  "_ts": "2026-12-20T17:23:07"
  },
  "MGM": {
   "trailingPE": 13.109376,
@@ -10077,7 +10077,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": 1670457600,
   "shortPercentOfFloat": 0.18059999,
-  "_ts": "2026-12-20T17:10:22"
+  "_ts": "2026-12-20T17:23:07"
  },
  "MCHP": {
   "trailingPE": 46.74638,
@@ -10109,7 +10109,7 @@
   "earningsTimestamp": 1793912400,
   "exDividendDate": 1795392000,
   "shortPercentOfFloat": 0.0949,
-  "_ts": "2026-12-20T17:10:23"
+  "_ts": "2026-12-20T17:23:08"
  },
  "MU": {
   "trailingPE": 7.755795,
@@ -10127,7 +10127,7 @@
   "currentRatio": 4.108,
   "freeCashflow": 47328374784,
   "marketCap": 911726346240,
-  "dividendYield": 7.000000000000001,
+  "dividendYield": 0.07,
   "dividendRate": 0.6,
   "payoutRatio": 0.0050999997,
   "fiveYearAvgDividendYield": 0.22,
@@ -10141,7 +10141,7 @@
   "earningsTimestamp": 1797541200,
   "exDividendDate": 1791936000,
   "shortPercentOfFloat": 0.0216,
-  "_ts": "2026-12-20T17:10:23"
+  "_ts": "2026-12-20T17:23:08"
  },
  "MAA": {
   "trailingPE": 35.67073,
@@ -10173,7 +10173,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": 1799971200,
   "shortPercentOfFloat": 0.037100002,
-  "_ts": "2026-12-20T17:10:23"
+  "_ts": "2026-12-20T17:23:08"
  },
  "MRNA": {
   "trailingPE": null,
@@ -10205,7 +10205,7 @@
   "earningsTimestamp": 1793971800,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.090100005,
-  "_ts": "2026-12-20T17:10:24"
+  "_ts": "2026-12-20T17:23:09"
  },
  "MDLZ": {
   "trailingPE": 19.783699,
@@ -10237,7 +10237,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.0297,
-  "_ts": "2026-12-20T17:10:24"
+  "_ts": "2026-12-20T17:23:09"
  },
  "MPWR": {
   "trailingPE": 84.813576,
@@ -10269,7 +10269,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.0421,
-  "_ts": "2026-12-20T17:10:25"
+  "_ts": "2026-12-20T17:23:10"
  },
  "MNST": {
   "trailingPE": 40.272724,
@@ -10301,7 +10301,7 @@
   "earningsTimestamp": 1793912400,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0418,
-  "_ts": "2026-12-20T17:10:25"
+  "_ts": "2026-12-20T17:23:10"
  },
  "MCO": {
   "trailingPE": 30.404516,
@@ -10333,7 +10333,7 @@
   "earningsTimestamp": 1792585800,
   "exDividendDate": 1795132800,
   "shortPercentOfFloat": 0.0247,
-  "_ts": "2026-12-20T17:10:26"
+  "_ts": "2026-12-20T17:23:10"
  },
  "MS": {
   "trailingPE": 13.339414,
@@ -10365,7 +10365,7 @@
   "earningsTimestamp": 1791981000,
   "exDividendDate": 1793318400,
   "shortPercentOfFloat": 0.0,
-  "_ts": "2026-12-20T17:10:26"
+  "_ts": "2026-12-20T17:23:11"
  },
  "MOS": {
   "trailingPE": null,
@@ -10397,7 +10397,7 @@
   "earningsTimestamp": 1793739600,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.1524,
-  "_ts": "2026-12-20T17:10:27"
+  "_ts": "2026-12-20T17:23:11"
  },
  "MSI": {
   "trailingPE": 44.49243,
@@ -10429,7 +10429,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.0195,
-  "_ts": "2026-12-20T17:10:27"
+  "_ts": "2026-12-20T17:23:12"
  },
  "MSCI": {
   "trailingPE": 33.3748,
@@ -10461,7 +10461,7 @@
   "earningsTimestamp": 1800970200,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.0247,
-  "_ts": "2026-12-20T17:10:27"
+  "_ts": "2026-12-20T17:23:12"
  },
  "NDAQ": {
   "trailingPE": 30.17742,
@@ -10493,7 +10493,7 @@
   "earningsTimestamp": 1792672200,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.0223,
-  "_ts": "2026-12-20T17:10:28"
+  "_ts": "2026-12-20T17:23:12"
  },
  "NTAP": {
   "trailingPE": 24.332924,
@@ -10525,7 +10525,7 @@
   "earningsTimestamp": 1796158800,
   "exDividendDate": 1799366400,
   "shortPercentOfFloat": 0.051799998,
-  "_ts": "2026-12-20T17:10:28"
+  "_ts": "2026-12-20T17:23:13"
  },
  "NFLX": {
   "trailingPE": 17.480114,
@@ -10557,7 +10557,7 @@
   "earningsTimestamp": 1800565200,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0226,
-  "_ts": "2026-12-20T17:10:29"
+  "_ts": "2026-12-20T17:23:13"
  },
  "NEM": {
   "trailingPE": 12.310905,
@@ -10589,7 +10589,7 @@
   "earningsTimestamp": 1792699200,
   "exDividendDate": 1795564800,
   "shortPercentOfFloat": 0.0221,
-  "_ts": "2026-12-20T17:10:29"
+  "_ts": "2026-12-20T17:23:14"
  },
  "NWSA": {
   "trailingPE": 23.044641,
@@ -10621,7 +10621,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1788912000,
   "shortPercentOfFloat": 0.030199999,
-  "_ts": "2026-12-20T17:10:30"
+  "_ts": "2026-12-20T17:23:14"
  },
  "NWS": {
   "trailingPE": 26.0625,
@@ -10653,7 +10653,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1788912000,
   "shortPercentOfFloat": 0.0286,
-  "_ts": "2026-12-20T17:10:30"
+  "_ts": "2026-12-20T17:23:15"
  },
  "NEE": {
   "trailingPE": 14.818017,
@@ -10685,7 +10685,7 @@
   "earningsTimestamp": 1792585800,
   "exDividendDate": 1795737600,
   "shortPercentOfFloat": 0.0,
-  "_ts": "2026-12-20T17:10:31"
+  "_ts": "2026-12-20T17:23:15"
  },
  "NKE": {
   "trailingPE": 15.264423,
@@ -10717,7 +10717,7 @@
   "earningsTimestamp": 1797541200,
   "exDividendDate": 1796083200,
   "shortPercentOfFloat": 0.089899994,
-  "_ts": "2026-12-20T17:10:31"
+  "_ts": "2026-12-20T17:23:15"
  },
  "NI": {
   "trailingPE": 21.88205,
@@ -10749,7 +10749,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": 1793318400,
   "shortPercentOfFloat": 0.0495,
-  "_ts": "2026-12-20T17:10:31"
+  "_ts": "2026-12-20T17:23:16"
  },
  "NDSN": {
   "trailingPE": 30.562147,
@@ -10781,7 +10781,7 @@
   "earningsTimestamp": 1797368400,
   "exDividendDate": 1797465600,
   "shortPercentOfFloat": 0.026099999,
-  "_ts": "2026-12-20T17:10:32"
+  "_ts": "2026-12-20T17:23:16"
  },
  "NSC": {
   "trailingPE": 26.609388,
@@ -10813,7 +10813,7 @@
   "earningsTimestamp": 1792672200,
   "exDividendDate": 1793923200,
   "shortPercentOfFloat": 0.0321,
-  "_ts": "2026-12-20T17:10:32"
+  "_ts": "2026-12-20T17:23:17"
  },
  "NTRS": {
   "trailingPE": 12.177255,
@@ -10845,7 +10845,7 @@
   "earningsTimestamp": 1800538200,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.029000001,
-  "_ts": "2026-12-20T17:10:33"
+  "_ts": "2026-12-20T17:23:17"
  },
  "NOC": {
   "trailingPE": 17.697916,
@@ -10877,7 +10877,7 @@
   "earningsTimestamp": 1800970200,
   "exDividendDate": 1795996800,
   "shortPercentOfFloat": 0.0152,
-  "_ts": "2026-12-20T17:10:33"
+  "_ts": "2026-12-20T17:23:17"
  },
  "NCLH": {
   "trailingPE": 10.779006,
@@ -10909,7 +10909,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.18049999,
-  "_ts": "2026-12-20T17:10:34"
+  "_ts": "2026-12-20T17:23:18"
  },
  "NRG": {
   "trailingPE": 18.73252,
@@ -10941,7 +10941,7 @@
   "earningsTimestamp": 1794231000,
   "exDividendDate": 1793577600,
   "shortPercentOfFloat": 0.0395,
-  "_ts": "2026-12-20T17:10:34"
+  "_ts": "2026-12-20T17:23:18"
  },
  "NUE": {
   "trailingPE": 17.006378,
@@ -10973,7 +10973,7 @@
   "earningsTimestamp": 1801083600,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.026400002,
-  "_ts": "2026-12-20T17:10:35"
+  "_ts": "2026-12-20T17:23:19"
  },
  "NVR": {
   "trailingPE": 13.864247,
@@ -11005,7 +11005,7 @@
   "earningsTimestamp": 1792672200,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.103999995,
-  "_ts": "2026-12-20T17:10:35"
+  "_ts": "2026-12-20T17:23:19"
  },
  "NXPI": {
   "trailingPE": 21.42443,
@@ -11037,7 +11037,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": 1796774400,
   "shortPercentOfFloat": 0.032,
-  "_ts": "2026-12-20T17:10:35"
+  "_ts": "2026-12-20T17:23:20"
  },
  "ORLY": {
   "trailingPE": 26.696596,
@@ -11069,7 +11069,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0311,
-  "_ts": "2026-12-20T17:10:36"
+  "_ts": "2026-12-20T17:23:20"
  },
  "OXY": {
   "trailingPE": 11.167038,
@@ -11101,7 +11101,7 @@
   "earningsTimestamp": 1794258000,
   "exDividendDate": 1796860800,
   "shortPercentOfFloat": 0.0001,
-  "_ts": "2026-12-20T17:10:36"
+  "_ts": "2026-12-20T17:23:20"
  },
  "OKTA": {
   "trailingPE": 121.67391,
@@ -11133,7 +11133,7 @@
   "earningsTimestamp": 1796158800,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.048600003,
-  "_ts": "2026-12-20T17:10:37"
+  "_ts": "2026-12-20T17:23:21"
  },
  "ODFL": {
   "trailingPE": 30.114082,
@@ -11165,7 +11165,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": 1796169600,
   "shortPercentOfFloat": 0.0633,
-  "_ts": "2026-12-20T17:10:37"
+  "_ts": "2026-12-20T17:23:21"
  },
  "OMC": {
   "trailingPE": 86.29,
@@ -11197,7 +11197,7 @@
   "earningsTimestamp": 1792699200,
   "exDividendDate": 1797552000,
   "shortPercentOfFloat": 0.0911,
-  "_ts": "2026-12-20T17:10:38"
+  "_ts": "2026-12-20T17:23:22"
  },
  "ON": {
   "trailingPE": 42.485207,
@@ -11229,7 +11229,7 @@
   "earningsTimestamp": 1793653200,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.1029,
-  "_ts": "2026-12-20T17:10:38"
+  "_ts": "2026-12-20T17:23:22"
  },
  "OKE": {
   "trailingPE": 13.956454,
@@ -11261,7 +11261,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": 1793577600,
   "shortPercentOfFloat": 0.045700002,
-  "_ts": "2026-12-20T17:10:38"
+  "_ts": "2026-12-20T17:23:22"
  },
  "ORCL": {
   "trailingPE": 20.486395,
@@ -11293,7 +11293,7 @@
   "earningsTimestamp": 1797282000,
   "exDividendDate": 1799366400,
   "shortPercentOfFloat": 0.025999999,
-  "_ts": "2026-12-20T17:10:39"
+  "_ts": "2026-12-20T17:23:23"
  },
  "OTIS": {
   "trailingPE": 17.087065,
@@ -11325,7 +11325,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.045700002,
-  "_ts": "2026-12-20T17:10:39"
+  "_ts": "2026-12-20T17:23:23"
  },
  "PCAR": {
   "trailingPE": 19.697718,
@@ -11357,7 +11357,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1802217600,
   "shortPercentOfFloat": 0.0295,
-  "_ts": "2026-12-20T17:10:40"
+  "_ts": "2026-12-20T17:23:24"
  },
  "PKG": {
   "trailingPE": 28.46949,
@@ -11389,7 +11389,7 @@
   "earningsTimestamp": 1800997200,
   "exDividendDate": 1798416000,
   "shortPercentOfFloat": 0.035,
-  "_ts": "2026-12-20T17:10:40"
+  "_ts": "2026-12-20T17:23:24"
  },
  "PLTR": {
   "trailingPE": 137.08725,
@@ -11421,7 +11421,7 @@
   "earningsTimestamp": 1793653200,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.024500001,
-  "_ts": "2026-12-20T17:10:41"
+  "_ts": "2026-12-20T17:23:24"
  },
  "PANW": {
   "trailingPE": 812.4166,
@@ -11453,7 +11453,7 @@
   "earningsTimestamp": 1795035600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.029000001,
-  "_ts": "2026-12-20T17:10:41"
+  "_ts": "2026-12-20T17:23:25"
  },
  "PH": {
   "trailingPE": 31.907978,
@@ -11485,7 +11485,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.0150999995,
-  "_ts": "2026-12-20T17:10:42"
+  "_ts": "2026-12-20T17:23:25"
  },
  "PAYX": {
   "trailingPE": 21.405457,
@@ -11517,7 +11517,7 @@
   "earningsTimestamp": 1797946200,
   "exDividendDate": 1792972800,
   "shortPercentOfFloat": 0.0637,
-  "_ts": "2026-12-20T17:10:42"
+  "_ts": "2026-12-20T17:23:26"
  },
  "PYPL": {
   "trailingPE": 10.566794,
@@ -11549,7 +11549,7 @@
   "earningsTimestamp": 1801575000,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.039,
-  "_ts": "2026-12-20T17:10:42"
+  "_ts": "2026-12-20T17:23:26"
  },
  "PNR": {
   "trailingPE": 17.820936,
@@ -11581,7 +11581,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1800576000,
   "shortPercentOfFloat": 0.0537,
-  "_ts": "2026-12-20T17:10:43"
+  "_ts": "2026-12-20T17:23:27"
  },
  "PFE": {
   "trailingPE": 37.376812,
@@ -11613,7 +11613,7 @@
   "earningsTimestamp": 1801575000,
   "exDividendDate": 1800576000,
   "shortPercentOfFloat": 0.028399998,
-  "_ts": "2026-12-20T17:10:43"
+  "_ts": "2026-12-20T17:23:27"
  },
  "PCG": {
   "trailingPE": 10.903704,
@@ -11645,7 +11645,7 @@
   "earningsTimestamp": 1792672200,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.0,
-  "_ts": "2026-12-20T17:10:44"
+  "_ts": "2026-12-20T17:23:27"
  },
  "PM": {
   "trailingPE": 26.109669,
@@ -11677,7 +11677,7 @@
   "earningsTimestamp": 1792585800,
   "exDividendDate": 1798070400,
   "shortPercentOfFloat": 0.0082,
-  "_ts": "2026-12-20T17:10:44"
+  "_ts": "2026-12-20T17:23:28"
  },
  "PSX": {
   "trailingPE": 7.743324,
@@ -11709,7 +11709,7 @@
   "earningsTimestamp": 1801575000,
   "exDividendDate": 1794873600,
   "shortPercentOfFloat": 0.02,
-  "_ts": "2026-12-20T17:10:45"
+  "_ts": "2026-12-20T17:23:28"
  },
  "PNW": {
   "trailingPE": 18.531954,
@@ -11741,7 +11741,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": 1801440000,
   "shortPercentOfFloat": 0.1421,
-  "_ts": "2026-12-20T17:10:45"
+  "_ts": "2026-12-20T17:23:29"
  },
  "PNC": {
   "trailingPE": 10.601171,
@@ -11773,7 +11773,7 @@
   "earningsTimestamp": 1800019800,
   "exDividendDate": 1791936000,
   "shortPercentOfFloat": 0.019299999,
-  "_ts": "2026-12-20T17:10:46"
+  "_ts": "2026-12-20T17:23:29"
  },
  "PPG": {
   "trailingPE": 16.144848,
@@ -11805,7 +11805,7 @@
   "earningsTimestamp": 1800997200,
   "exDividendDate": 1794268800,
   "shortPercentOfFloat": 0.038,
-  "_ts": "2026-12-20T17:10:46"
+  "_ts": "2026-12-20T17:23:29"
  },
  "PPL": {
   "trailingPE": 18.867817,
@@ -11837,7 +11837,7 @@
   "earningsTimestamp": 1793971800,
   "exDividendDate": 1796860800,
   "shortPercentOfFloat": 0.0541,
-  "_ts": "2026-12-20T17:10:46"
+  "_ts": "2026-12-20T17:23:30"
  },
  "PFG": {
   "trailingPE": 10.664811,
@@ -11869,7 +11869,7 @@
   "earningsTimestamp": 1793044800,
   "exDividendDate": 1796169600,
   "shortPercentOfFloat": 0.0514,
-  "_ts": "2026-12-20T17:10:47"
+  "_ts": "2026-12-20T17:23:30"
  },
  "PG": {
   "trailingPE": 25.895988,
@@ -11901,7 +11901,7 @@
   "earningsTimestamp": 1800624600,
   "exDividendDate": 1792713600,
   "shortPercentOfFloat": 0.0121,
-  "_ts": "2026-12-20T17:10:47"
+  "_ts": "2026-12-20T17:23:31"
  },
  "PGR": {
   "trailingPE": 11.377956,
@@ -11933,7 +11933,7 @@
   "earningsTimestamp": 1801056600,
   "exDividendDate": 1799280000,
   "shortPercentOfFloat": 0.015,
-  "_ts": "2026-12-20T17:10:48"
+  "_ts": "2026-12-20T17:23:31"
  },
  "PLD": {
   "trailingPE": 28.445915,
@@ -11965,7 +11965,7 @@
   "earningsTimestamp": 1800538200,
   "exDividendDate": 1797379200,
   "shortPercentOfFloat": 0.0216,
-  "_ts": "2026-12-20T17:10:48"
+  "_ts": "2026-12-20T17:23:32"
  },
  "PRU": {
   "trailingPE": 9.80419,
@@ -11997,7 +11997,7 @@
   "earningsTimestamp": 1793739600,
   "exDividendDate": 1795478400,
   "shortPercentOfFloat": 0.0436,
-  "_ts": "2026-12-20T17:10:49"
+  "_ts": "2026-12-20T17:23:32"
  },
  "PTC": {
   "trailingPE": 22.035994,
@@ -12029,7 +12029,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.040900003,
-  "_ts": "2026-12-20T17:10:49"
+  "_ts": "2026-12-20T17:23:32"
  },
  "PEG": {
   "trailingPE": 20.522346,
@@ -12061,7 +12061,7 @@
   "earningsTimestamp": 1793626200,
   "exDividendDate": 1796860800,
   "shortPercentOfFloat": 0.0228,
-  "_ts": "2026-12-20T17:10:49"
+  "_ts": "2026-12-20T17:23:33"
  },
  "PSA": {
   "trailingPE": 34.003147,
@@ -12093,7 +12093,7 @@
   "earningsTimestamp": 1793044800,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.044899996,
-  "_ts": "2026-12-20T17:10:50"
+  "_ts": "2026-12-20T17:23:33"
  },
  "PHM": {
   "trailingPE": 12.175214,
@@ -12125,7 +12125,7 @@
   "earningsTimestamp": 1801143000,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.0714,
-  "_ts": "2026-12-20T17:10:50"
+  "_ts": "2026-12-20T17:23:34"
  },
  "Q": {
   "trailingPE": 43.49248,
@@ -12143,7 +12143,7 @@
   "currentRatio": 2.086,
   "freeCashflow": 696124992,
   "marketCap": 24184227840,
-  "dividendYield": 28.000000000000004,
+  "dividendYield": 0.28,
   "dividendRate": 0.32,
   "payoutRatio": 0.112799995,
   "fiveYearAvgDividendYield": null,
@@ -12157,7 +12157,7 @@
   "earningsTimestamp": 1793799000,
   "exDividendDate": 1803600000,
   "shortPercentOfFloat": 0.029000001,
-  "_ts": "2026-12-20T17:10:51"
+  "_ts": "2026-12-20T17:23:34"
  },
  "QCOM": {
   "trailingPE": 13.295277,
@@ -12189,7 +12189,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1796256000,
   "shortPercentOfFloat": 0.0365,
-  "_ts": "2026-12-20T17:10:51"
+  "_ts": "2026-12-20T17:23:35"
  },
  "PWR": {
   "trailingPE": 59.548416,
@@ -12207,7 +12207,7 @@
   "currentRatio": 1.164,
   "freeCashflow": 3141412864,
   "marketCap": 99147071488,
-  "dividendYield": 8.0,
+  "dividendYield": 0.08,
   "dividendRate": 0.52,
   "payoutRatio": 0.0398,
   "fiveYearAvgDividendYield": 0.12,
@@ -12221,7 +12221,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1799020800,
   "shortPercentOfFloat": 0.0301,
-  "_ts": "2026-12-20T17:10:52"
+  "_ts": "2026-12-20T17:23:35"
  },
  "DGX": {
   "trailingPE": 27.072708,
@@ -12253,7 +12253,7 @@
   "earningsTimestamp": 1792672200,
   "exDividendDate": 1799712000,
   "shortPercentOfFloat": 0.0369,
-  "_ts": "2026-12-20T17:10:52"
+  "_ts": "2026-12-20T17:23:35"
  },
  "RL": {
   "trailingPE": 22.465557,
@@ -12285,7 +12285,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1797984000,
   "shortPercentOfFloat": 0.078,
-  "_ts": "2026-12-20T17:10:53"
+  "_ts": "2026-12-20T17:23:36"
  },
  "RJF": {
   "trailingPE": 12.580914,
@@ -12317,7 +12317,7 @@
   "earningsTimestamp": 1801083600,
   "exDividendDate": 1799020800,
   "shortPercentOfFloat": 0.037100002,
-  "_ts": "2026-12-20T17:10:53"
+  "_ts": "2026-12-20T17:23:36"
  },
  "RDDT": {
   "trailingPE": 22.008162,
@@ -12349,7 +12349,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.1547,
-  "_ts": "2026-12-20T17:10:53"
+  "_ts": "2026-12-20T17:23:37"
  },
  "O": {
   "trailingPE": 39.821915,
@@ -12381,7 +12381,7 @@
   "earningsTimestamp": 1793653200,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.044099998,
-  "_ts": "2026-12-20T17:10:54"
+  "_ts": "2026-12-20T17:23:37"
  },
  "REG": {
   "trailingPE": 26.064516,
@@ -12413,7 +12413,7 @@
   "earningsTimestamp": 1793912400,
   "exDividendDate": 1797206400,
   "shortPercentOfFloat": 0.053600002,
-  "_ts": "2026-12-20T17:10:54"
+  "_ts": "2026-12-20T17:23:38"
  },
  "REGN": {
   "trailingPE": 22.765251,
@@ -12445,7 +12445,7 @@
   "earningsTimestamp": 1801229400,
   "exDividendDate": 1795132800,
   "shortPercentOfFloat": 0.028099999,
-  "_ts": "2026-12-20T17:10:55"
+  "_ts": "2026-12-20T17:23:38"
  },
  "RF": {
   "trailingPE": 9.389105,
@@ -12477,7 +12477,7 @@
   "earningsTimestamp": 1800624600,
   "exDividendDate": 1796083200,
   "shortPercentOfFloat": 0.1016,
-  "_ts": "2026-12-20T17:10:55"
+  "_ts": "2026-12-20T17:23:38"
  },
  "RSG": {
   "trailingPE": 33.62327,
@@ -12509,7 +12509,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": 1799020800,
   "shortPercentOfFloat": 0.0241,
-  "_ts": "2026-12-20T17:10:56"
+  "_ts": "2026-12-20T17:23:39"
  },
  "RMD": {
   "trailingPE": 21.598207,
@@ -12541,7 +12541,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": 1794441600,
   "shortPercentOfFloat": 0.096599996,
-  "_ts": "2026-12-20T17:10:56"
+  "_ts": "2026-12-20T17:23:39"
  },
  "RVTY": {
   "trailingPE": 69.93363,
@@ -12559,7 +12559,7 @@
   "currentRatio": 2.654,
   "freeCashflow": 632513472,
   "marketCap": 17644507136,
-  "dividendYield": 18.0,
+  "dividendYield": 0.18,
   "dividendRate": 0.28,
   "payoutRatio": 0.1244,
   "fiveYearAvgDividendYield": 0.23,
@@ -12573,7 +12573,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": 1800576000,
   "shortPercentOfFloat": 0.078200005,
-  "_ts": "2026-12-20T17:10:56"
+  "_ts": "2026-12-20T17:23:40"
  },
  "HOOD": {
   "trailingPE": 33.39726,
@@ -12605,7 +12605,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.051999997,
-  "_ts": "2026-12-20T17:10:57"
+  "_ts": "2026-12-20T17:23:40"
  },
  "RKT": {
   "trailingPE": null,
@@ -12637,7 +12637,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": 1742428800,
   "shortPercentOfFloat": 0.088199995,
-  "_ts": "2026-12-20T17:10:57"
+  "_ts": "2026-12-20T17:23:41"
  },
  "ROK": {
   "trailingPE": 31.081184,
@@ -12669,7 +12669,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1794787200,
   "shortPercentOfFloat": 0.0374,
-  "_ts": "2026-12-20T17:10:58"
+  "_ts": "2026-12-20T17:23:41"
  },
  "ROL": {
   "trailingPE": 33.522522,
@@ -12701,7 +12701,7 @@
   "earningsTimestamp": 1792612800,
   "exDividendDate": 1794268800,
   "shortPercentOfFloat": 0.078,
-  "_ts": "2026-12-20T17:10:58"
+  "_ts": "2026-12-20T17:23:41"
  },
  "ROP": {
   "trailingPE": 17.623453,
@@ -12733,7 +12733,7 @@
   "earningsTimestamp": 1792672200,
   "exDividendDate": 1799020800,
   "shortPercentOfFloat": 0.056399997,
-  "_ts": "2026-12-20T17:10:59"
+  "_ts": "2026-12-20T17:23:42"
  },
  "ROST": {
   "trailingPE": 23.200232,
@@ -12765,7 +12765,7 @@
   "earningsTimestamp": 1795122000,
   "exDividendDate": 1796688000,
   "shortPercentOfFloat": 0.0336,
-  "_ts": "2026-12-20T17:10:59"
+  "_ts": "2026-12-20T17:23:42"
  },
  "RCL": {
   "trailingPE": 19.244379,
@@ -12797,7 +12797,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1798070400,
   "shortPercentOfFloat": 0.0515,
-  "_ts": "2026-12-20T17:11:00"
+  "_ts": "2026-12-20T17:23:43"
  },
  "RTX": {
   "trailingPE": 31.965134,
@@ -12829,7 +12829,7 @@
   "earningsTimestamp": 1792499400,
   "exDividendDate": 1795132800,
   "shortPercentOfFloat": 0.0134000005,
-  "_ts": "2026-12-20T17:11:00"
+  "_ts": "2026-12-20T17:23:43"
  },
  "SPGI": {
   "trailingPE": 27.558542,
@@ -12861,7 +12861,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1795564800,
   "shortPercentOfFloat": 0.028800001,
-  "_ts": "2026-12-20T17:11:01"
+  "_ts": "2026-12-20T17:23:44"
  },
  "CRM": {
   "trailingPE": 14.051693,
@@ -12893,7 +12893,7 @@
   "earningsTimestamp": 1796245200,
   "exDividendDate": 1797465600,
   "shortPercentOfFloat": 0.032899998,
-  "_ts": "2026-12-20T17:11:01"
+  "_ts": "2026-12-20T17:23:44"
  },
  "SNDK": {
   "trailingPE": 6.175251,
@@ -12925,7 +12925,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0512,
-  "_ts": "2026-12-20T17:11:02"
+  "_ts": "2026-12-20T17:23:44"
  },
  "SBAC": {
   "trailingPE": 19.872757,
@@ -12957,7 +12957,7 @@
   "earningsTimestamp": 1793653200,
   "exDividendDate": 1794441600,
   "shortPercentOfFloat": 0.0417,
-  "_ts": "2026-12-20T17:11:02"
+  "_ts": "2026-12-20T17:23:45"
  },
  "SLB": {
   "trailingPE": 21.757282,
@@ -12989,7 +12989,7 @@
   "earningsTimestamp": 1792758600,
   "exDividendDate": 1796169600,
   "shortPercentOfFloat": 0.041300002,
-  "_ts": "2026-12-20T17:11:02"
+  "_ts": "2026-12-20T17:23:45"
  },
  "STX": {
   "trailingPE": 32.17462,
@@ -13021,7 +13021,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": 1797984000,
   "shortPercentOfFloat": 0.0342,
-  "_ts": "2026-12-20T17:11:03"
+  "_ts": "2026-12-20T17:23:46"
  },
  "SRE": {
   "trailingPE": 16.846651,
@@ -13053,7 +13053,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1796860800,
   "shortPercentOfFloat": 0.0186,
-  "_ts": "2026-12-20T17:11:03"
+  "_ts": "2026-12-20T17:23:46"
  },
  "NOW": {
   "trailingPE": 57.18705,
@@ -13085,7 +13085,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.025,
-  "_ts": "2026-12-20T17:11:04"
+  "_ts": "2026-12-20T17:23:46"
  },
  "SN": {
   "trailingPE": 41.68369,
@@ -13117,7 +13117,7 @@
   "earningsTimestamp": 1793799000,
   "exDividendDate": 1701302400,
   "shortPercentOfFloat": 0.1174,
-  "_ts": "2026-12-20T17:11:04"
+  "_ts": "2026-12-20T17:23:47"
  },
  "SHW": {
   "trailingPE": 31.349585,
@@ -13149,7 +13149,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.0278,
-  "_ts": "2026-12-20T17:11:05"
+  "_ts": "2026-12-20T17:23:47"
  },
  "SPG": {
   "trailingPE": 16.003609,
@@ -13181,7 +13181,7 @@
   "earningsTimestamp": 1793912400,
   "exDividendDate": 1796860800,
   "shortPercentOfFloat": 0.0,
-  "_ts": "2026-12-20T17:11:05"
+  "_ts": "2026-12-20T17:23:48"
  },
  "SKYD": {
   "trailingPE": null,
@@ -13213,7 +13213,7 @@
   "earningsTimestamp": 1794258000,
   "exDividendDate": 1798416000,
   "shortPercentOfFloat": 0.028399998,
-  "_ts": "2026-12-20T17:11:06"
+  "_ts": "2026-12-20T17:23:48"
  },
  "SWKS": {
   "trailingPE": 71.070175,
@@ -13245,7 +13245,7 @@
   "earningsTimestamp": 1793739600,
   "exDividendDate": 1779753600,
   "shortPercentOfFloat": 0.1183,
-  "_ts": "2026-12-20T17:11:06"
+  "_ts": "2026-12-20T17:23:49"
  },
  "SJM": {
   "trailingPE": 57.05,
@@ -13277,7 +13277,7 @@
   "earningsTimestamp": 1795527000,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.0424,
-  "_ts": "2026-12-20T17:11:06"
+  "_ts": "2026-12-20T17:23:49"
  },
  "SW": {
   "trailingPE": 44.360466,
@@ -13309,7 +13309,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.0465,
-  "_ts": "2026-12-20T17:11:07"
+  "_ts": "2026-12-20T17:23:49"
  },
  "SNA": {
   "trailingPE": 17.692467,
@@ -13341,7 +13341,7 @@
   "earningsTimestamp": 1792672200,
   "exDividendDate": 1795132800,
   "shortPercentOfFloat": 0.1016,
-  "_ts": "2026-12-20T17:11:07"
+  "_ts": "2026-12-20T17:23:50"
  },
  "SOLV": {
   "trailingPE": 99.505615,
@@ -13373,7 +13373,7 @@
   "earningsTimestamp": 1793912400,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0448,
-  "_ts": "2026-12-20T17:11:08"
+  "_ts": "2026-12-20T17:23:50"
  },
  "SO": {
   "trailingPE": 21.147465,
@@ -13405,7 +13405,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1794787200,
   "shortPercentOfFloat": 0.0321,
-  "_ts": "2026-12-20T17:11:08"
+  "_ts": "2026-12-20T17:23:51"
  },
  "LUV": {
   "trailingPE": 20.575611,
@@ -13437,7 +13437,7 @@
   "earningsTimestamp": 1801083600,
   "exDividendDate": 1797465600,
   "shortPercentOfFloat": 0.0511,
-  "_ts": "2026-12-20T17:11:09"
+  "_ts": "2026-12-20T17:23:51"
  },
  "SWK": {
   "trailingPE": 17.512325,
@@ -13469,7 +13469,7 @@
   "earningsTimestamp": 1793799000,
   "exDividendDate": 1796083200,
   "shortPercentOfFloat": 0.0644,
-  "_ts": "2026-12-20T17:11:09"
+  "_ts": "2026-12-20T17:23:52"
  },
  "SBUX": {
   "trailingPE": 47.457012,
@@ -13501,7 +13501,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.0448,
-  "_ts": "2026-12-20T17:11:09"
+  "_ts": "2026-12-20T17:23:52"
  },
  "STT": {
   "trailingPE": 12.637255,
@@ -13533,7 +13533,7 @@
   "earningsTimestamp": 1800019800,
   "exDividendDate": 1790812800,
   "shortPercentOfFloat": 0.0001,
-  "_ts": "2026-12-20T17:11:10"
+  "_ts": "2026-12-20T17:23:52"
  },
  "STLD": {
   "trailingPE": 15.876113,
@@ -13565,7 +13565,7 @@
   "earningsTimestamp": 1801083600,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.0334,
-  "_ts": "2026-12-20T17:11:10"
+  "_ts": "2026-12-20T17:23:53"
  },
  "STE": {
   "trailingPE": 29.576696,
@@ -13597,7 +13597,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1794873600,
   "shortPercentOfFloat": 0.024500001,
-  "_ts": "2026-12-20T17:11:11"
+  "_ts": "2026-12-20T17:23:53"
  },
  "SYK": {
   "trailingPE": 31.732243,
@@ -13629,7 +13629,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.0221,
-  "_ts": "2026-12-20T17:11:11"
+  "_ts": "2026-12-20T17:23:54"
  },
  "SMCI": {
   "trailingPE": 5.4978905,
@@ -13661,7 +13661,7 @@
   "earningsTimestamp": 1793739600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.1609,
-  "_ts": "2026-12-20T17:11:12"
+  "_ts": "2026-12-20T17:23:54"
  },
  "SYF": {
   "trailingPE": 6.454077,
@@ -13693,7 +13693,7 @@
   "earningsTimestamp": 1792499400,
   "exDividendDate": 1793836800,
   "shortPercentOfFloat": 0.1313,
-  "_ts": "2026-12-20T17:11:12"
+  "_ts": "2026-12-20T17:23:55"
  },
  "SNPS": {
   "trailingPE": 115.31895,
@@ -13725,7 +13725,7 @@
   "earningsTimestamp": 1796763600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0277,
-  "_ts": "2026-12-20T17:11:13"
+  "_ts": "2026-12-20T17:23:55"
  },
  "SYY": {
   "trailingPE": 21.088472,
@@ -13757,7 +13757,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": 1799366400,
   "shortPercentOfFloat": 0.033800002,
-  "_ts": "2026-12-20T17:11:13"
+  "_ts": "2026-12-20T17:23:55"
  },
  "TMUS": {
   "trailingPE": 16.252218,
@@ -13789,7 +13789,7 @@
   "earningsTimestamp": 1801170000,
   "exDividendDate": 1803513600,
   "shortPercentOfFloat": 0.0398,
-  "_ts": "2026-12-20T17:11:13"
+  "_ts": "2026-12-20T17:23:56"
  },
  "TROW": {
   "trailingPE": 9.4984865,
@@ -13821,7 +13821,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1797379200,
   "shortPercentOfFloat": 0.1626,
-  "_ts": "2026-12-20T17:11:14"
+  "_ts": "2026-12-20T17:23:56"
  },
  "TTWO": {
   "trailingPE": null,
@@ -13853,7 +13853,7 @@
   "earningsTimestamp": 1794258000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.056199998,
-  "_ts": "2026-12-20T17:11:14"
+  "_ts": "2026-12-20T17:23:57"
  },
  "TPR": {
   "trailingPE": 15.274905,
@@ -13885,7 +13885,7 @@
   "earningsTimestamp": 1801747800,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.0858,
-  "_ts": "2026-12-20T17:11:15"
+  "_ts": "2026-12-20T17:23:57"
  },
  "TRGP": {
   "trailingPE": 27.049557,
@@ -13917,7 +13917,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1793318400,
   "shortPercentOfFloat": 0.0376,
-  "_ts": "2026-12-20T17:11:15"
+  "_ts": "2026-12-20T17:23:57"
  },
  "TGT": {
   "trailingPE": 15.166364,
@@ -13949,7 +13949,7 @@
   "earningsTimestamp": 1795008600,
   "exDividendDate": 1794268800,
   "shortPercentOfFloat": 0.0352,
-  "_ts": "2026-12-20T17:11:16"
+  "_ts": "2026-12-20T17:23:58"
  },
  "TEL": {
   "trailingPE": 19.36766,
@@ -13981,7 +13981,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": 1802995200,
   "shortPercentOfFloat": 0.0223,
-  "_ts": "2026-12-20T17:11:16"
+  "_ts": "2026-12-20T17:23:58"
  },
  "TDY": {
   "trailingPE": 30.494047,
@@ -14013,7 +14013,7 @@
   "earningsTimestamp": 1792585800,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0224,
-  "_ts": "2026-12-20T17:11:17"
+  "_ts": "2026-12-20T17:23:59"
  },
  "TER": {
   "trailingPE": 28.216091,
@@ -14031,7 +14031,7 @@
   "currentRatio": 2.08,
   "freeCashflow": 600952640,
   "marketCap": 38325501952,
-  "dividendYield": 20.0,
+  "dividendYield": 0.2,
   "dividendRate": 0.52,
   "payoutRatio": 0.0586,
   "fiveYearAvgDividendYield": 0.31,
@@ -14045,7 +14045,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": 1795392000,
   "shortPercentOfFloat": 0.0592,
-  "_ts": "2026-12-20T17:11:17"
+  "_ts": "2026-12-20T17:23:59"
  },
  "TSLA": {
   "trailingPE": 414.03156,
@@ -14077,7 +14077,7 @@
   "earningsTimestamp": 1792612800,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0195,
-  "_ts": "2026-12-20T17:11:17"
+  "_ts": "2026-12-20T17:24:00"
  },
  "TXN": {
   "trailingPE": 37.72327,
@@ -14109,7 +14109,7 @@
   "earningsTimestamp": 1792612800,
   "exDividendDate": 1793318400,
   "shortPercentOfFloat": 0.0297,
-  "_ts": "2026-12-20T17:11:18"
+  "_ts": "2026-12-20T17:24:00"
  },
  "TPL": {
   "trailingPE": 32.077557,
@@ -14141,7 +14141,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1796083200,
   "shortPercentOfFloat": 0.0908,
-  "_ts": "2026-12-20T17:11:18"
+  "_ts": "2026-12-20T17:24:01"
  },
  "TXT": {
   "trailingPE": 14.021391,
@@ -14159,7 +14159,7 @@
   "currentRatio": 1.803,
   "freeCashflow": 756499968,
   "marketCap": 13325003776,
-  "dividendYield": 10.0,
+  "dividendYield": 0.1,
   "dividendRate": 0.08,
   "payoutRatio": 0.014400001,
   "fiveYearAvgDividendYield": 0.1,
@@ -14173,7 +14173,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1796947200,
   "shortPercentOfFloat": 0.059,
-  "_ts": "2026-12-20T17:11:19"
+  "_ts": "2026-12-20T17:24:01"
  },
  "TMO": {
   "trailingPE": 37.573315,
@@ -14191,7 +14191,7 @@
   "currentRatio": 1.808,
   "freeCashflow": 6441625088,
   "marketCap": 263951810560,
-  "dividendYield": 26.0,
+  "dividendYield": 0.26,
   "dividendRate": 1.88,
   "payoutRatio": 0.096999995,
   "fiveYearAvgDividendYield": 0.26,
@@ -14205,7 +14205,7 @@
   "earningsTimestamp": 1792585800,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.0125,
-  "_ts": "2026-12-20T17:11:19"
+  "_ts": "2026-12-20T17:24:01"
  },
  "TJX": {
   "trailingPE": 25.502733,
@@ -14237,7 +14237,7 @@
   "earningsTimestamp": 1803475800,
   "exDividendDate": 1802304000,
   "shortPercentOfFloat": 0.0155,
-  "_ts": "2026-12-20T17:11:20"
+  "_ts": "2026-12-20T17:24:02"
  },
  "TKO": {
   "trailingPE": 56.91979,
@@ -14269,7 +14269,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.1071,
-  "_ts": "2026-12-20T17:11:20"
+  "_ts": "2026-12-20T17:24:02"
  },
  "TSCO": {
   "trailingPE": 19.167566,
@@ -14301,7 +14301,7 @@
   "earningsTimestamp": 1792672200,
   "exDividendDate": 1795392000,
   "shortPercentOfFloat": 0.0721,
-  "_ts": "2026-12-20T17:11:21"
+  "_ts": "2026-12-20T17:24:03"
  },
  "TT": {
   "trailingPE": 27.088175,
@@ -14333,7 +14333,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.019299999,
-  "_ts": "2026-12-20T17:11:21"
+  "_ts": "2026-12-20T17:24:03"
  },
  "TDG": {
   "trailingPE": 35.722332,
@@ -14365,7 +14365,7 @@
   "earningsTimestamp": 1794317400,
   "exDividendDate": 1756771200,
   "shortPercentOfFloat": 0.0305,
-  "_ts": "2026-12-20T17:11:22"
+  "_ts": "2026-12-20T17:24:03"
  },
  "TRV": {
   "trailingPE": 10.060053,
@@ -14397,7 +14397,7 @@
   "earningsTimestamp": 1800538200,
   "exDividendDate": 1796860800,
   "shortPercentOfFloat": 0.0299,
-  "_ts": "2026-12-20T17:11:22"
+  "_ts": "2026-12-20T17:24:04"
  },
  "TRMB": {
   "trailingPE": null,
@@ -14429,7 +14429,7 @@
   "earningsTimestamp": 1793799000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0456,
-  "_ts": "2026-12-20T17:11:22"
+  "_ts": "2026-12-20T17:24:04"
  },
  "TFC": {
   "trailingPE": 10.850514,
@@ -14461,7 +14461,7 @@
   "earningsTimestamp": 1800451800,
   "exDividendDate": 1794528000,
   "shortPercentOfFloat": 0.024,
-  "_ts": "2026-12-20T17:11:23"
+  "_ts": "2026-12-20T17:24:05"
  },
  "TWLO": {
   "trailingPE": 20.350603,
@@ -14493,7 +14493,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0514,
-  "_ts": "2026-12-20T17:11:23"
+  "_ts": "2026-12-20T17:24:05"
  },
  "TYL": {
   "trailingPE": 49.913097,
@@ -14525,7 +14525,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": 633744000,
   "shortPercentOfFloat": 0.0804,
-  "_ts": "2026-12-20T17:11:24"
+  "_ts": "2026-12-20T17:24:06"
  },
  "TSN": {
   "trailingPE": 48.8125,
@@ -14557,7 +14557,7 @@
   "earningsTimestamp": 1794835800,
   "exDividendDate": 1803859200,
   "shortPercentOfFloat": 0.0478,
-  "_ts": "2026-12-20T17:11:24"
+  "_ts": "2026-12-20T17:24:06"
  },
  "USB": {
   "trailingPE": 10.076923,
@@ -14589,7 +14589,7 @@
   "earningsTimestamp": 1800019800,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.0,
-  "_ts": "2026-12-20T17:11:25"
+  "_ts": "2026-12-20T17:24:06"
  },
  "UBER": {
   "trailingPE": 35.19412,
@@ -14621,7 +14621,7 @@
   "earningsTimestamp": 1793799000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0225,
-  "_ts": "2026-12-20T17:11:25"
+  "_ts": "2026-12-20T17:24:07"
  },
  "UDR": {
   "trailingPE": 17.568722,
@@ -14653,7 +14653,7 @@
   "earningsTimestamp": 1793653200,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.0556,
-  "_ts": "2026-12-20T17:11:25"
+  "_ts": "2026-12-20T17:24:07"
  },
  "ULTA": {
   "trailingPE": 23.154882,
@@ -14685,7 +14685,7 @@
   "earningsTimestamp": 1796331600,
   "exDividendDate": 1331856000,
   "shortPercentOfFloat": 0.0505,
-  "_ts": "2026-12-20T17:11:26"
+  "_ts": "2026-12-20T17:24:08"
  },
  "UNP": {
   "trailingPE": 21.753088,
@@ -14717,7 +14717,7 @@
   "earningsTimestamp": 1792672200,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.0561,
-  "_ts": "2026-12-20T17:11:26"
+  "_ts": "2026-12-20T17:24:08"
  },
  "UAL": {
   "trailingPE": 9.632101,
@@ -14749,7 +14749,7 @@
   "earningsTimestamp": 1792526400,
   "exDividendDate": 1199664000,
   "shortPercentOfFloat": 0.028900001,
-  "_ts": "2026-12-20T17:11:27"
+  "_ts": "2026-12-20T17:24:08"
  },
  "UPS": {
   "trailingPE": 21.175337,
@@ -14781,7 +14781,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1794787200,
   "shortPercentOfFloat": 0.033299997,
-  "_ts": "2026-12-20T17:11:27"
+  "_ts": "2026-12-20T17:24:09"
  },
  "URI": {
   "trailingPE": 24.466858,
@@ -14813,7 +14813,7 @@
   "earningsTimestamp": 1792612800,
   "exDividendDate": 1794268800,
   "shortPercentOfFloat": 0.0343,
-  "_ts": "2026-12-20T17:11:28"
+  "_ts": "2026-12-20T17:24:09"
  },
  "UNH": {
   "trailingPE": 19.924269,
@@ -14845,7 +14845,7 @@
   "earningsTimestamp": 1791894600,
   "exDividendDate": 1796601600,
   "shortPercentOfFloat": 0.0155,
-  "_ts": "2026-12-20T17:11:28"
+  "_ts": "2026-12-20T17:24:10"
  },
  "UHS": {
   "trailingPE": 8.088946,
@@ -14877,7 +14877,7 @@
   "earningsTimestamp": 1803502800,
   "exDividendDate": 1796083200,
   "shortPercentOfFloat": 0.0797,
-  "_ts": "2026-12-20T17:11:29"
+  "_ts": "2026-12-20T17:24:10"
  },
  "VLO": {
   "trailingPE": 8.127359,
@@ -14909,7 +14909,7 @@
   "earningsTimestamp": 1801143000,
   "exDividendDate": 1795478400,
   "shortPercentOfFloat": 0.0327,
-  "_ts": "2026-12-20T17:11:29"
+  "_ts": "2026-12-20T17:24:11"
  },
  "VEEV": {
   "trailingPE": 40.989395,
@@ -14941,7 +14941,7 @@
   "earningsTimestamp": 1796331600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.024400001,
-  "_ts": "2026-12-20T17:11:29"
+  "_ts": "2026-12-20T17:24:11"
  },
  "VTR": {
   "trailingPE": 172.51924,
@@ -14973,7 +14973,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.0297,
-  "_ts": "2026-12-20T17:11:30"
+  "_ts": "2026-12-20T17:24:11"
  },
  "VLTO": {
   "trailingPE": 28.718904,
@@ -15005,7 +15005,7 @@
   "earningsTimestamp": 1793304000,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.0191,
-  "_ts": "2026-12-20T17:11:30"
+  "_ts": "2026-12-20T17:24:12"
  },
  "VRSN": {
   "trailingPE": 35.065746,
@@ -15037,7 +15037,7 @@
   "earningsTimestamp": 1792699200,
   "exDividendDate": 1794873600,
   "shortPercentOfFloat": 0.0305,
-  "_ts": "2026-12-20T17:11:31"
+  "_ts": "2026-12-20T17:24:12"
  },
  "VRSK": {
   "trailingPE": 31.02099,
@@ -15069,7 +15069,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1797292800,
   "shortPercentOfFloat": 0.0397,
-  "_ts": "2026-12-20T17:11:31"
+  "_ts": "2026-12-20T17:24:13"
  },
  "VZ": {
   "trailingPE": 12.718274,
@@ -15101,7 +15101,7 @@
   "earningsTimestamp": 1793017800,
   "exDividendDate": 1799366400,
   "shortPercentOfFloat": 0.021,
-  "_ts": "2026-12-20T17:11:32"
+  "_ts": "2026-12-20T17:24:13"
  },
  "VRTX": {
   "trailingPE": 34.15485,
@@ -15133,7 +15133,7 @@
   "earningsTimestamp": 1793653200,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0274,
-  "_ts": "2026-12-20T17:11:32"
+  "_ts": "2026-12-20T17:24:13"
  },
  "VRT": {
   "trailingPE": 35.852337,
@@ -15151,7 +15151,7 @@
   "currentRatio": 1.392,
   "freeCashflow": 2962249984,
   "marketCap": 73858441216,
-  "dividendYield": 15.0,
+  "dividendYield": 0.15,
   "dividendRate": 0.29,
   "payoutRatio": 0.0467,
   "fiveYearAvgDividendYield": 0.07,
@@ -15165,7 +15165,7 @@
   "earningsTimestamp": 1793190600,
   "exDividendDate": 1795478400,
   "shortPercentOfFloat": 0.0375,
-  "_ts": "2026-12-20T17:11:32"
+  "_ts": "2026-12-20T17:24:14"
  },
  "VTRS": {
   "trailingPE": null,
@@ -15197,7 +15197,7 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1795392000,
   "shortPercentOfFloat": 0.0222,
-  "_ts": "2026-12-20T17:11:33"
+  "_ts": "2026-12-20T17:24:14"
  },
  "VICI": {
   "trailingPE": 10.971962,
@@ -15229,7 +15229,7 @@
   "earningsTimestamp": 1793217600,
   "exDividendDate": 1797379200,
   "shortPercentOfFloat": 0.032,
-  "_ts": "2026-12-20T17:11:33"
+  "_ts": "2026-12-20T17:24:15"
  },
  "V": {
   "trailingPE": 34.39438,
@@ -15261,7 +15261,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": 1794268800,
   "shortPercentOfFloat": 0.0128,
-  "_ts": "2026-12-20T17:11:34"
+  "_ts": "2026-12-20T17:24:15"
  },
  "VST": {
   "trailingPE": 18.306284,
@@ -15293,7 +15293,7 @@
   "earningsTimestamp": 1793971800,
   "exDividendDate": 1797897600,
   "shortPercentOfFloat": 0.0313,
-  "_ts": "2026-12-20T17:11:34"
+  "_ts": "2026-12-20T17:24:16"
  },
  "VMRK": {
   "trailingPE": null,
@@ -15325,7 +15325,7 @@
   "earningsTimestamp": 1793826000,
   "exDividendDate": 1799020800,
   "shortPercentOfFloat": 0.0317,
-  "_ts": "2026-12-20T17:11:35"
+  "_ts": "2026-12-20T17:24:16"
  },
  "VMC": {
   "trailingPE": 32.714794,
@@ -15357,7 +15357,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1794182400,
   "shortPercentOfFloat": 0.0385,
-  "_ts": "2026-12-20T17:11:35"
+  "_ts": "2026-12-20T17:24:16"
  },
  "VYLR": {
   "trailingPE": 334.4,
@@ -15389,7 +15389,7 @@
   "earningsTimestamp": 1801688400,
   "exDividendDate": 1795996800,
   "shortPercentOfFloat": null,
-  "_ts": "2026-12-20T17:11:35"
+  "_ts": "2026-12-20T17:24:17"
  },
  "WRB": {
   "trailingPE": 15.3107815,
@@ -15421,7 +15421,7 @@
   "earningsTimestamp": 1792440000,
   "exDividendDate": 1797206400,
   "shortPercentOfFloat": 0.0001,
-  "_ts": "2026-12-20T17:11:36"
+  "_ts": "2026-12-20T17:24:17"
  },
  "GWW": {
   "trailingPE": 31.361021,
@@ -15453,7 +15453,7 @@
   "earningsTimestamp": 1801575000,
   "exDividendDate": 1794182400,
   "shortPercentOfFloat": 0.0345,
-  "_ts": "2026-12-20T17:11:36"
+  "_ts": "2026-12-20T17:24:18"
  },
  "WAB": {
   "trailingPE": 35.15174,
@@ -15485,7 +15485,7 @@
   "earningsTimestamp": 1792585800,
   "exDividendDate": 1794873600,
   "shortPercentOfFloat": 0.0275,
-  "_ts": "2026-12-20T17:11:37"
+  "_ts": "2026-12-20T17:24:18"
  },
  "WMT": {
   "trailingPE": 44.123188,
@@ -15517,7 +15517,7 @@
   "earningsTimestamp": 1802957400,
   "exDividendDate": 1796947200,
   "shortPercentOfFloat": 0.0216,
-  "_ts": "2026-12-20T17:11:37"
+  "_ts": "2026-12-20T17:24:18"
  },
  "DIS": {
   "trailingPE": 22.455652,
@@ -15549,7 +15549,7 @@
   "earningsTimestamp": 1794922200,
   "exDividendDate": 1812672000,
   "shortPercentOfFloat": 0.014199999,
-  "_ts": "2026-12-20T17:11:38"
+  "_ts": "2026-12-20T17:24:19"
  },
  "WM": {
   "trailingPE": 30.857702,
@@ -15581,7 +15581,7 @@
   "earningsTimestamp": 1793131200,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.0164,
-  "_ts": "2026-12-20T17:11:38"
+  "_ts": "2026-12-20T17:24:19"
  },
  "WAT": {
   "trailingPE": 203.06302,
@@ -15613,7 +15613,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": 848966400,
   "shortPercentOfFloat": 0.0313,
-  "_ts": "2026-12-20T17:11:39"
+  "_ts": "2026-12-20T17:24:20"
  },
  "WEC": {
   "trailingPE": 20.766304,
@@ -15645,7 +15645,7 @@
   "earningsTimestamp": 1801575000,
   "exDividendDate": 1802390400,
   "shortPercentOfFloat": 0.064,
-  "_ts": "2026-12-20T17:11:39"
+  "_ts": "2026-12-20T17:24:20"
  },
  "WFC": {
   "trailingPE": 10.995792,
@@ -15677,7 +15677,7 @@
   "earningsTimestamp": 1799933400,
   "exDividendDate": 1793923200,
   "shortPercentOfFloat": 0.0,
-  "_ts": "2026-12-20T17:11:39"
+  "_ts": "2026-12-20T17:24:21"
  },
  "WELL": {
   "trailingPE": 107.40255,
@@ -15709,7 +15709,7 @@
   "earningsTimestamp": 1793044800,
   "exDividendDate": 1794268800,
   "shortPercentOfFloat": 0.024600001,
-  "_ts": "2026-12-20T17:11:40"
+  "_ts": "2026-12-20T17:24:21"
  },
  "WST": {
   "trailingPE": 43.91958,
@@ -15727,7 +15727,7 @@
   "currentRatio": 2.819,
   "freeCashflow": 345562496,
   "marketCap": 26250369024,
-  "dividendYield": 28.000000000000004,
+  "dividendYield": 0.28,
   "dividendRate": 1.04,
   "payoutRatio": 0.0988,
   "fiveYearAvgDividendYield": 0.25,
@@ -15741,7 +15741,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1801008000,
   "shortPercentOfFloat": 0.0318,
-  "_ts": "2026-12-20T17:11:40"
+  "_ts": "2026-12-20T17:24:22"
  },
  "WDC": {
   "trailingPE": 13.36873,
@@ -15759,7 +15759,7 @@
   "currentRatio": 1.434,
   "freeCashflow": 2729499904,
   "marketCap": 136665423872,
-  "dividendYield": 18.0,
+  "dividendYield": 0.18,
   "dividendRate": 0.7,
   "payoutRatio": 0.019299999,
   "fiveYearAvgDividendYield": 2.55,
@@ -15773,7 +15773,7 @@
   "earningsTimestamp": 1792699200,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.0324,
-  "_ts": "2026-12-20T17:11:41"
+  "_ts": "2026-12-20T17:24:22"
  },
  "WY": {
   "trailingPE": 30.612902,
@@ -15805,7 +15805,7 @@
   "earningsTimestamp": 1801170000,
   "exDividendDate": 1796342400,
   "shortPercentOfFloat": 0.059499998,
-  "_ts": "2026-12-20T17:11:41"
+  "_ts": "2026-12-20T17:24:22"
  },
  "WSM": {
   "trailingPE": 17.737099,
@@ -15837,7 +15837,7 @@
   "earningsTimestamp": 1795095000,
   "exDividendDate": 1799971200,
   "shortPercentOfFloat": 0.0561,
-  "_ts": "2026-12-20T17:11:42"
+  "_ts": "2026-12-20T17:24:23"
  },
  "WMB": {
   "trailingPE": 27.734617,
@@ -15869,7 +15869,7 @@
   "earningsTimestamp": 1793653200,
   "exDividendDate": 1796947200,
   "shortPercentOfFloat": 0.0239,
-  "_ts": "2026-12-20T17:11:42"
+  "_ts": "2026-12-20T17:24:23"
  },
  "WTW": {
   "trailingPE": 21.01827,
@@ -15901,7 +15901,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1798675200,
   "shortPercentOfFloat": 0.025,
-  "_ts": "2026-12-20T17:11:43"
+  "_ts": "2026-12-20T17:24:24"
  },
  "WDAY": {
   "trailingPE": 33.200405,
@@ -15933,7 +15933,7 @@
   "earningsTimestamp": 1795554000,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0735,
-  "_ts": "2026-12-20T17:11:43"
+  "_ts": "2026-12-20T17:24:24"
  },
  "WYNN": {
   "trailingPE": 23.09887,
@@ -15965,7 +15965,7 @@
   "earningsTimestamp": 1793912400,
   "exDividendDate": 1794787200,
   "shortPercentOfFloat": 0.1366,
-  "_ts": "2026-12-20T17:11:43"
+  "_ts": "2026-12-20T17:24:24"
  },
  "XEL": {
   "trailingPE": 18.172495,
@@ -15997,7 +15997,7 @@
   "earningsTimestamp": 1793277000,
   "exDividendDate": 1798416000,
   "shortPercentOfFloat": 0.109,
-  "_ts": "2026-12-20T17:11:44"
+  "_ts": "2026-12-20T17:24:25"
  },
  "XYL": {
   "trailingPE": 20.971174,
@@ -16029,7 +16029,7 @@
   "earningsTimestamp": 1793104200,
   "exDividendDate": 1795478400,
   "shortPercentOfFloat": 0.0505,
-  "_ts": "2026-12-20T17:11:44"
+  "_ts": "2026-12-20T17:24:25"
  },
  "YUM": {
   "trailingPE": 13.337358,
@@ -16061,7 +16061,7 @@
   "earningsTimestamp": 1801661400,
   "exDividendDate": 1795737600,
   "shortPercentOfFloat": 0.0643,
-  "_ts": "2026-12-20T17:11:45"
+  "_ts": "2026-12-20T17:24:26"
  },
  "ZBRA": {
   "trailingPE": 26.115963,
@@ -16093,7 +16093,7 @@
   "earningsTimestamp": 1793712600,
   "exDividendDate": null,
   "shortPercentOfFloat": 0.0339,
-  "_ts": "2026-12-20T17:11:46"
+  "_ts": "2026-12-20T17:24:27"
  },
  "ZBH": {
   "trailingPE": 26.658096,
@@ -16125,7 +16125,7 @@
   "earningsTimestamp": 1793799000,
   "exDividendDate": 1790726400,
   "shortPercentOfFloat": 0.059,
-  "_ts": "2026-12-20T17:11:46"
+  "_ts": "2026-12-20T17:24:27"
  },
  "ZTS": {
   "trailingPE": 13.661565,
@@ -16157,6 +16157,6 @@
   "earningsTimestamp": 1793885400,
   "exDividendDate": 1800403200,
   "shortPercentOfFloat": 0.0383,
-  "_ts": "2026-12-20T17:11:47"
+  "_ts": "2026-12-20T17:24:28"
  }
 }

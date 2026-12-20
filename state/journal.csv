@@ -1,0 +1,8 @@
+rec_date,ticker,action,style,price_at_rec,target,stop,spy_at_rec,rationale,price_now,return_pct,spy_return_pct,status,closed_date
+2026-12-20,APA,CUMPĂRĂ,dividende,40.28,49.5,36.5,727.39,"Evaluare foarte scăzută (PE 7.12), FCF yield masiv de 15.6% și achiziții recente de peste 1.14M USD din partea insiderilor.",40.28,0,0,deschisă,
+2026-12-20,NEM,CUMPĂRĂ,termen lung,106.12,130.0,97.0,727.39,"Lider în sectorul Materiale, scor de calitate 96, PE atractiv (10.68) și FCF yield excelent de 8.3%.",106.12,0,0,deschisă,
+2026-12-20,CBOE,CUMPĂRĂ,swing,370.69,405.0,350.0,727.39,"Momentum foarte puternic (94), scor swing 91, tranzacționare peste SMA200 și performanță de +36.9% pe 3 luni.",370.69,0,0,deschisă,
+2026-12-20,REGN,CUMPĂRĂ,swing,1029.9,1120.0,975.0,727.39,"Trend tehnic solid peste SMA50 și SMA200, RSI 62, într-un sector de Sănătate aflat pe val (+8% în 3 luni).",1029.9,0,0,deschisă,
+2026-12-20,ASML,REDUCE,portofoliu,1434.43,1600.0,1350.0,727.39,"Ponderea de 18.5% depășește limita de 15%, iar scăderea de 17.3% sub SMA200 impune reducerea expunerii.",1434.43,0,0,deschisă,
+2026-12-20,MSFT,REDUCE,portofoliu,452.15,500.0,420.0,727.39,Depășește limita de 15% din portofoliu (15.5%). Reducere parțială necesară pentru gestionarea riscului pe tehnologie.,452.15,0,0,deschisă,
+2026-12-20,NVDA,REDUCE,portofoliu,141.22,175.0,130.0,727.39,Pondere prea mare (18.2%) și pierdere semnificativă (-24.4%) sub SMA200. Este necesară diminuarea poziției.,141.22,0,0,deschisă,
