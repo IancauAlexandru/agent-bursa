@@ -1,6 +1,7 @@
 """Shared helpers: HTTP, config/state files, time, HTML escaping."""
 import json
 import os
+import re
 import time
 from datetime import datetime
 from pathlib import Path
@@ -19,7 +20,11 @@ TZ_NY = ZoneInfo("America/New_York")
 BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 # SEC asks automated clients for a descriptive User-Agent with a contact address.
-SEC_UA = os.environ.get("SEC_USER_AGENT", "").strip() or ("AgentBursa personal-research agentbursa@users.noreply.github.com")
+_ua = os.environ.get("SEC_USER_AGENT", "").strip()
+# Only use it if it looks like "Name email@domain" (never send anything token-like to SEC).
+_ok = bool(re.fullmatch(r"[^@\s][^@]*\s+[\w.+-]+@[\w-]+(\.[\w-]+)+", _ua)) and len(_ua) < 120
+SEC_UA = _ua if _ok else "AgentBursa personal-research agentbursa@users.noreply.github.com"
+SEC_UA_SOURCE = "secret" if _ok else ("secret ignorat (nu arată ca 'Nume email')" if _ua else "implicit")
 
 _session = requests.Session()
 _last_sec_call = [0.0]
@@ -30,6 +35,7 @@ def secrets_status():
     for k in ("TELEGRAM_BOT_TOKEN", "GEMINI_API_KEY", "SEC_USER_AGENT"):
         v = os.environ.get(k, "").strip()
         print(f"{k}: {'setat (' + str(len(v)) + ' caractere)' if v else 'LIPSEȘTE'}", flush=True)
+    print("SEC User-Agent:", SEC_UA_SOURCE, flush=True)
 
 
 def log(*args):
