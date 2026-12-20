@@ -91,6 +91,8 @@ def main():
     start = max(start, us_end - timedelta(days=6))
     days = list(D.business_days_between(start, us_end)) or [us_end]
     filings = D.sec_daily_filings(days, ciks)
+    if not ciks:
+        errors.append("SEC EDGAR nu a răspuns (raportări și insideri lipsesc; vezi SEC_USER_AGENT în README)")
     log(f"SEC: {len(filings)} filings for {days}")
     focus = set(sl) | set(movers.index)
     eightk = []

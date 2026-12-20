@@ -23,6 +23,7 @@ Nasdaq (calendarul rezultatelor), BNR (cursul USD/RON), Google Gemini (analiza A
 |---|---|
 | `TELEGRAM_BOT_TOKEN` | tokenul botului, din @BotFather → /mybots → botul tău → API Token |
 | `GEMINI_API_KEY` | cheia gratuită din https://aistudio.google.com/apikey |
+| `SEC_USER_AGENT` | numele și emailul tău, ex. `Ana Pop ana@exemplu.ro`. SEC cere un contact real pentru acces automat la raportări (8-K, insideri) |
 
 ID-ul conversației Telegram e în `config/settings.json` (`telegram_chat_id`).
 
