@@ -1,0 +1,21 @@
+{
+  "_info": "Regulile agentului. Le poți schimba direct pe GitHub.",
+  "risk_profile": "mediu",
+  "styles": ["termen lung (fundamentale)", "swing (câteva săptămâni)", "dividende"],
+  "max_position_pct": 15,
+  "max_sector_pct": 35,
+  "stop_loss_pct": -15,
+  "take_profit_pct": 40,
+  "alert_move_pct": 5,
+  "big_insider_sale_usd": 1000000,
+  "ideas_per_report": 6,
+  "extra_watchlist": [],
+  "fundamentals_refresh_per_day": 120,
+  "tax": {
+    "capital_gains_pct": 16,
+    "dividend_ro_pct": 16,
+    "us_withholding_pct": 10,
+    "cass_pct": 10,
+    "note": "Cote 2026 pentru persoane fizice cu broker străin; declarația unică pentru 2026 se depune până la 25 mai 2027."
+  }
+}

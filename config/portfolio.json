@@ -1,0 +1,15 @@
+{
+  "_info": "Portofoliul tău. Editează direct pe GitHub când cumperi sau vinzi. avg_price = preț mediu în USD. cash_usd = numerar disponibil la broker (opțional).",
+  "cash_usd": 0,
+  "positions": [
+    {"ticker": "AMZN", "shares": 6,  "avg_price": 180.00},
+    {"ticker": "DVN",  "shares": 39, "avg_price": 36.18},
+    {"ticker": "ASML", "shares": 3,  "avg_price": 1734.00},
+    {"ticker": "MAIN", "shares": 58, "avg_price": 38.28},
+    {"ticker": "MO",   "shares": 36, "avg_price": 53.89},
+    {"ticker": "MSFT", "shares": 8,  "avg_price": 356.93},
+    {"ticker": "NVDA", "shares": 30, "avg_price": 186.87},
+    {"ticker": "PEP",  "shares": 9,  "avg_price": 141.65},
+    {"ticker": "IBKR", "shares": 8,  "avg_price": 44.20}
+  ]
+}
