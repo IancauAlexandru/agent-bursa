@@ -19,10 +19,17 @@ TZ_NY = ZoneInfo("America/New_York")
 BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 # SEC asks automated clients for a descriptive User-Agent with a contact address.
-SEC_UA = os.environ.get("SEC_USER_AGENT", "AgentBursa personal-research agentbursa@users.noreply.github.com")
+SEC_UA = os.environ.get("SEC_USER_AGENT", "").strip() or ("AgentBursa personal-research agentbursa@users.noreply.github.com")
 
 _session = requests.Session()
 _last_sec_call = [0.0]
+
+
+def secrets_status():
+    """Log which keys reached the run (never their values)."""
+    for k in ("TELEGRAM_BOT_TOKEN", "GEMINI_API_KEY", "SEC_USER_AGENT"):
+        v = os.environ.get(k, "").strip()
+        print(f"{k}: {'setat (' + str(len(v)) + ' caractere)' if v else 'LIPSEȘTE'}", flush=True)
 
 
 def log(*args):

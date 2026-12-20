@@ -14,7 +14,7 @@ import numpy as np
 from agent import analysis as A
 from agent import data as D
 from agent import llm, telegram
-from agent.common import STATE, TZ_NY, TZ_RO, esc, fnum, load_json, log, portfolio, save_json, settings
+from agent.common import secrets_status, STATE, TZ_NY, TZ_RO, esc, fnum, load_json, log, portfolio, save_json, settings
 
 LAST = STATE / "last_report.json"
 DAYS_RO = ["Luni", "Marți", "Miercuri", "Joi", "Vineri", "Sâmbătă", "Duminică"]
@@ -51,6 +51,7 @@ def clean(v):
 
 
 def main():
+    secrets_status()
     if not should_run():
         return
     cfg, pf = settings(), portfolio()
