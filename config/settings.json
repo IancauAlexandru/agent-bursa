@@ -1,5 +1,6 @@
 {
   "_info": "Regulile agentului. Le poți schimba direct pe GitHub.",
+  "telegram_chat_id": "9154422113",
   "risk_profile": "mediu",
   "styles": ["termen lung (fundamentale)", "swing (câteva săptămâni)", "dividende"],
   "max_position_pct": 15,

@@ -22,8 +22,9 @@ Nasdaq (calendarul rezultatelor), BNR (cursul USD/RON), Google Gemini (analiza A
 | Nume | Ce pui |
 |---|---|
 | `TELEGRAM_BOT_TOKEN` | tokenul botului, din @BotFather → /mybots → botul tău → API Token |
-| `TELEGRAM_CHAT_ID` | ID-ul conversației tale cu botul |
 | `GEMINI_API_KEY` | cheia gratuită din https://aistudio.google.com/apikey |
+
+ID-ul conversației Telegram e în `config/settings.json` (`telegram_chat_id`).
 
 Test: **Actions → Raport zilnic 08:00 → Run workflow**. Raportul vine pe Telegram în câteva minute.
 

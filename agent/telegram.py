@@ -3,7 +3,7 @@ import os
 import re
 import time
 
-from .common import _session, log
+from .common import _session, log, settings
 
 LIMIT = 3900
 
@@ -27,7 +27,7 @@ def _chunks(html):
 
 def send(html, silent=False):
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-    chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip() or str(settings().get("telegram_chat_id", "")).strip()
     if not token or not chat:
         log("Telegram not configured; message follows:\n" + html)
         return False
