@@ -343,6 +343,10 @@ def render(now, cfg, df, spy, ph, ai, fx, movers, eightk, filings, buys, big_sel
     L += ["", "💱 <b>Curs și taxe</b>"]
     if fx.get("rate"):
         L.append(f"1 USD = {fx['rate']:.4f} lei ({fx['source']}, {fx['date']})")
+    if ph.get("realized_usd"):
+        L.append(f"Câștig realizat în {ph['realized_year']}: {fnum(ph['realized_usd'], 0, sign=True)} $ → impozit ~"
+                 f"{fnum(ph['realized_tax_usd'], 0)} $ ({tax.get('capital_gains_pct', 16)}%), de declarat în "
+                 f"declarația unică până la 25 mai {int(ph['realized_year']) + 1}.")
     L.append(f"Dacă ai vinde tot azi: impozit estimat {fnum(ph['tax_if_sold_all_usd'], 0)} $ "
              f"({tax.get('capital_gains_pct', 16)}% din câștig).")
     if ph["div_income_usd"]:

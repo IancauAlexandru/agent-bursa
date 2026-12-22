@@ -186,10 +186,14 @@ def portfolio_health(pf, df, fx, cfg):
     div_income = sum((r["dividendRate"] or 0) * r["shares"] for r in rows if r["dividendRate"] == r["dividendRate"])
     tax = cfg.get("tax", {})
     rate = fx.get("rate")
+    year = str(date.today().year)
+    realized = sum((float(t["sell_price"]) - float(t["avg_price"])) * float(t["shares"])
+                   for t in pf.get("realized", []) if str(t.get("date", "")).startswith(year))
     return {
         "rows": rows, "total_usd": total_all, "cash": cash, "total_ron": total_all * rate if rate else None,
         "pl_usd": pl_total, "sectors": dict(sorted(sectors.items(), key=lambda x: -x[1])), "flags": flags,
-        "div_income_usd": div_income,
+        "div_income_usd": div_income, "realized_usd": realized, "realized_year": year,
+        "realized_tax_usd": max(realized, 0) * tax.get("capital_gains_pct", 16) / 100,
         "tax_if_sold_all_usd": max(pl_total, 0) * tax.get("capital_gains_pct", 16) / 100,
         "div_tax_ro_extra_usd": div_income * max(tax.get("dividend_ro_pct", 16) - tax.get("us_withholding_pct", 10), 0) / 100,
     }

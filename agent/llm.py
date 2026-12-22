@@ -2,6 +2,7 @@
 import json
 import os
 import re
+import time
 
 from .common import _session, log
 
@@ -38,7 +39,9 @@ def pick_model():
     flash.sort(key=lambda m: (("preview" in m or "exp" in m), ("lite" in m), -_version(m), len(m)))
     pro = sorted([m for m in models if "pro" in m and not any(b in m for b in bad)],
                  key=lambda m: (("preview" in m or "exp" in m), -_version(m)))
-    order = flash + pro[:1] + ["gemini-flash-latest", "gemini-flash-lite-latest"]
+    full = [m for m in flash if "lite" not in m]
+    lite = [m for m in flash if "lite" in m]
+    order = full[:3] + lite[:2] + ["gemini-flash-latest"] + full[3:] + pro[:1]
     return list(dict.fromkeys(order))
 
 
@@ -53,18 +56,24 @@ def ask_json(system, prompt, max_tokens=8192):
         "generationConfig": {"temperature": 0.3, "maxOutputTokens": max_tokens,
                              "responseMimeType": "application/json"},
     }
-    for model in pick_model()[:4]:
-        try:
-            r = _session.post(f"{API}/models/{model}:generateContent", params={"key": _key()},
-                              json=body, timeout=120)
-            if r.status_code != 200:
-                log(f"Gemini {model} HTTP {r.status_code}: {r.text[:200]}")
-                continue
-            parts = r.json()["candidates"][0]["content"]["parts"]
-            text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
-            text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
-            log(f"Gemini answered with {model}")
-            return json.loads(text)
-        except Exception as e:  # noqa: BLE001
-            log(f"Gemini {model} failed:", str(e)[:200])
+    models = pick_model()
+    # Free-tier Gemini is often overloaded (HTTP 503). Try several models, then wait and retry.
+    for attempt in range(3):
+        for model in models[:6]:
+            try:
+                r = _session.post(f"{API}/models/{model}:generateContent", params={"key": _key()},
+                                  json=body, timeout=90)
+                if r.status_code != 200:
+                    log(f"Gemini {model} HTTP {r.status_code}: {r.text[:120]!r}")
+                    continue
+                parts = r.json()["candidates"][0]["content"]["parts"]
+                text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+                text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
+                log(f"Gemini answered with {model}")
+                return json.loads(text)
+            except Exception as e:  # noqa: BLE001
+                log(f"Gemini {model} failed:", str(e)[:200])
+        if attempt < 2:
+            log("Gemini busy, retrying in 60 s")
+            time.sleep(60)
     return None

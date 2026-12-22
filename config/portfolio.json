@@ -5,11 +5,17 @@
     {"ticker": "AMZN", "shares": 6,  "avg_price": 180.00},
     {"ticker": "DVN",  "shares": 39, "avg_price": 36.18},
     {"ticker": "ASML", "shares": 3,  "avg_price": 1734.00},
-    {"ticker": "MAIN", "shares": 58, "avg_price": 38.28},
-    {"ticker": "MO",   "shares": 36, "avg_price": 53.89},
+    {"ticker": "MAIN", "shares": 33, "avg_price": 38.28},
+    {"ticker": "MO",   "shares": 21, "avg_price": 53.89},
     {"ticker": "MSFT", "shares": 8,  "avg_price": 356.93},
     {"ticker": "NVDA", "shares": 30, "avg_price": 186.87},
     {"ticker": "PEP",  "shares": 9,  "avg_price": 141.65},
-    {"ticker": "IBKR", "shares": 8,  "avg_price": 44.20}
+    {"ticker": "IBKR", "shares": 8,  "avg_price": 44.20},
+    {"ticker": "KGS",  "shares": 56, "avg_price": 46.24}
+  ],
+  "_info_realized": "Vânzări din anul curent, pentru impozitul pe câștig. Adaugă un rând la fiecare vânzare (avg_price = prețul mediu de cumpărare).",
+  "realized": [
+    {"date": "2026-12-22", "ticker": "MO", "shares": 15, "sell_price": 77.0, "avg_price": 53.89},
+    {"date": "2026-12-22", "ticker": "MAIN", "shares": 25, "sell_price": 58.4, "avg_price": 38.28}
   ]
 }
