@@ -88,15 +88,18 @@ def score_universe(tech, fund, meta):
         rows.append({"ticker": t, "name": m.get("name") or f.get("longName") or t,
                      "sector": SECTOR_RO.get(m.get("sector") or f.get("sector"), m.get("sector") or f.get("sector") or "Altele"), **tv,
                      **{k: f.get(k) for k in ("trailingPE", "forwardPE", "pegRatio", "trailingPegRatio",
-                                              "enterpriseToEbitda", "revenueGrowth", "earningsGrowth",
+                                              "enterpriseToEbitda", "revenueGrowth", "earningsGrowth", "earningsQuarterlyGrowth",
                                               "profitMargins", "operatingMargins", "returnOnEquity",
                                               "debtToEquity", "freeCashflow", "marketCap", "dividendYield",
                                               "dividendRate", "payoutRatio", "recommendationMean",
-                                              "targetMeanPrice", "beta", "shortPercentOfFloat")}})
+                                              "targetMeanPrice", "numberOfAnalystOpinions", "beta",
+                                              "shortPercentOfFloat")}})
     df = pd.DataFrame(rows).set_index("ticker")
     num = [c for c in df.columns if c not in ("name", "sector", "date", "above_sma50", "above_sma200")]
     df[num] = df[num].apply(pd.to_numeric, errors="coerce")
 
+    # Yahoo often leaves earningsGrowth empty; fall back to the latest quarter's year-on-year growth.
+    df["earningsGrowth"] = df["earningsGrowth"].fillna(df["earningsQuarterlyGrowth"])
     # Dividend yield in %, from the annual dividend and today's price (Yahoo's own field changed units).
     df["dividendYield"] = (df["dividendRate"].fillna(0) / df["price"] * 100).where(df["price"] > 0).round(2)
     pe = df["forwardPE"].where(df["forwardPE"] > 0).fillna(df["trailingPE"].where(df["trailingPE"] > 0))
@@ -169,14 +172,19 @@ def portfolio_health(pf, df, fx, cfg):
         r["weight"] = r["value"] / total_all * 100 if total_all else np.nan
         sectors[r["sector"]] = sectors.get(r["sector"], 0) + (r["weight"] if r["weight"] == r["weight"] else 0)
         why = []
-        if r["weight"] > cfg.get("max_position_pct", 15):
-            why.append(f"{r['weight']:.1f}% din portofoliu, peste limita de {cfg.get('max_position_pct', 15)}%")
+        cap = cfg.get("max_position_pct", 15)
+        r["trim_shares_to_cap"] = 0
+        if r["weight"] > cap and r["price"] == r["price"] and r["price"] > 0:
+            r["trim_shares_to_cap"] = int(np.ceil((r["value"] - cap / 100 * total_all) / r["price"]))
+            why.append(f"{r['weight']:.1f}% din portofoliu, peste limita de {cap}% "
+                       f"(vinde ~{r['trim_shares_to_cap']} acțiuni ca să revii la {cap}%)")
         if r["pl_pct"] <= cfg.get("stop_loss_pct", -15):
-            why.append(f"{r['pl_pct']:.1f}% față de prețul mediu, pragul de stop-loss e atins")
+            why.append(f"{r['pl_pct']:.1f}% față de prețul mediu (pragul tău e {cfg.get('stop_loss_pct', -15)}%): "
+                       f"verifică dacă motivul pentru care ai cumpărat mai e valabil")
         if r["pl_pct"] >= cfg.get("take_profit_pct", 40):
             why.append(f"câștig de {r['pl_pct']:.0f}%, poți securiza o parte din profit")
         if r["above_sma200"] is False:
-            why.append("sub media pe 200 de zile (trend slab)")
+            why.append("sub media pe 200 de zile (semnal tehnic, contează mai ales pentru swing)")
         if why:
             flags.append(f"{r['ticker']}: " + "; ".join(why))
     for s, w in sectors.items():

@@ -110,6 +110,20 @@ def main():
             b = buys.setdefault(t["ticker"], {"value": 0, "people": set()})
             b["value"] += t["value"]
             b["people"].add(f"{t['owner']} ({t['title']})" if t["title"] else t["owner"])
+    hist_path = STATE / "insider_history.json"
+    hist = load_json(hist_path, []) or []
+    known = {(h["url"], h["owner"], round(h["value"])) for h in hist}
+    for t in trades:
+        if (t["url"], t["owner"], round(t["value"])) not in known:
+            hist.append({k: t[k] for k in ("ticker", "owner", "title", "type", "value", "planned", "filed", "url")})
+    cutoff90 = (date.today() - timedelta(days=90)).isoformat()
+    hist = [h for h in hist if h["filed"] >= cutoff90]
+    save_json(hist_path, hist)
+    ins90 = {}
+    for h in hist:
+        k = "buys" if h["type"] == "cumpărare" else "sales_unplanned" if not h["planned"] else "sales_planned"
+        ins90.setdefault(h["ticker"], {}).setdefault(k, 0)
+        ins90[h["ticker"]][k] += round(h["value"])
     big_sells = [t for t in trades if t["type"] == "vânzare" and t["ticker"] in focus
                  and t["value"] >= cfg.get("big_insider_sale_usd", 1e6)]
 
@@ -145,7 +159,7 @@ def main():
         keys = ["name", "sector", "price", "chg_1d", "chg_5d", "chg_1m", "chg_3m", "chg_12m", "rsi14",
                 "above_sma50", "above_sma200", "from_52w_high", "pe_used", "revenueGrowth", "earningsGrowth",
                 "profitMargins", "returnOnEquity", "debtToEquity", "fcf_yield", "dividendYield", "payoutRatio",
-                "upside_analysts", "recommendationMean", "beta", "s_value", "s_growth", "s_quality",
+                "upside_analysts", "recommendationMean", "numberOfAnalystOpinions", "targetMeanPrice", "beta", "s_value", "s_growth", "s_quality",
                 "s_momentum", "s_long", "s_swing", "s_dividend"]
         d = {k: clean(r.get(k)) for k in keys}
         if r["sector"] in med.index:
@@ -155,6 +169,8 @@ def main():
         if t in buys:
             d["insider_buys_usd"] = round(buys[t]["value"])
         d["insider_big_sales_usd"] = round(sum(x["value"] for x in big_sells if x["ticker"] == t)) or None
+        if t in ins90:
+            d["insider_90_zile_usd"] = ins90[t]
         d["earnings_next_7d"] = next((c["date"] for c in cal if c["ticker"] == t), None)
         d["held"] = t in held
         return d
@@ -179,11 +195,24 @@ def main():
         "risc, care investește pe termen lung (fundamentale), swing (câteva săptămâni) și pentru dividende. "
         "Folosești DOAR datele primite; nu inventa cifre sau știri. Scorurile s_* sunt percentile 0-100 față de "
         "firmele din același sector (s_momentum față de tot S&P 500). Nicio poziție nu trebuie să depășească "
-        "max_pozitie_pct din portofoliu. Fii concret și scurt. Răspunzi DOAR cu JSON valid, în limba română.")
+        "max_pozitie_pct din portofoliu. recommendationMean e consensul analiștilor (1 = cumpărare puternică, "
+        "3 = păstrare, 5 = vânzare), upside_analysts = potențialul până la ținta lor medie, în %.\n"
+        "REGULI pentru pozițiile deținute (portofoliu):\n"
+        "- REDUCE doar dacă pondere > max_pozitie_pct (atunci spune câte acțiuni: trim_shares_to_cap) SAU dacă "
+        "fundamentalele s-au înrăutățit clar (venituri/profit în scădere, dividend neacoperit, 8-K negativ, "
+        "vânzări neplanificate mari ale insiderilor).\n"
+        "- VINDE doar dacă teza de investiție e ruptă: fundamente în deteriorare ȘI trend negativ ȘI analiștii nu "
+        "mai sunt pozitivi. Scăderea sub prețul mediu sau sub media pe 200 de zile NU e, singură, motiv de "
+        "reducere sau vânzare pentru o poziție pe termen lung sau de dividende; menționeaz-o doar ca risc.\n"
+        "- Cântărește explicit fundamentalele (creștere, marje, datorii, evaluare față de mediana sectorului), "
+        "consensul analiștilor, cumpărările insiderilor pe 90 de zile și trendul. Dacă recomanzi altceva decât "
+        "consensul analiștilor (ex. REDUCE la un titlu cu recommendationMean <= 2), explică de ce în reason.\n"
+        "- ÎNTĂREȘTE doar dacă ponderea rămâne sub max_pozitie_pct după cumpărare.\n"
+        "Fii concret și scurt. Răspunzi DOAR cu JSON valid, în limba română.")
     prompt = (
         "Analizează datele de azi și răspunde cu JSON în exact acest format:\n"
         '{"rezumat": "3-4 propoziții: starea pieței și ce contează azi pentru ea",\n'
-        ' "portofoliu": [{"ticker": "", "action": "PĂSTREAZĂ|ÎNTĂREȘTE|REDUCE|VINDE", "reason": "max 25 cuvinte", '
+        ' "portofoliu": [{"ticker": "", "action": "PĂSTREAZĂ|ÎNTĂREȘTE|REDUCE|VINDE", "reason": "max 30 cuvinte, cu argumentul principal", '
         '"target": număr sau null, "stop": număr sau null}],  (câte un rând pentru FIECARE poziție deținută)\n'
         ' "idei": [{"ticker": "", "style": "termen lung|swing|dividende", "action": "CUMPĂRĂ|URMĂREȘTE", '
         '"entry": număr, "target": număr, "stop": număr, "allocation_pct": număr, "reason": "max 35 cuvinte", '
@@ -216,6 +245,21 @@ def main():
     log("Done. Sent:", sent)
 
 
+def analyst_line(r):
+    try:
+        m, n = float(r["recommendationMean"]), int(r["numberOfAnalystOpinions"])
+    except (TypeError, ValueError, KeyError):
+        return ""
+    if m != m or n < 3:
+        return ""
+    label = ("cumpărare puternică" if m <= 1.5 else "cumpărare" if m <= 2.5 else "păstrare" if m <= 3.5
+             else "vânzare")
+    tgt = r.get("targetMeanPrice")
+    up = r.get("upside_analysts")
+    extra = f" · țintă {fnum(tgt, 0)} $ ({fnum(up, 0, True, True)})" if tgt == tgt and tgt else ""
+    return f"Analiști: {label} ({n}){extra}"
+
+
 def stars(s):
     try:
         s = float(s)
@@ -246,6 +290,10 @@ def render(now, cfg, df, spy, ph, ai, fx, movers, eightk, filings, buys, big_sel
                  f"P/L {fnum(r['pl_pct'], 1, True, True)} · {fnum(r['weight'], 1, True)} din portofoliu")
         if a:
             L.append(f"   {icon.get(a.get('action'), '•')} {esc(a.get('action'))}: {esc(a.get('reason'))}")
+        if r["ticker"] in df.index:
+            an = analyst_line(df.loc[r["ticker"]])
+            if an:
+                L.append(f"   <i>{an}</i>")
     if ph["flags"]:
         L += ["", "⚠️ <b>De verificat</b>"] + [f"• {esc(f)}" for f in ph["flags"]]
     top_sec = ", ".join(f"{esc(s)} {w:.0f}%" for s, w in list(ph["sectors"].items())[:4])

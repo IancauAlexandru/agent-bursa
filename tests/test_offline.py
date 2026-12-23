@@ -32,7 +32,7 @@ def fake_fund(tickers, refresh_n=0, must=()):
                 "profitMargins": float(rng.uniform(0, .4)), "returnOnEquity": float(rng.uniform(0, .5)),
                 "debtToEquity": float(rng.uniform(0, 200)), "freeCashflow": 1e9, "marketCap": 5e10,
                 "dividendYield": float(rng.choice([0, 1.5, 3, 5])), "dividendRate": 2.0, "payoutRatio": .5,
-                "targetMeanPrice": 120.0, "enterpriseToEbitda": 12.0} for t in tickers}
+                "targetMeanPrice": 120.0, "enterpriseToEbitda": 12.0, "recommendationMean": 1.3, "numberOfAnalystOpinions": 16} for t in tickers}
 
 D.sp500 = lambda: sp
 D.download_prices = fake_prices

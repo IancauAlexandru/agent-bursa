@@ -104,7 +104,7 @@ def _stooq(ticker):
 
 # ---------------------------------------------------------------- fundamentals
 FUND_FIELDS = ["trailingPE", "forwardPE", "priceToBook", "pegRatio", "trailingPegRatio", "enterpriseToEbitda",
-               "revenueGrowth", "earningsGrowth", "profitMargins", "operatingMargins", "returnOnEquity",
+               "revenueGrowth", "earningsGrowth", "earningsQuarterlyGrowth", "profitMargins", "operatingMargins", "returnOnEquity",
                "debtToEquity", "currentRatio", "freeCashflow", "marketCap", "dividendYield", "dividendRate",
                "payoutRatio", "fiveYearAvgDividendYield", "recommendationMean", "numberOfAnalystOpinions",
                "targetMeanPrice", "beta", "sector", "industry", "longName", "earningsTimestamp",
