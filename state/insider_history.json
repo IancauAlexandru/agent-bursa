@@ -1,0 +1,432 @@
+[
+ {
+  "ticker": "GM",
+  "owner": "Jacobson Paul A",
+  "title": "Executive Vice President & CFO",
+  "type": "vânzare",
+  "value": 6576750.0,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1467858/0001543655-26-000013.txt"
+ },
+ {
+  "ticker": "VST",
+  "owner": "Moore Stephanie Zapata",
+  "title": "EVP and General Counsel",
+  "type": "vânzare",
+  "value": 30001.0,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1692819/0001703634-26-000010.txt"
+ },
+ {
+  "ticker": "HAS",
+  "owner": "Goetter Gina M",
+  "title": "EVP & CFO",
+  "type": "vânzare",
+  "value": 301870.87,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/46080/0001828057-26-000027.txt"
+ },
+ {
+  "ticker": "EBAY",
+  "owner": "Sweetnam Jordan Douglas Bradley",
+  "title": "SVP, Chief Commercial Officer",
+  "type": "vânzare",
+  "value": 3648043.0,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000267.txt"
+ },
+ {
+  "ticker": "AXON",
+  "owner": "Fields Isaiah",
+  "title": "Chief Legal Officer",
+  "type": "vânzare",
+  "value": 457650.0,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1069183/0001628280-26-080900.txt"
+ },
+ {
+  "ticker": "A",
+  "owner": "Anand Mala",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 483812.03359999997,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1090872/0001090872-26-000109.txt"
+ },
+ {
+  "ticker": "CRL",
+  "owner": "Andrews Nancy C",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 73740.28,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1100682/0001100682-26-000171.txt"
+ },
+ {
+  "ticker": "STX",
+  "owner": "Morris John Christopher",
+  "title": "EVP & CTO",
+  "type": "vânzare",
+  "value": 2249217.48,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000358.txt"
+ },
+ {
+  "ticker": "DPZ",
+  "owner": "Balson Andrew",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 1418470.0047,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/0001212449-26-000013.txt"
+ },
+ {
+  "ticker": "DPZ",
+  "owner": "Balson Andrew",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 1838352.5620000002,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/0001212449-26-000013.txt"
+ },
+ {
+  "ticker": "DPZ",
+  "owner": "Balson Andrew",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 406178.5,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/0001212449-26-000013.txt"
+ },
+ {
+  "ticker": "FANG",
+  "owner": "Van'T Hof Matthew Kaes",
+  "title": "Chief Executive Officer",
+  "type": "vânzare",
+  "value": 860449.5,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1539838/0001539838-26-000193.txt"
+ },
+ {
+  "ticker": "KEYS",
+  "owner": "Yoon Sung",
+  "title": "SVP",
+  "type": "vânzare",
+  "value": 333000.0,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1601046/0002042355-26-000012.txt"
+ },
+ {
+  "ticker": "ROIV",
+  "owner": "Qvt Financial Lp",
+  "title": "",
+  "type": "vânzare",
+  "value": 41680000.0,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1635088/0001193125-26-506949.txt"
+ },
+ {
+  "ticker": "ROIV",
+  "owner": "Gold Daniel Allen",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 41680000.0,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1635088/0001193125-26-506985.txt"
+ },
+ {
+  "ticker": "ROIV",
+  "owner": "Manchester Keith S",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 41680000.0,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1635088/0001193125-26-507044.txt"
+ },
+ {
+  "ticker": "OKTA",
+  "owner": "Addison Jonathan James",
+  "title": "Chief Revenue Officer",
+  "type": "vânzare",
+  "value": 825309.7424,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000010.txt"
+ },
+ {
+  "ticker": "OKTA",
+  "owner": "Addison Jonathan James",
+  "title": "Chief Revenue Officer",
+  "type": "vânzare",
+  "value": 133663.98,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000010.txt"
+ },
+ {
+  "ticker": "OKTA",
+  "owner": "Addison Jonathan James",
+  "title": "Chief Revenue Officer",
+  "type": "vânzare",
+  "value": 214356.4278,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000010.txt"
+ },
+ {
+  "ticker": "OKTA",
+  "owner": "Addison Jonathan James",
+  "title": "Chief Revenue Officer",
+  "type": "vânzare",
+  "value": 112269.0,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000010.txt"
+ },
+ {
+  "ticker": "OKTA",
+  "owner": "Addison Jonathan James",
+  "title": "Chief Revenue Officer",
+  "type": "vânzare",
+  "value": 67988.01,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000010.txt"
+ },
+ {
+  "ticker": "OKTA",
+  "owner": "Kelleher Eric Robert",
+  "title": "See Remarks",
+  "type": "vânzare",
+  "value": 21805.0,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt"
+ },
+ {
+  "ticker": "OKTA",
+  "owner": "Kelleher Eric Robert",
+  "title": "See Remarks",
+  "type": "vânzare",
+  "value": 22074.0,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt"
+ },
+ {
+  "ticker": "OKTA",
+  "owner": "Kelleher Eric Robert",
+  "title": "See Remarks",
+  "type": "vânzare",
+  "value": 222630.0,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt"
+ },
+ {
+  "ticker": "OKTA",
+  "owner": "Kelleher Eric Robert",
+  "title": "See Remarks",
+  "type": "vânzare",
+  "value": 625409.2,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt"
+ },
+ {
+  "ticker": "OKTA",
+  "owner": "Kelleher Eric Robert",
+  "title": "See Remarks",
+  "type": "vânzare",
+  "value": 336630.0,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt"
+ },
+ {
+  "ticker": "OKTA",
+  "owner": "Kelleher Eric Robert",
+  "title": "See Remarks",
+  "type": "vânzare",
+  "value": 135792.0,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt"
+ },
+ {
+  "ticker": "OKTA",
+  "owner": "Kelleher Eric Robert",
+  "title": "See Remarks",
+  "type": "vânzare",
+  "value": 45454.0,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt"
+ },
+ {
+  "ticker": "OKTA",
+  "owner": "Kelleher Eric Robert",
+  "title": "See Remarks",
+  "type": "vânzare",
+  "value": 22805.0,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt"
+ },
+ {
+  "ticker": "OKTA",
+  "owner": "Kelleher Eric Robert",
+  "title": "See Remarks",
+  "type": "vânzare",
+  "value": 30525.2,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt"
+ },
+ {
+  "ticker": "APP",
+  "owner": "Webb Maynard G Jr",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 6887492.430000001,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1751008/0001209189-26-000011.txt"
+ },
+ {
+  "ticker": "APP",
+  "owner": "Webb Maynard G Jr",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 808580.77,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/1751008/0001209189-26-000011.txt"
+ },
+ {
+  "ticker": "DG",
+  "owner": "West Roderick J",
+  "title": "EVP, Global Supply Chain",
+  "type": "vânzare",
+  "value": 169155.5862,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/29534/0000029534-26-000102.txt"
+ },
+ {
+  "ticker": "DG",
+  "owner": "Elliott Anita C",
+  "title": "SVP & Chief Accounting Officer",
+  "type": "vânzare",
+  "value": 642638.5128,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/29534/0000029534-26-000104.txt"
+ },
+ {
+  "ticker": "DE",
+  "owner": "Reed Cory J",
+  "title": "Pres, Life Sol Cust Sup & S.M.",
+  "type": "vânzare",
+  "value": 4528378.399999999,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/0001687890-26-000010.txt"
+ },
+ {
+  "ticker": "DE",
+  "owner": "Reed Cory J",
+  "title": "Pres, Life Sol Cust Sup & S.M.",
+  "type": "vânzare",
+  "value": 7158943.27,
+  "planned": true,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/0001687890-26-000010.txt"
+ },
+ {
+  "ticker": "AFL",
+  "owner": "Japan Post Holdings Co., Ltd.",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 1177209.0,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-139990.txt"
+ },
+ {
+  "ticker": "AFL",
+  "owner": "Japan Post Holdings Co., Ltd.",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 63189.5,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-139990.txt"
+ },
+ {
+  "ticker": "NUE",
+  "owner": "Query Kenneth Rex",
+  "title": "Executive Vice President",
+  "type": "vânzare",
+  "value": 1180060.09,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/73309/0000073309-26-000144.txt"
+ },
+ {
+  "ticker": "NUE",
+  "owner": "Query Kenneth Rex",
+  "title": "Executive Vice President",
+  "type": "vânzare",
+  "value": 604973.4,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/73309/0000073309-26-000144.txt"
+ },
+ {
+  "ticker": "NUE",
+  "owner": "Query Kenneth Rex",
+  "title": "Executive Vice President",
+  "type": "vânzare",
+  "value": 192095.99999999997,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/73309/0000073309-26-000144.txt"
+ },
+ {
+  "ticker": "FICO",
+  "owner": "Rey David A",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 2016163.2792,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/814547/0001214659-26-015732.txt"
+ },
+ {
+  "ticker": "DLTR",
+  "owner": "Schumacher Steven",
+  "title": "Chief People Officer",
+  "type": "vânzare",
+  "value": 458323.52999999997,
+  "planned": false,
+  "filed": "20261222",
+  "url": "https://www.sec.gov/Archives/edgar/data/935703/0000935703-26-000147.txt"
+ }
+]
