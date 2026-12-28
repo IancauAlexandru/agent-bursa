@@ -16,3 +16,5 @@ rec_date,ticker,action,style,price_at_rec,target,stop,spy_at_rec,rationale,price
 2026-12-23,V,CUMPĂRĂ,swing,432.7,460.0,400.0,731.48,Lider în plăți cu marje de profit foarte mari și trend ascendent.,447.41,3.4,1.2,deschisă,
 2026-12-24,FIS,CUMPĂRĂ,termen lung,24.6,33.65,20.0,734.44,"Evaluare foarte joasă (P/E 4.6), dividend generos, potențial de revenire.",25.01,1.67,0.79,deschisă,
 2026-12-24,NEE,CUMPĂRĂ,dividende,83.53,95.05,75.0,734.44,"Utilitate de înaltă calitate, dividend în creștere, defensivă.",83.95,0.5,0.79,deschisă,
+2026-12-28,MKC,CUMPĂRĂ,dividende,48.09,54.09,43.0,740.23,"Randament al dividendului atractiv de 4.24% în sector defensiv, FCF yield de 5.73% și scor dividende 87.",48.09,0,0,deschisă,
+2026-12-28,ABNB,CUMPĂRĂ,swing,184.62,208.25,165.0,740.23,"Configurație tehnică favorabilă peste SMA200, marjă de profit ridicată de 23% și consens optimist al analiștilor.",184.62,0,0,deschisă,
