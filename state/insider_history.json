@@ -1498,5 +1498,515 @@
   "planned": false,
   "filed": "20261223",
   "url": "https://www.sec.gov/Archives/edgar/data/906107/0000906107-26-000096.txt"
+ },
+ {
+  "ticker": "AME",
+  "owner": "Speranza Emanuela",
+  "title": "CHIEF COMMERCIAL OFFICER",
+  "type": "vânzare",
+  "value": 679200.0,
+  "planned": false,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1037868/0001037868-26-000206.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 142225.06,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000241.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 212664.96000000002,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000241.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 356276.91,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000241.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 1135079.52,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000241.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 634429.25,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000241.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 77301.0,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000241.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 815576.5200000001,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000241.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 715342.5299999999,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000241.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 823661.2999999999,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000241.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 219970.80000000002,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000241.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 27577.199999999997,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000241.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Saha Anurag",
+  "title": "CHIEF ACCOUNTING OFFICER",
+  "type": "vânzare",
+  "value": 150942.0,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001921602-26-000016.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Saha Anurag",
+  "title": "CHIEF ACCOUNTING OFFICER",
+  "type": "vânzare",
+  "value": 703600.32,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001921602-26-000016.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Saha Anurag",
+  "title": "CHIEF ACCOUNTING OFFICER",
+  "type": "vânzare",
+  "value": 230178.0,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001921602-26-000016.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Saha Anurag",
+  "title": "CHIEF ACCOUNTING OFFICER",
+  "type": "vânzare",
+  "value": 459536.69999999995,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001921602-26-000016.txt"
+ },
+ {
+  "ticker": "HPE",
+  "owner": "Karros Kirt P",
+  "title": "SVP, Treasurer, Corp Dev",
+  "type": "vânzare",
+  "value": 1109250.0,
+  "planned": false,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1645590/0001584883-26-000018.txt"
+ },
+ {
+  "ticker": "VRT",
+  "owner": "Sanghi Anand",
+  "title": "Pres. Americas",
+  "type": "vânzare",
+  "value": 807904.8,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1674101/0000950142-26-003362.txt"
+ },
+ {
+  "ticker": "VRT",
+  "owner": "Sanghi Anand",
+  "title": "Pres. Americas",
+  "type": "vânzare",
+  "value": 1091693.88,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1674101/0000950142-26-003362.txt"
+ },
+ {
+  "ticker": "VRT",
+  "owner": "Sanghi Anand",
+  "title": "Pres. Americas",
+  "type": "vânzare",
+  "value": 5237377.38,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1674101/0000950142-26-003362.txt"
+ },
+ {
+  "ticker": "VRT",
+  "owner": "Sanghi Anand",
+  "title": "Pres. Americas",
+  "type": "vânzare",
+  "value": 2969539.3800000004,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1674101/0000950142-26-003362.txt"
+ },
+ {
+  "ticker": "VRT",
+  "owner": "Sanghi Anand",
+  "title": "Pres. Americas",
+  "type": "vânzare",
+  "value": 877960.0800000001,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1674101/0000950142-26-003362.txt"
+ },
+ {
+  "ticker": "VRT",
+  "owner": "Sanghi Anand",
+  "title": "Pres. Americas",
+  "type": "vânzare",
+  "value": 2491176.93,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1674101/0000950142-26-003362.txt"
+ },
+ {
+  "ticker": "VRT",
+  "owner": "Sanghi Anand",
+  "title": "Pres. Americas",
+  "type": "vânzare",
+  "value": 1869616.8699999999,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1674101/0000950142-26-003362.txt"
+ },
+ {
+  "ticker": "VRT",
+  "owner": "Sanghi Anand",
+  "title": "Pres. Americas",
+  "type": "vânzare",
+  "value": 2809627.1,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1674101/0000950142-26-003362.txt"
+ },
+ {
+  "ticker": "VRT",
+  "owner": "Sanghi Anand",
+  "title": "Pres. Americas",
+  "type": "vânzare",
+  "value": 1501265.6,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1674101/0000950142-26-003362.txt"
+ },
+ {
+  "ticker": "RDDT",
+  "owner": "Huffman Steve Ladd",
+  "title": "CEO & President",
+  "type": "vânzare",
+  "value": 122451.99999999999,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1713445/0001827011-26-000049.txt"
+ },
+ {
+  "ticker": "RDDT",
+  "owner": "Huffman Steve Ladd",
+  "title": "CEO & President",
+  "type": "vânzare",
+  "value": 536468.24,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1713445/0001827011-26-000049.txt"
+ },
+ {
+  "ticker": "RDDT",
+  "owner": "Huffman Steve Ladd",
+  "title": "CEO & President",
+  "type": "vânzare",
+  "value": 546529.6,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1713445/0001827011-26-000049.txt"
+ },
+ {
+  "ticker": "RDDT",
+  "owner": "Huffman Steve Ladd",
+  "title": "CEO & President",
+  "type": "vânzare",
+  "value": 629509.3200000001,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1713445/0001827011-26-000049.txt"
+ },
+ {
+  "ticker": "RDDT",
+  "owner": "Huffman Steve Ladd",
+  "title": "CEO & President",
+  "type": "vânzare",
+  "value": 103806.0,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1713445/0001827011-26-000049.txt"
+ },
+ {
+  "ticker": "RDDT",
+  "owner": "Huffman Steve Ladd",
+  "title": "CEO & President",
+  "type": "vânzare",
+  "value": 23248.0,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/1713445/0001827011-26-000049.txt"
+ },
+ {
+  "ticker": "DG",
+  "owner": "Herrmann Tracey N",
+  "title": "EVP, Store Operations",
+  "type": "vânzare",
+  "value": 841311.0,
+  "planned": false,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/29534/0000029534-26-000106.txt"
+ },
+ {
+  "ticker": "AJG",
+  "owner": "Hudson Scott R",
+  "title": "Vice President",
+  "type": "vânzare",
+  "value": 3493980.72,
+  "planned": false,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/354190/0000354190-26-000237.txt"
+ },
+ {
+  "ticker": "HSY",
+  "owner": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 273977.80659999995,
+  "planned": false,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/47111/0000950142-26-003361.txt"
+ },
+ {
+  "ticker": "HSY",
+  "owner": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 119325.335,
+  "planned": false,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/47111/0000950142-26-003361.txt"
+ },
+ {
+  "ticker": "HSY",
+  "owner": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 248091.558,
+  "planned": false,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/47111/0000950142-26-003361.txt"
+ },
+ {
+  "ticker": "HSY",
+  "owner": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 1095971.5404,
+  "planned": false,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/47111/0000950142-26-003361.txt"
+ },
+ {
+  "ticker": "AFL",
+  "owner": "Japan Post Holdings Co., Ltd.",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 1265110.0,
+  "planned": false,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-140817.txt"
+ },
+ {
+  "ticker": "CASY",
+  "owner": "Schmeling Judy",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 790910.0,
+  "planned": false,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/726958/0000726958-26-000104.txt"
+ },
+ {
+  "ticker": "NUE",
+  "owner": "Topalian Leon J",
+  "title": "Chair and CEO",
+  "type": "vânzare",
+  "value": 4190363.1000000006,
+  "planned": false,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/73309/0000073309-26-000147.txt"
+ },
+ {
+  "ticker": "INTU",
+  "owner": "Aujla Sandeep",
+  "title": "EVP and CFO",
+  "type": "vânzare",
+  "value": 351008.4281,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/896878/0001628280-26-081334.txt"
+ },
+ {
+  "ticker": "INTU",
+  "owner": "Aujla Sandeep",
+  "title": "EVP and CFO",
+  "type": "vânzare",
+  "value": 628740.0086,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/896878/0001628280-26-081334.txt"
+ },
+ {
+  "ticker": "INTU",
+  "owner": "Aujla Sandeep",
+  "title": "EVP and CFO",
+  "type": "vânzare",
+  "value": 857591.2424,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/896878/0001628280-26-081334.txt"
+ },
+ {
+  "ticker": "INTU",
+  "owner": "Aujla Sandeep",
+  "title": "EVP and CFO",
+  "type": "vânzare",
+  "value": 140552.9069164,
+  "planned": true,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/896878/0001628280-26-081334.txt"
+ },
+ {
+  "ticker": "DRI",
+  "owner": "Madonna John W.",
+  "title": "SVP, Corporate Controller",
+  "type": "vânzare",
+  "value": 1087914.1185,
+  "planned": false,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/940944/0001225208-26-009847.txt"
+ },
+ {
+  "ticker": "DRI",
+  "owner": "Williamson Laura B",
+  "title": "President, LongHorn Steakhouse",
+  "type": "vânzare",
+  "value": 621634.8285,
+  "planned": false,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/940944/0001225208-26-009849.txt"
+ },
+ {
+  "ticker": "DRI",
+  "owner": "Williamson Laura B",
+  "title": "President, LongHorn Steakhouse",
+  "type": "vânzare",
+  "value": 248686.202,
+  "planned": false,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/940944/0001225208-26-009849.txt"
+ },
+ {
+  "ticker": "DRI",
+  "owner": "Milanes Douglas J.",
+  "title": "SVP, Chief Supply Chain Ofcr",
+  "type": "vânzare",
+  "value": 52654.32,
+  "planned": false,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/940944/0001225208-26-009851.txt"
+ },
+ {
+  "ticker": "DRI",
+  "owner": "Milanes Douglas J.",
+  "title": "SVP, Chief Supply Chain Ofcr",
+  "type": "vânzare",
+  "value": 860161.68,
+  "planned": false,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/940944/0001225208-26-009851.txt"
+ },
+ {
+  "ticker": "DRI",
+  "owner": "Simon William S",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 216511.82,
+  "planned": false,
+  "filed": "20261228",
+  "url": "https://www.sec.gov/Archives/edgar/data/940944/0001225208-26-009855.txt"
  }
 ]
