@@ -2008,5 +2008,465 @@
   "planned": false,
   "filed": "20261228",
   "url": "https://www.sec.gov/Archives/edgar/data/940944/0001225208-26-009855.txt"
+ },
+ {
+  "ticker": "ABNB",
+  "owner": "Chesky Brian",
+  "title": "CEO and Chairman",
+  "type": "vânzare",
+  "value": 561613.7352,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1559720/0001193125-26-515471.txt"
+ },
+ {
+  "ticker": "ABNB",
+  "owner": "Chesky Brian",
+  "title": "CEO and Chairman",
+  "type": "vânzare",
+  "value": 3629779.152,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1559720/0001193125-26-515471.txt"
+ },
+ {
+  "ticker": "ABNB",
+  "owner": "Chesky Brian",
+  "title": "CEO and Chairman",
+  "type": "vânzare",
+  "value": 15764084.632,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1559720/0001193125-26-515471.txt"
+ },
+ {
+  "ticker": "ABNB",
+  "owner": "Chesky Brian",
+  "title": "CEO and Chairman",
+  "type": "vânzare",
+  "value": 36179.4637,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1559720/0001193125-26-515471.txt"
+ },
+ {
+  "ticker": "ABNB",
+  "owner": "Chesky Brian",
+  "title": "CEO and Chairman",
+  "type": "vânzare",
+  "value": 15719379.4548,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1559720/0001193125-26-515471.txt"
+ },
+ {
+  "ticker": "ABNB",
+  "owner": "Chesky Brian",
+  "title": "CEO and Chairman",
+  "type": "vânzare",
+  "value": 2160347.626,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1559720/0001193125-26-515471.txt"
+ },
+ {
+  "ticker": "VRSN",
+  "owner": "Bidzos D James",
+  "title": "Exec. Chairman, Pres, & CEO",
+  "type": "vânzare",
+  "value": 343370.0,
+  "planned": false,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000078.txt"
+ },
+ {
+  "ticker": "VRSN",
+  "owner": "Armstrong Courtney D",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 200.54265000000004,
+  "planned": false,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1014473/0001869319-26-000014.txt"
+ },
+ {
+  "ticker": "AME",
+  "owner": "Speranza Emanuela",
+  "title": "CHIEF COMMERCIAL OFFICER",
+  "type": "vânzare",
+  "value": 1850027.777,
+  "planned": false,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1037868/0001037868-26-000209.txt"
+ },
+ {
+  "ticker": "DXCM",
+  "owner": "Stern Sadie",
+  "title": "EVP Chief People & Culture Off",
+  "type": "vânzare",
+  "value": 209355.30000000002,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093557/0001093557-26-000223.txt"
+ },
+ {
+  "ticker": "COP",
+  "owner": "Leach Timothy A",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 3222548.9916,
+  "planned": false,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1163165/0001193125-26-515675.txt"
+ },
+ {
+  "ticker": "META",
+  "owner": "Olivan Javier",
+  "title": "Chief Operating Officer",
+  "type": "vânzare",
+  "value": 607469.49,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1326801/0000950103-26-020033.txt"
+ },
+ {
+  "ticker": "META",
+  "owner": "Olivan Javier",
+  "title": "Chief Operating Officer",
+  "type": "vânzare",
+  "value": 59513.14,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1326801/0000950103-26-020033.txt"
+ },
+ {
+  "ticker": "META",
+  "owner": "Olivan Javier",
+  "title": "Chief Operating Officer",
+  "type": "vânzare",
+  "value": 41368.89,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1326801/0000950103-26-020033.txt"
+ },
+ {
+  "ticker": "META",
+  "owner": "Olivan Javier",
+  "title": "Chief Operating Officer",
+  "type": "vânzare",
+  "value": 59513.14,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1326801/0000950103-26-020033.txt"
+ },
+ {
+  "ticker": "META",
+  "owner": "Olivan Javier",
+  "title": "Chief Operating Officer",
+  "type": "vânzare",
+  "value": 296114.16,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1326801/0000950103-26-020033.txt"
+ },
+ {
+  "ticker": "WDAY",
+  "owner": "Duffield David A",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 815784.19,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1327811/0000938071-26-000081.txt"
+ },
+ {
+  "ticker": "WDAY",
+  "owner": "Duffield David A",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 13845526.9488,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1327811/0000938071-26-000081.txt"
+ },
+ {
+  "ticker": "WDAY",
+  "owner": "Duffield David A",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 3202738.1056,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1327811/0000938071-26-000081.txt"
+ },
+ {
+  "ticker": "BNY",
+  "owner": "Minaya Jose",
+  "title": "Senior Executive VP",
+  "type": "vânzare",
+  "value": 499782.624,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1390777/0001193125-26-515422.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 101388.0,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000243.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 76440.0,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000243.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 639750.0,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000243.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 642200.0,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000243.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 644975.0,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000243.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 362348.0,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000243.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 103804.0,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000243.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 104400.0,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000243.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 882908.7,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000243.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 930447.35,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000243.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 370159.99999999994,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000243.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 291819.0,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000243.txt"
+ },
+ {
+  "ticker": "CRWD",
+  "owner": "Kurtz George",
+  "title": "PRESIDENT AND CEO",
+  "type": "vânzare",
+  "value": 53214.0,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/0001778564-26-000243.txt"
+ },
+ {
+  "ticker": "AAPL",
+  "owner": "Newstead Jennifer",
+  "title": "SVP, GC and Government Affairs",
+  "type": "vânzare",
+  "value": 853715.2000000001,
+  "planned": true,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/320193/0001140361-26-049908.txt"
+ },
+ {
+  "ticker": "HSY",
+  "owner": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 33160.092000000004,
+  "planned": false,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/47111/0000950142-26-003391.txt"
+ },
+ {
+  "ticker": "HSY",
+  "owner": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 12309.101,
+  "planned": false,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/47111/0000950142-26-003391.txt"
+ },
+ {
+  "ticker": "HSY",
+  "owner": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 7765.049599999999,
+  "planned": false,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/47111/0000950142-26-003391.txt"
+ },
+ {
+  "ticker": "HSY",
+  "owner": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 9586.539,
+  "planned": false,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/47111/0000950142-26-003391.txt"
+ },
+ {
+  "ticker": "HSY",
+  "owner": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 123532.24160000001,
+  "planned": false,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/47111/0000950142-26-003391.txt"
+ },
+ {
+  "ticker": "HSY",
+  "owner": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 269642.3418,
+  "planned": false,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/47111/0000950142-26-003391.txt"
+ },
+ {
+  "ticker": "HSY",
+  "owner": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 996592.2119999999,
+  "planned": false,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/47111/0000950142-26-003391.txt"
+ },
+ {
+  "ticker": "HSY",
+  "owner": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 349178.79240000003,
+  "planned": false,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/47111/0000950142-26-003391.txt"
+ },
+ {
+  "ticker": "HSY",
+  "owner": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 88926.5202,
+  "planned": false,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/47111/0000950142-26-003391.txt"
+ },
+ {
+  "ticker": "HSY",
+  "owner": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 1683872.9760999999,
+  "planned": false,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/47111/0000950142-26-003391.txt"
+ },
+ {
+  "ticker": "HSY",
+  "owner": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 20164.6256,
+  "planned": false,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/47111/0000950142-26-003391.txt"
+ },
+ {
+  "ticker": "AFL",
+  "owner": "Japan Post Holdings Co., Ltd.",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 1239988.0,
+  "planned": false,
+  "filed": "20261230",
+  "url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-141751.txt"
  }
 ]
