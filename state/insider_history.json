@@ -2468,5 +2468,175 @@
   "planned": false,
   "filed": "20261230",
   "url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-141751.txt"
+ },
+ {
+  "ticker": "MCD",
+  "owner": "Flatley Edith Morgan",
+  "title": "EVP - Global CMO",
+  "type": "vânzare",
+  "value": 514460.0,
+  "planned": false,
+  "filed": "20261231",
+  "url": "https://www.sec.gov/Archives/edgar/data/63908/0001962944-26-000011.txt"
+ },
+ {
+  "ticker": "MU",
+  "owner": "Wright Maryann",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 1597920.0,
+  "planned": false,
+  "filed": "20261231",
+  "url": "https://www.sec.gov/Archives/edgar/data/723125/0001354116-26-000007.txt"
+ },
+ {
+  "ticker": "MU",
+  "owner": "Wright Maryann",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 1164765.0,
+  "planned": false,
+  "filed": "20261231",
+  "url": "https://www.sec.gov/Archives/edgar/data/723125/0001354116-26-000007.txt"
+ },
+ {
+  "ticker": "MU",
+  "owner": "Wright Maryann",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 1153500.0,
+  "planned": false,
+  "filed": "20261231",
+  "url": "https://www.sec.gov/Archives/edgar/data/723125/0001354116-26-000007.txt"
+ },
+ {
+  "ticker": "WMT",
+  "owner": "Dallaire Seth",
+  "title": "Executive Vice President",
+  "type": "vânzare",
+  "value": 142600.0,
+  "planned": true,
+  "filed": "20261231",
+  "url": "https://www.sec.gov/Archives/edgar/data/104169/0002058309-26-000025.txt"
+ },
+ {
+  "ticker": "GOOG",
+  "owner": "Arnold Frances",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 22733.68,
+  "planned": true,
+  "filed": "20261231",
+  "url": "https://www.sec.gov/Archives/edgar/data/1652044/0001193125-26-516472.txt"
+ },
+ {
+  "ticker": "AFL",
+  "owner": "Japan Post Holdings Co., Ltd.",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 1255110.0,
+  "planned": false,
+  "filed": "20261231",
+  "url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-141854.txt"
+ },
+ {
+  "ticker": "ADI",
+  "owner": "Puccio Richard C Jr",
+  "title": "Chief Financial Officer",
+  "type": "vânzare",
+  "value": 535215.0,
+  "planned": true,
+  "filed": "20261231",
+  "url": "https://www.sec.gov/Archives/edgar/data/6281/0002009110-26-000017.txt"
+ },
+ {
+  "ticker": "BAC",
+  "owner": "Bank Of America Corp /De/",
+  "title": "acționar >10%",
+  "type": "cumpărare",
+  "value": 31107.96,
+  "planned": false,
+  "filed": "20261231",
+  "url": "https://www.sec.gov/Archives/edgar/data/70858/0000070858-26-000629.txt"
+ },
+ {
+  "ticker": "BAC",
+  "owner": "Bank Of America Corp /De/",
+  "title": "acționar >10%",
+  "type": "cumpărare",
+  "value": 8.84,
+  "planned": false,
+  "filed": "20261231",
+  "url": "https://www.sec.gov/Archives/edgar/data/70858/0000070858-26-000629.txt"
+ },
+ {
+  "ticker": "BAC",
+  "owner": "Bank Of America Corp /De/",
+  "title": "acționar >10%",
+  "type": "cumpărare",
+  "value": 13083.199999999999,
+  "planned": false,
+  "filed": "20261231",
+  "url": "https://www.sec.gov/Archives/edgar/data/70858/0000070858-26-000629.txt"
+ },
+ {
+  "ticker": "BAC",
+  "owner": "Bank Of America Corp /De/",
+  "title": "acționar >10%",
+  "type": "vânzare",
+  "value": 44550.0,
+  "planned": false,
+  "filed": "20261231",
+  "url": "https://www.sec.gov/Archives/edgar/data/70858/0000070858-26-000629.txt"
+ },
+ {
+  "ticker": "BAC",
+  "owner": "Bank Of America Corp /De/",
+  "title": "acționar >10%",
+  "type": "cumpărare",
+  "value": 12.84,
+  "planned": false,
+  "filed": "20261231",
+  "url": "https://www.sec.gov/Archives/edgar/data/70858/0000070858-26-000630.txt"
+ },
+ {
+  "ticker": "TTWO",
+  "owner": "Gordon William B",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 400869.1232,
+  "planned": true,
+  "filed": "20261231",
+  "url": "https://www.sec.gov/Archives/edgar/data/946581/0000946581-26-000116.txt"
+ },
+ {
+  "ticker": "TTWO",
+  "owner": "Gordon William B",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 560717.5158,
+  "planned": true,
+  "filed": "20261231",
+  "url": "https://www.sec.gov/Archives/edgar/data/946581/0000946581-26-000116.txt"
+ },
+ {
+  "ticker": "TTWO",
+  "owner": "Gordon William B",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 860178.544,
+  "planned": true,
+  "filed": "20261231",
+  "url": "https://www.sec.gov/Archives/edgar/data/946581/0000946581-26-000116.txt"
+ },
+ {
+  "ticker": "TTWO",
+  "owner": "Gordon William B",
+  "title": "Director",
+  "type": "vânzare",
+  "value": 261248.559,
+  "planned": true,
+  "filed": "20261231",
+  "url": "https://www.sec.gov/Archives/edgar/data/946581/0000946581-26-000116.txt"
  }
 ]
